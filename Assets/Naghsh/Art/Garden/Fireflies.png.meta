@@ -1,0 +1,3070 @@
+fileFormatVersion: 2
+guid: 03e70e41ceaf94d7a9218f9296d44d71
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2658572170075460962
+    second: Fireflies_0
+  - first:
+      213: 6779322997867153553
+    second: Fireflies_1
+  - first:
+      213: -5234779981945042647
+    second: Fireflies_2
+  - first:
+      213: -1484368021369238177
+    second: Fireflies_3
+  - first:
+      213: -1628876865766171277
+    second: Fireflies_4
+  - first:
+      213: -7883833302050913370
+    second: Fireflies_5
+  - first:
+      213: -1158236071262011840
+    second: Fireflies_6
+  - first:
+      213: 3030798939677427876
+    second: Fireflies_7
+  - first:
+      213: -2752496213872048752
+    second: Fireflies_8
+  - first:
+      213: 7820335298602880299
+    second: Fireflies_9
+  - first:
+      213: 9197437768782648071
+    second: Fireflies_10
+  - first:
+      213: -3710492965899002051
+    second: Fireflies_11
+  - first:
+      213: -9107263159144795645
+    second: Fireflies_12
+  - first:
+      213: 6744485923734969023
+    second: Fireflies_13
+  - first:
+      213: -2147570237045177326
+    second: Fireflies_14
+  - first:
+      213: -8908403521073093947
+    second: Fireflies_15
+  - first:
+      213: 1728328084511229040
+    second: Fireflies_16
+  - first:
+      213: -7387251877466232476
+    second: Fireflies_17
+  - first:
+      213: -3826361458270489396
+    second: Fireflies_18
+  - first:
+      213: -6531470110713817640
+    second: Fireflies_19
+  - first:
+      213: 7377660687978684908
+    second: Fireflies_20
+  - first:
+      213: 8794360462866442660
+    second: Fireflies_21
+  - first:
+      213: -7241872078237923220
+    second: Fireflies_22
+  - first:
+      213: -5362717702830631863
+    second: Fireflies_23
+  - first:
+      213: 5813822623926224304
+    second: Fireflies_24
+  - first:
+      213: -7488033350489301362
+    second: Fireflies_25
+  - first:
+      213: 8253686274620634135
+    second: Fireflies_26
+  - first:
+      213: -8306762491823595354
+    second: Fireflies_27
+  - first:
+      213: -3046153165753990451
+    second: Fireflies_28
+  - first:
+      213: -3176139159447551890
+    second: Fireflies_29
+  - first:
+      213: -3427137009297355907
+    second: Fireflies_30
+  - first:
+      213: -1538738393286761432
+    second: Fireflies_31
+  - first:
+      213: 3959530674113349789
+    second: Fireflies_32
+  - first:
+      213: 2144346856032526020
+    second: Fireflies_33
+  - first:
+      213: 6867290240642657327
+    second: Fireflies_34
+  - first:
+      213: -1197020620558029603
+    second: Fireflies_35
+  - first:
+      213: -953400963159632602
+    second: Fireflies_36
+  - first:
+      213: -4514562992364250972
+    second: Fireflies_37
+  - first:
+      213: -8672704136499319560
+    second: Fireflies_38
+  - first:
+      213: 7584706100072819045
+    second: Fireflies_39
+  - first:
+      213: -1024528792433721943
+    second: Fireflies_40
+  - first:
+      213: 3886948298258184014
+    second: Fireflies_41
+  - first:
+      213: 8432021618212874773
+    second: Fireflies_42
+  - first:
+      213: -6476481338011328156
+    second: Fireflies_43
+  - first:
+      213: -1417696286929428697
+    second: Fireflies_44
+  - first:
+      213: 2253396087740608134
+    second: Fireflies_45
+  - first:
+      213: -6362104435977079084
+    second: Fireflies_46
+  - first:
+      213: -1846348602581450379
+    second: Fireflies_47
+  - first:
+      213: -955304560761739847
+    second: Fireflies_48
+  - first:
+      213: -5573605720553833419
+    second: Fireflies_49
+  - first:
+      213: 2659386632258482170
+    second: Fireflies_50
+  - first:
+      213: -6660142709145003590
+    second: Fireflies_51
+  - first:
+      213: -6976759576142517107
+    second: Fireflies_52
+  - first:
+      213: 6571880848941503395
+    second: Fireflies_53
+  - first:
+      213: -1956364167988346056
+    second: Fireflies_54
+  - first:
+      213: 8838373114871199659
+    second: Fireflies_55
+  - first:
+      213: 545205287301201580
+    second: Fireflies_56
+  - first:
+      213: 1879341867885416732
+    second: Fireflies_57
+  - first:
+      213: 1748800932558019707
+    second: Fireflies_58
+  - first:
+      213: 8745895909945635490
+    second: Fireflies_59
+  - first:
+      213: -56530041534603534
+    second: Fireflies_60
+  - first:
+      213: -5579146427090833195
+    second: Fireflies_61
+  - first:
+      213: 5389081028489387398
+    second: Fireflies_62
+  - first:
+      213: 3053231094043312153
+    second: Fireflies_63
+  - first:
+      213: -6161131443646957977
+    second: Fireflies_64
+  - first:
+      213: -4506208010951102508
+    second: Fireflies_65
+  - first:
+      213: 1938030517834445362
+    second: Fireflies_66
+  - first:
+      213: 2460989841288836722
+    second: Fireflies_67
+  - first:
+      213: -5724603226205945063
+    second: Fireflies_68
+  - first:
+      213: -616743388905151782
+    second: Fireflies_69
+  - first:
+      213: -7864034368616661426
+    second: Fireflies_70
+  - first:
+      213: 3147400943237903804
+    second: Fireflies_71
+  - first:
+      213: -1657818641506060089
+    second: Fireflies_72
+  - first:
+      213: -2085450019260758396
+    second: Fireflies_73
+  - first:
+      213: -6149276744074189718
+    second: Fireflies_74
+  - first:
+      213: -2508068778190652946
+    second: Fireflies_75
+  - first:
+      213: -4482731071039189547
+    second: Fireflies_76
+  - first:
+      213: 4036660221848852671
+    second: Fireflies_77
+  - first:
+      213: 2180884635065891741
+    second: Fireflies_78
+  - first:
+      213: 2246241017805799388
+    second: Fireflies_79
+  - first:
+      213: 3763698298753584572
+    second: Fireflies_80
+  - first:
+      213: -4798540213761931825
+    second: Fireflies_81
+  - first:
+      213: -412068114594181540
+    second: Fireflies_82
+  - first:
+      213: -8744787653743831337
+    second: Fireflies_83
+  - first:
+      213: 6552913835258964546
+    second: Fireflies_84
+  - first:
+      213: -3665006339073890406
+    second: Fireflies_85
+  - first:
+      213: -91379175285213291
+    second: Fireflies_86
+  - first:
+      213: -538098196701865061
+    second: Fireflies_87
+  - first:
+      213: 5666444241871305795
+    second: Fireflies_88
+  - first:
+      213: 8729354419101076047
+    second: Fireflies_89
+  - first:
+      213: -4008322416600671326
+    second: Fireflies_90
+  - first:
+      213: 5632534705246175496
+    second: Fireflies_91
+  - first:
+      213: -9066946394294977297
+    second: Fireflies_92
+  - first:
+      213: -7400453380439329974
+    second: Fireflies_93
+  - first:
+      213: 4606454493266974652
+    second: Fireflies_94
+  - first:
+      213: 4106361576441603659
+    second: Fireflies_95
+  - first:
+      213: -1660919592739122182
+    second: Fireflies_96
+  - first:
+      213: -5090861027751120270
+    second: Fireflies_97
+  - first:
+      213: -1852286855223531834
+    second: Fireflies_98
+  - first:
+      213: 2909967795588558634
+    second: Fireflies_99
+  - first:
+      213: 803327154118014255
+    second: Fireflies_100
+  - first:
+      213: -2209465029478647177
+    second: Fireflies_101
+  - first:
+      213: 5993591301875776846
+    second: Fireflies_102
+  - first:
+      213: 2962042861154979131
+    second: Fireflies_103
+  - first:
+      213: -5653930316171368608
+    second: Fireflies_104
+  - first:
+      213: 5542426741313340773
+    second: Fireflies_105
+  - first:
+      213: 7388269489802718991
+    second: Fireflies_106
+  - first:
+      213: -7426711350498247705
+    second: Fireflies_107
+  - first:
+      213: -4121144153953794152
+    second: Fireflies_108
+  - first:
+      213: -8851389162941861340
+    second: Fireflies_109
+  - first:
+      213: 2821531595664975757
+    second: Fireflies_110
+  - first:
+      213: -892204742546982779
+    second: Fireflies_111
+  - first:
+      213: 2783145999354503597
+    second: Fireflies_112
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Fireflies_0
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 995
+        width: 37
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 265561f8d4525e420800000000000000
+      internalID: 2658572170075460962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_1
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 989
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1980281295ef41e50800000000000000
+      internalID: 6779322997867153553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_2
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 980
+        width: 37
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92907da67535a57b0800000000000000
+      internalID: -5234779981945042647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_3
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 997
+        width: 37
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5d465a2627766be0800000000000000
+      internalID: -1484368021369238177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_4
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 987
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37dd729ee111569e0800000000000000
+      internalID: -1628876865766171277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_5
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 990
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a34cd2d16ff69290800000000000000
+      internalID: -7883833302050913370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_6
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 981
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04e32660e6e1defe0800000000000000
+      internalID: -1158236071262011840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_7
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 952
+        width: 34
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a88a19e39f8f0a20800000000000000
+      internalID: 3030798939677427876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_8
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 938
+        width: 32
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0958c8ed64b2dc9d0800000000000000
+      internalID: -2752496213872048752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_9
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 901
+        width: 60
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2d4ca92589678c60800000000000000
+      internalID: 7820335298602880299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_10
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 898
+        width: 35
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7031d0cabecd3af70800000000000000
+      internalID: 9197437768782648071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_11
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 898
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3f110a7e4ea18cc0800000000000000
+      internalID: -3710492965899002051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_12
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 907
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3023c2bb8608c9180800000000000000
+      internalID: -9107263159144795645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_13
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 895
+        width: 37
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fba58dcb63a399d50800000000000000
+      internalID: 6744485923734969023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_14
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 909
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21488ba6f3c4232e0800000000000000
+      internalID: -2147570237045177326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_15
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 895
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c26992423efe5480800000000000000
+      internalID: -8908403521073093947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_16
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 904
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0748f9c5c314cf710800000000000000
+      internalID: 1728328084511229040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_17
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 855
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 469a9498e853b7990800000000000000
+      internalID: -7387251877466232476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_18
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 866
+        width: 35
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc4ba81d68806eac0800000000000000
+      internalID: -3826361458270489396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_19
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 865
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d552dd1a8e8b55a0800000000000000
+      internalID: -6531470110713817640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_20
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 857
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce16554ae47b26660800000000000000
+      internalID: 7377660687978684908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_21
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 861
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a9e4e71f38db0a70800000000000000
+      internalID: 8794360462866442660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_22
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 861
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c680fc3c6b3bf7b90800000000000000
+      internalID: -7241872078237923220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_23
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 867
+        width: 37
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 944d41489acc395b0800000000000000
+      internalID: -5362717702830631863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_24
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 819
+        width: 37
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b5804e9fd8dea050800000000000000
+      internalID: 5813822623926224304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_25
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 827
+        width: 36
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8e9ecd4759251890800000000000000
+      internalID: -7488033350489301362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_26
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 828
+        width: 37
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 714b746dfebfa8270800000000000000
+      internalID: 8253686274620634135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_27
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 823
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a0e059568378bc80800000000000000
+      internalID: -8306762491823595354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_28
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 820
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc24dcfb5d3e9b5d0800000000000000
+      internalID: -3046153165753990451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_29
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 813
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e60cbeb23461ce3d0800000000000000
+      internalID: -3176139159447551890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_30
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 780
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7b8c3c3c0d5070d0800000000000000
+      internalID: -3427137009297355907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_31
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 773
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82423e9759d45aae0800000000000000
+      internalID: -1538738393286761432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_32
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 775
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d980acb6b2413f630800000000000000
+      internalID: 3959530674113349789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_33
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 767
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ce5b05ba1042cd10800000000000000
+      internalID: 2144346856032526020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_34
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 767
+        width: 32
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2c2303e6148d4f50800000000000000
+      internalID: 6867290240642657327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_35
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 742
+        width: 36
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddc22d27614536fe0800000000000000
+      internalID: -1197020620558029603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_36
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 736
+        width: 33
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 625da5610e6d4c2f0800000000000000
+      internalID: -953400963159632602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_37
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 724
+        width: 31
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a8110ca0ec0951c0800000000000000
+      internalID: -4514562992364250972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_38
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 682
+        width: 60
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fca5eda98d54a780800000000000000
+      internalID: -8672704136499319560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_39
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 687
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5692494330a424960800000000000000
+      internalID: 7584706100072819045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_40
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 682
+        width: 35
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9adf3d0dd7428c1f0800000000000000
+      internalID: -1024528792433721943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_41
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 682
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e47fcf122e631f530800000000000000
+      internalID: 3886948298258184014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_42
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 654
+        width: 34
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51a2efbacfe840570800000000000000
+      internalID: 8432021618212874773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_43
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 648
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4616365798aee16a0800000000000000
+      internalID: -6476481338011328156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_44
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 646
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72f5e220db4535ce0800000000000000
+      internalID: -1417696286929428697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_45
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 653
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68ea8048dcba54f10800000000000000
+      internalID: 2253396087740608134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_46
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 609
+        width: 35
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d636ad29b345b7a0800000000000000
+      internalID: -6362104435977079084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_47
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 612
+        width: 35
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57108937ab37066e0800000000000000
+      internalID: -1846348602581450379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_48
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 606
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b56c7b30931eb2f0800000000000000
+      internalID: -955304560761739847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_49
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 596
+        width: 36
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53cbd4c902396a2b0800000000000000
+      internalID: -5573605720553833419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_50
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 612
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aff60305d0a08e420800000000000000
+      internalID: 2659386632258482170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_51
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 566
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab911043e7b6293a0800000000000000
+      internalID: -6660142709145003590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_52
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 554
+        width: 36
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8c68b441229d2f90800000000000000
+      internalID: -6976759576142517107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_53
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 558
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a3d95310d2043b50800000000000000
+      internalID: 6571880848941503395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_54
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 559
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83380cb872999d4e0800000000000000
+      internalID: -1956364167988346056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_55
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 563
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba7b240358538aa70800000000000000
+      internalID: 8838373114871199659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_56
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 568
+        width: 33
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caeb047f155f09700800000000000000
+      internalID: 545205287301201580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_57
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 521
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1154deb873c41a10800000000000000
+      internalID: 1879341867885416732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_58
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 522
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7c1effbe2df44810800000000000000
+      internalID: 1748800932558019707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_59
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 511
+        width: 37
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a2f9da0ef9af5970800000000000000
+      internalID: 8745895909945635490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_60
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 511
+        width: 30
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fe113b0a3a273ff0800000000000000
+      internalID: -56530041534603534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_61
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 520
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d07c5752e3e292b0800000000000000
+      internalID: -5579146427090833195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_62
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 511
+        width: 29
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68d18e094acd9ca40800000000000000
+      internalID: 5389081028489387398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_63
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 480
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91001a9d0814f5a20800000000000000
+      internalID: 3053231094043312153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_64
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 480
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 766fee658934f7aa0800000000000000
+      internalID: -6161131443646957977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_65
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 487
+        width: 37
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4df6d3f50bbb671c0800000000000000
+      internalID: -4506208010951102508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_66
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 472
+        width: 35
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2327363ec7445ea10800000000000000
+      internalID: 1938030517834445362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_67
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 442
+        width: 37
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 276bdd5c831372220800000000000000
+      internalID: 2460989841288836722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_68
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 433
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91380fd22bf1e80b0800000000000000
+      internalID: -5724603226205945063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_69
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 426
+        width: 31
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad2ecbac723e077f0800000000000000
+      internalID: -616743388905151782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_70
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 429
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4ef32d38665dd290800000000000000
+      internalID: -7864034368616661426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_71
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 443
+        width: 37
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb5bc637b70ddab20800000000000000
+      internalID: 3147400943237903804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_72
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 398
+        width: 35
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c8b203aabe3ef8e0800000000000000
+      internalID: -1657818641506060089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_73
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 402
+        width: 37
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4868125b14efe03e0800000000000000
+      internalID: -2085450019260758396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_74
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 399
+        width: 33
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6423eba16169aaa0800000000000000
+      internalID: -6149276744074189718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_75
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 390
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee9b2bb0cbc813dd0800000000000000
+      internalID: -2508068778190652946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_76
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 383
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dd4a1767d32ac1c0800000000000000
+      internalID: -4482731071039189547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_77
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 392
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb8104aa519150830800000000000000
+      internalID: 4036660221848852671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_78
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 340
+        width: 37
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9bb531550f044e10800000000000000
+      internalID: 2180884635065891741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_79
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 347
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdff93afd404c2f10800000000000000
+      internalID: 2246241017805799388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_80
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 355
+        width: 37
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbd03fa69a75b3430800000000000000
+      internalID: 3763698298753584572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_81
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 347
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc50b4e6919286db0800000000000000
+      internalID: -4798540213761931825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_82
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 340
+        width: 37
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5e4956ab3a084af0800000000000000
+      internalID: -412068114594181540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_83
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 344
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d69066f5f544a680800000000000000
+      internalID: -8744787653743831337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_84
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 342
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24a6a521a60a0fa50800000000000000
+      internalID: 6552913835258964546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_85
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 355
+        width: 37
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9722f31728432dc0800000000000000
+      internalID: -3665006339073890406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_86
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 303
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 597b14dcf1b5bbef0800000000000000
+      internalID: -91379175285213291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_87
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 298
+        width: 37
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9b9e438a8a4888f0800000000000000
+      internalID: -538098196701865061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_88
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 309
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34cfb40140143ae40800000000000000
+      internalID: 5666444241871305795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_89
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 298
+        width: 31
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4a81051895e42970800000000000000
+      internalID: 8729354419101076047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_90
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 260
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ab1845cff39f58c0800000000000000
+      internalID: -4008322416600671326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_91
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 265
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8010243d878ca2e40800000000000000
+      internalID: 5632534705246175496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_92
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 273
+        width: 37
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fecf98a0b4cbb2280800000000000000
+      internalID: -9066946394294977297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_93
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 221
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a43331a1cde4c4990800000000000000
+      internalID: -7400453380439329974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_94
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 212
+        width: 36
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb71e21a4f96def30800000000000000
+      internalID: 4606454493266974652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_95
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 226
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b466d1be81abcf830800000000000000
+      internalID: 4106361576441603659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_96
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 212
+        width: 37
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af35c4a2e6a33f8e0800000000000000
+      internalID: -1660919592739122182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_97
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 170
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 272b3082ed0a959b0800000000000000
+      internalID: -5090861027751120270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_98
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 186
+        width: 35
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c6a6444bea5b46e0800000000000000
+      internalID: -1852286855223531834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_99
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 180
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2fe1ebda48426820800000000000000
+      internalID: 2909967795588558634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_100
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 146
+        width: 37
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2531ab5acdf52b00800000000000000
+      internalID: 803327154118014255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_101
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 138
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77af64e03476651e0800000000000000
+      internalID: -2209465029478647177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_102
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 93
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4d3d2d98838d2350800000000000000
+      internalID: 5993591301875776846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_103
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 94
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3dcf94e94a4b1920800000000000000
+      internalID: 2962042861154979131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_104
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 84
+        width: 37
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0672bcf45543981b0800000000000000
+      internalID: -5653930316171368608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_105
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 42
+        width: 36
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5658b9591c7aaec40800000000000000
+      internalID: 5542426741313340773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_106
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 51
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0f2c8cc4f7688660800000000000000
+      internalID: 7388269489802718991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_107
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 42
+        width: 37
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ebb03800650fe890800000000000000
+      internalID: -7426711350498247705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_108
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 3
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 897086b0a31cec6c0800000000000000
+      internalID: -4121144153953794152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_109
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 0
+        width: 37
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 422bb16f37c892580800000000000000
+      internalID: -8851389162941861340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_110
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 14
+        width: 34
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d87e6228908182720800000000000000
+      internalID: 2821531595664975757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_111
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 4
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 588719583804e93f0800000000000000
+      internalID: -892204742546982779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fireflies_112
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 4
+        width: 33
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da123996a88bf9620800000000000000
+      internalID: 2783145999354503597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Fireflies_0: 2658572170075460962
+      Fireflies_1: 6779322997867153553
+      Fireflies_10: 9197437768782648071
+      Fireflies_100: 803327154118014255
+      Fireflies_101: -2209465029478647177
+      Fireflies_102: 5993591301875776846
+      Fireflies_103: 2962042861154979131
+      Fireflies_104: -5653930316171368608
+      Fireflies_105: 5542426741313340773
+      Fireflies_106: 7388269489802718991
+      Fireflies_107: -7426711350498247705
+      Fireflies_108: -4121144153953794152
+      Fireflies_109: -8851389162941861340
+      Fireflies_11: -3710492965899002051
+      Fireflies_110: 2821531595664975757
+      Fireflies_111: -892204742546982779
+      Fireflies_112: 2783145999354503597
+      Fireflies_12: -9107263159144795645
+      Fireflies_13: 6744485923734969023
+      Fireflies_14: -2147570237045177326
+      Fireflies_15: -8908403521073093947
+      Fireflies_16: 1728328084511229040
+      Fireflies_17: -7387251877466232476
+      Fireflies_18: -3826361458270489396
+      Fireflies_19: -6531470110713817640
+      Fireflies_2: -5234779981945042647
+      Fireflies_20: 7377660687978684908
+      Fireflies_21: 8794360462866442660
+      Fireflies_22: -7241872078237923220
+      Fireflies_23: -5362717702830631863
+      Fireflies_24: 5813822623926224304
+      Fireflies_25: -7488033350489301362
+      Fireflies_26: 8253686274620634135
+      Fireflies_27: -8306762491823595354
+      Fireflies_28: -3046153165753990451
+      Fireflies_29: -3176139159447551890
+      Fireflies_3: -1484368021369238177
+      Fireflies_30: -3427137009297355907
+      Fireflies_31: -1538738393286761432
+      Fireflies_32: 3959530674113349789
+      Fireflies_33: 2144346856032526020
+      Fireflies_34: 6867290240642657327
+      Fireflies_35: -1197020620558029603
+      Fireflies_36: -953400963159632602
+      Fireflies_37: -4514562992364250972
+      Fireflies_38: -8672704136499319560
+      Fireflies_39: 7584706100072819045
+      Fireflies_4: -1628876865766171277
+      Fireflies_40: -1024528792433721943
+      Fireflies_41: 3886948298258184014
+      Fireflies_42: 8432021618212874773
+      Fireflies_43: -6476481338011328156
+      Fireflies_44: -1417696286929428697
+      Fireflies_45: 2253396087740608134
+      Fireflies_46: -6362104435977079084
+      Fireflies_47: -1846348602581450379
+      Fireflies_48: -955304560761739847
+      Fireflies_49: -5573605720553833419
+      Fireflies_5: -7883833302050913370
+      Fireflies_50: 2659386632258482170
+      Fireflies_51: -6660142709145003590
+      Fireflies_52: -6976759576142517107
+      Fireflies_53: 6571880848941503395
+      Fireflies_54: -1956364167988346056
+      Fireflies_55: 8838373114871199659
+      Fireflies_56: 545205287301201580
+      Fireflies_57: 1879341867885416732
+      Fireflies_58: 1748800932558019707
+      Fireflies_59: 8745895909945635490
+      Fireflies_6: -1158236071262011840
+      Fireflies_60: -56530041534603534
+      Fireflies_61: -5579146427090833195
+      Fireflies_62: 5389081028489387398
+      Fireflies_63: 3053231094043312153
+      Fireflies_64: -6161131443646957977
+      Fireflies_65: -4506208010951102508
+      Fireflies_66: 1938030517834445362
+      Fireflies_67: 2460989841288836722
+      Fireflies_68: -5724603226205945063
+      Fireflies_69: -616743388905151782
+      Fireflies_7: 3030798939677427876
+      Fireflies_70: -7864034368616661426
+      Fireflies_71: 3147400943237903804
+      Fireflies_72: -1657818641506060089
+      Fireflies_73: -2085450019260758396
+      Fireflies_74: -6149276744074189718
+      Fireflies_75: -2508068778190652946
+      Fireflies_76: -4482731071039189547
+      Fireflies_77: 4036660221848852671
+      Fireflies_78: 2180884635065891741
+      Fireflies_79: 2246241017805799388
+      Fireflies_8: -2752496213872048752
+      Fireflies_80: 3763698298753584572
+      Fireflies_81: -4798540213761931825
+      Fireflies_82: -412068114594181540
+      Fireflies_83: -8744787653743831337
+      Fireflies_84: 6552913835258964546
+      Fireflies_85: -3665006339073890406
+      Fireflies_86: -91379175285213291
+      Fireflies_87: -538098196701865061
+      Fireflies_88: 5666444241871305795
+      Fireflies_89: 8729354419101076047
+      Fireflies_9: 7820335298602880299
+      Fireflies_90: -4008322416600671326
+      Fireflies_91: 5632534705246175496
+      Fireflies_92: -9066946394294977297
+      Fireflies_93: -7400453380439329974
+      Fireflies_94: 4606454493266974652
+      Fireflies_95: 4106361576441603659
+      Fireflies_96: -1660919592739122182
+      Fireflies_97: -5090861027751120270
+      Fireflies_98: -1852286855223531834
+      Fireflies_99: 2909967795588558634
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

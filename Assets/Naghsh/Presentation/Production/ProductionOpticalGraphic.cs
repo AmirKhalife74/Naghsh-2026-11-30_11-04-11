@@ -189,7 +189,7 @@ namespace Naghsh.Presentation
             foreach (var path in solver.Paths)
             {
                 if (++shown > 2048) break;
-                var colour = Display(path.Energy, path.Reflections > 0 ? 0.5f : 0.34f);
+                var colour = Display(path.Energy, path.Reflections > 0 ? 0.56f : 0.47f);
                 Quad(vh, V(path.Start), V(path.End), path.Reflections > 0 ? 2.4f : 1.6f, colour);
             }
             if (solver.Paths.Count > 0)
@@ -207,8 +207,8 @@ namespace Naghsh.Presentation
                 var state = solver.Receivers[receiver.Id];
                 if (!state.Illuminated) continue;
                 var centre = V(solver.WorldPosition(receiver.Position, receiver.OwnerId));
-                Disc(vh, centre, receiver.Radius * 1.6f, Display(state.Energy, state.Activated ? 0.4f : 0.22f));
-                Disc(vh, centre, receiver.Radius * 0.8f, Display(state.Energy, 0.55f));
+                Disc(vh, centre, receiver.Radius * 1.6f, Display(state.Energy, state.Activated ? 0.16f : 0.09f));
+                Disc(vh, centre, receiver.Radius * 0.8f, Display(state.Energy, 0.23f));
             }
         }
     }

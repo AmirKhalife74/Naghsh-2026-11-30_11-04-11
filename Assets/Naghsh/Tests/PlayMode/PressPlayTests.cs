@@ -143,7 +143,10 @@ namespace Naghsh.Tests
             Capture("05-complete");
             yield return new WaitForSecondsRealtime(1.4f);
             yield return null;
-            Assert.IsNotNull(Object.FindAnyObjectByType<MenuController>());
+            Assert.IsTrue(game.Hud.Progress.IsUnlocked(1));
+            Assert.AreEqual(1,game.ProductionIndex);
+            Assert.AreEqual("garden-night",game.Session.Definition.Id);
+            Assert.IsFalse(game.Hud.Progress.IsCompleted(1));
         }
 
         // Opt-in portrait capture of the live Canvas, including its masks, UI and entity views.

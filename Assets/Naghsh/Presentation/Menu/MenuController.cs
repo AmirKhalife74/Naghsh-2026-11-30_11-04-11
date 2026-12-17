@@ -55,6 +55,8 @@ namespace Naghsh.Presentation
             if (settings == null) settings = new AppSettings();
             if (progress == null) progress = new ProductionProgress();
             if (catalog == null) catalog = Resources.Load<ProductionCatalogAsset>("ProductionCatalog");
+            if (Debug.isDebugBuild && catalog != null)
+                Debug.Log($"NAGHSH catalog={catalog.Count} completed={progress.CompletedCount(catalog.Count)} nextIndex={progress.FirstUnfinished(catalog.Count)}");
             Build();
             Show(Screen.Main);
         }
@@ -308,6 +310,7 @@ namespace Naghsh.Presentation
         public void LaunchLevel(int index)
         {
             if (catalog == null || index < 0 || index >= catalog.Count) { SetStatus("No levels are available yet."); return; }
+            if (!progress.IsUnlocked(index)) { SetStatus("Finish the previous level first."); return; }
             ProductionLaunch.RequestLevel(index);
             UnityEngine.SceneManagement.SceneManager.LoadScene(gameplayScene);
         }
@@ -373,10 +376,11 @@ namespace Naghsh.Presentation
             var count = catalog != null ? catalog.Count : 0;
             for (var i = 0; i < count; i++)
             {
-                var asset = catalog.LevelAt(i);
+
                 var done = progress.IsCompleted(i);
                 var button = ProductionTheme.Button(levelGrid, "Level " + (i + 1), (i + 1).ToString(System.Globalization.CultureInfo.InvariantCulture),
                     done ? ProductionTheme.Turquoise : ProductionTheme.Parchment, done ? ProductionTheme.Ivory : ProductionTheme.Charcoal, 30);
+                button.interactable = progress.IsUnlocked(i);
                 var index = i;
                 button.onClick.AddListener(() => LaunchLevel(index));
             }

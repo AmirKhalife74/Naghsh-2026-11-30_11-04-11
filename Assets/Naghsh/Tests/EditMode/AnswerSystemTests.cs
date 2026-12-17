@@ -118,6 +118,29 @@ namespace Naghsh.Tests
             Assert.IsNull(hints.Next());
         }
 
+        [TestCase(0,0)]
+        [TestCase(1,1)]
+        [TestCase(31,1)]
+        [TestCase(2,0)]
+        public void LegacySlotsDoNotCompleteNewPuzzles(int legacy, int carried)
+        {
+            var store = new MemoryStore();
+            store.Write(ProductionProgress.LegacyKey, legacy);
+            var save = new ProductionProgress(store);
+            Assert.AreEqual(carried, save.Mask);
+            Assert.AreEqual(carried, save.FirstUnfinished(2));
+            Assert.AreEqual(carried == 1, save.IsUnlocked(1));
+            Assert.IsFalse(save.IsCompleted(1));
+            save.MarkCompleted(0);
+            Assert.IsTrue(new ProductionProgress(store).IsUnlocked(1));
+            save.MarkCompleted(1);
+            Assert.AreEqual(3, new ProductionProgress(store).Mask);
+            Assert.AreEqual(legacy, store.Read(ProductionProgress.LegacyKey, -1));
+            save.Clear();
+            Assert.AreEqual(0, new ProductionProgress(store).Mask);
+            Assert.AreEqual(legacy, store.Read(ProductionProgress.LegacyKey, -1));
+        }
+
         private sealed class MemoryStore : IProgressStore
         {
             private readonly Dictionary<string, int> values = new Dictionary<string, int>();

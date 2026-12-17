@@ -73,7 +73,7 @@ namespace Naghsh.Presentation
             gameplayClock = new ManualGameplayClock();
             Session = new GameSession(gameplayClock); Session.Initialize();
             Session.EventRaised += OnPuzzleEvent;
-            if ((turnClip || snapClip) && new AppSettings().SoundEnabled)
+            if (new AppSettings().SoundEnabled)
             {
                 effects = gameObject.AddComponent<AudioSource>();
                 effects.playOnAwake = false;
@@ -154,6 +154,8 @@ namespace Naghsh.Presentation
         {
             if (ProductionLevelCount == 0) { ReportLoadError("No production levels are available yet."); ReturnToMenu(); return; }
             var clamped = Math.Max(0, Math.Min(ProductionLevelCount - 1, index));
+            if (Hud != null && !Hud.Progress.IsUnlocked(clamped))
+                clamped = Hud.Progress.FirstUnfinished(ProductionLevelCount);
             var asset = ProductionAssetAt(clamped);
             if (asset == null) { ReportLoadError("Production level is missing."); ReturnToMenu(); return; }
             LoadAsset(asset, clamped, true);
@@ -338,6 +340,8 @@ namespace Naghsh.Presentation
                 if (puzzleEvent is EntityRotatedEvent && turnClip && Session.Interactions.Gesture != ActiveGesture.Rotating)
                     effects.PlayOneShot(turnClip);
             }
+            if (IsProductionLevel && Debug.isDebugBuild && puzzleEvent.Kind == PuzzleEventKind.Started)
+                Debug.Log($"NAGHSH started level={puzzleEvent.LevelId}");
             if (puzzleEvent is SymbolRevealedEvent) RenderSymbolBank();
             if(puzzleEvent.Kind==PuzzleEventKind.Completed&&liquidVisuals!=null){liquidVisuals.gameObject.SetActive(false);Destroy(liquidVisuals.gameObject);liquidVisuals=null;}
             if(puzzleEvent.Kind==PuzzleEventKind.Completed&&opticalVisuals!=null){opticalVisuals.gameObject.SetActive(false);Destroy(opticalVisuals.gameObject);opticalVisuals=null;}
@@ -350,6 +354,11 @@ namespace Naghsh.Presentation
             {
                 status.text = "Feedback: " + request.RequestId;
                 if (request.RequestKind == PresentationRequestKind.Visual && request.EntityId != null) GetEntityView(request.EntityId)?.RequestFeedback();
+                if (IsProductionLevel && effects && request.RequestKind == PresentationRequestKind.Sound)
+                {
+                    var clip = Resources.Load<AudioClip>("NaghshSounds/" + request.RequestId);
+                    if (clip) effects.PlayOneShot(clip);
+                }
                 FeedbackRequested?.Invoke(request);
             }
             if (puzzleEvent.Kind == PuzzleEventKind.Unloaded) { PhysicsAdapter=null; ClearViews(); bindings = null; }

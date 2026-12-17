@@ -356,6 +356,7 @@ namespace Naghsh.Presentation
         {
             for (var i = 0; i < levelPlates.Count; i++)
             {
+                levelButtons[i].interactable = progress.IsUnlocked(i);
                 var done = progress.IsCompleted(i);
                 levelPlates[i].color = done
                     ? new Color(ProductionTheme.Turquoise.r, ProductionTheme.Turquoise.g, ProductionTheme.Turquoise.b, 0.95f)

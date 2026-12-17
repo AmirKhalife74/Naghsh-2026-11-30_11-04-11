@@ -181,7 +181,7 @@ namespace Naghsh.Editor
             Configure();
             Directory.CreateDirectory("Builds/Android");
             var report = BuildPipeline.BuildPlayer(new BuildPlayerOptions {
-                scenes = new[] { "Assets/Naghsh/Scenes/MainMenu.unity", ScenePath }, locationPathName = "Builds/Android/Naghsh-press-development.apk",
+                scenes = new[] { "Assets/Naghsh/Scenes/MainMenu.unity", ScenePath }, locationPathName = "Builds/Android/Naghsh-garden-development.apk",
                 target = BuildTarget.Android, options = BuildOptions.Development
             });
             File.WriteAllText("Builds/Android/build-result.txt", $"{report.summary.result}\nErrors: {report.summary.totalErrors}\n");

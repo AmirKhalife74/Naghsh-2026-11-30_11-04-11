@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Naghsh.Content::Naghsh.Content.ProductionCatalogAsset
   levels:
   - {fileID: 11400000, guid: 2e515a008c8364b658d6c2257cea612e, type: 2}
+  - {fileID: 11400000, guid: e11a152b15b354e5f8b5a9a9ae626d4e, type: 2}

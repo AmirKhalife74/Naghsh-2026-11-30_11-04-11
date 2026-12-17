@@ -1,0 +1,5825 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584df451bd4d5433faa06810e35123c1, type: 3}
+  m_Name: garden-night
+  m_EditorClassIdentifier: Naghsh.Content::Naghsh.Content.LevelAsset
+  levelId: garden-night
+  schemaVersion: 1
+  contentRevision: 1
+  displayName: The Garden After Dusk
+  entities:
+  - id: night
+    assetId: garden-night
+    prefab: {fileID: 6503246093642559100, guid: c41cf4fa2afa5426585fd865c3dddb03, type: 3}
+    position: {x: 0, y: 0}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 720, y: 1300}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: upper-border
+    assetId: garden-upper-border
+    prefab: {fileID: 2346757372080991927, guid: 13b357a0455654be996249bf764286f0, type: 3}
+    position: {x: 0, y: 434}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 700, y: 96}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: lower-border
+    assetId: garden-lower-border
+    prefab: {fileID: 7076652065518340859, guid: 8f96e756031ba456f9eb447a91517502, type: 3}
+    position: {x: 0, y: -434}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 700, y: 96}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: court
+    assetId: garden-court
+    prefab: {fileID: 7980688917747532448, guid: f4a5d1226e3654ce1a494e34b389f5ba, type: 3}
+    position: {x: 0, y: 0}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 700, y: 780}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: chain0
+    assetId: garden-chain0
+    prefab: {fileID: 3316982417619602472, guid: f4a991fbb5f4940b79d29b568e0565ba, type: 3}
+    position: {x: -216, y: 0}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 26, y: 526}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: lamp0
+    assetId: garden-lamp0
+    prefab: {fileID: 1754064282132394471, guid: e17b24eab01e14dc58ada98613d2da34, type: 3}
+    position: {x: -216, y: -109}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 124, y: 148}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 1
+        axis: 2
+        bounded: 1
+        minimum: {x: -216, y: -188}
+        maximum: {x: -216, y: 188}
+        startThreshold: 5
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: chain1
+    assetId: garden-chain1
+    prefab: {fileID: 2725101574855730069, guid: 6c4ef81365afb4d189d6a2da4a52dbca, type: 3}
+    position: {x: -84, y: 0}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 26, y: 526}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: lamp1
+    assetId: garden-lamp1
+    prefab: {fileID: 614933397174807488, guid: d14aad2a1582e4c719b6dd8109c9cc89, type: 3}
+    position: {x: -84, y: 120}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 124, y: 148}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 1
+        axis: 2
+        bounded: 1
+        minimum: {x: -84, y: -188}
+        maximum: {x: -84, y: 188}
+        startThreshold: 5
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: chain2
+    assetId: garden-chain2
+    prefab: {fileID: 1215048836769548369, guid: 779445f176e9e4acdb27eb7478712ffd, type: 3}
+    position: {x: 48, y: 0}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 26, y: 526}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: lamp2
+    assetId: garden-lamp2
+    prefab: {fileID: 295245520859786884, guid: 53e3fe3e01e5647f2b31fff8deb3b9f0, type: 3}
+    position: {x: 48, y: 0}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 124, y: 148}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 1
+        axis: 2
+        bounded: 1
+        minimum: {x: 48, y: -188}
+        maximum: {x: 48, y: 188}
+        startThreshold: 5
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: halo0
+    assetId: garden-halo0
+    prefab: {fileID: 3522233422354809297, guid: 6c07cbb3c51a549e2aecf850aab007b3, type: 3}
+    position: {x: 210, y: 165}
+    initiallyVisible: 0
+    rotation: 0
+    size: {x: 218, y: 218}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: rim0
+    assetId: garden-rim0
+    prefab: {fileID: 5124880335550763717, guid: 7727343199a7647f7a0ff73a73807818, type: 3}
+    position: {x: 210, y: 165}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 102, y: 102}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: bud0
+    assetId: garden-bud0
+    prefab: {fileID: 2891643756490328792, guid: bb7767b7eb8a94e148e4396d21963146, type: 3}
+    position: {x: 210, y: 165}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 72, y: 72}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: bloom0
+    assetId: garden-bloom0
+    prefab: {fileID: 5439545659832016763, guid: 072140bb7bf8549a5bb0a9fcdde6a03e, type: 3}
+    position: {x: 210, y: 165}
+    initiallyVisible: 0
+    rotation: 0
+    size: {x: 108, y: 108}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: jewel00
+    assetId: garden-jewel00
+    prefab: {fileID: 8180753688397990638, guid: 10eccb557e91f4691bf1a510eea8fe34, type: 3}
+    position: {x: 107, y: 186}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 13, y: 19}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: jewel01
+    assetId: garden-jewel01
+    prefab: {fileID: 7937094751786308926, guid: b37cf29715dee43d8855458ab525c765, type: 3}
+    position: {x: 125, y: 186}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 13, y: 19}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: jewel02
+    assetId: garden-jewel02
+    prefab: {fileID: 6974253207981648404, guid: a3c593f38992048a2bc9e50c7c93efcc, type: 3}
+    position: {x: 143, y: 186}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 13, y: 19}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: reflection0
+    assetId: garden-reflection0
+    prefab: {fileID: 7407585044789527369, guid: bf2fab39cee9a4d4c8296659b6e8cead, type: 3}
+    position: {x: -171, y: -295}
+    initiallyVisible: 0
+    rotation: 0
+    size: {x: 148, y: 148}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: pool0
+    assetId: garden-pool0
+    prefab: {fileID: 4748866743749416708, guid: c98f9ee1d8ff54dda852c0a9100acd7a, type: 3}
+    position: {x: -171, y: -295}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 92, y: 92}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: spark0
+    assetId: garden-spark0
+    prefab: {fileID: 3494662099735739526, guid: 850e5aef7e9ce4a7bb611c110a48fb4d, type: 3}
+    position: {x: -171, y: -295}
+    initiallyVisible: 0
+    rotation: 0
+    size: {x: 20, y: 26}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: seal0
+    assetId: garden-seal0
+    prefab: {fileID: 8585200606184644440, guid: 27dc20a74d4bd444f92ca8fff93739a8, type: 3}
+    position: {x: -171, y: -295}
+    initiallyVisible: 0
+    rotation: 0
+    size: {x: 58, y: 58}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: halo1
+    assetId: garden-halo1
+    prefab: {fileID: 3332442382711444610, guid: 39325565b67af4a93972f816bea0a26f, type: 3}
+    position: {x: 210, y: 55}
+    initiallyVisible: 0
+    rotation: 0
+    size: {x: 218, y: 218}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: rim1
+    assetId: garden-rim1
+    prefab: {fileID: 7805981703793344888, guid: bc828ed0b7ce040efb782bf25c5945b5, type: 3}
+    position: {x: 210, y: 55}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 102, y: 102}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: bud1
+    assetId: garden-bud1
+    prefab: {fileID: 9011163121475597779, guid: 9433d77deac8d44f1b80f05304a64090, type: 3}
+    position: {x: 210, y: 55}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 72, y: 72}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: bloom1
+    assetId: garden-bloom1
+    prefab: {fileID: 5203256797748429917, guid: cd530a8d81d864d10b754cfe26af2a8b, type: 3}
+    position: {x: 210, y: 55}
+    initiallyVisible: 0
+    rotation: 0
+    size: {x: 108, y: 108}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: jewel10
+    assetId: garden-jewel10
+    prefab: {fileID: 5898121383835831904, guid: 42a8ffd3df6464fd0a3d9ed34f905ee7, type: 3}
+    position: {x: 107, y: 76}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 13, y: 19}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: jewel11
+    assetId: garden-jewel11
+    prefab: {fileID: 8328760888953013836, guid: 51c44b775621b4c0eb613aeb856a1730, type: 3}
+    position: {x: 125, y: 76}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 13, y: 19}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: jewel12
+    assetId: garden-jewel12
+    prefab: {fileID: 3899602898080682663, guid: a2d1ee99beb684b1b91e510a32bd41c2, type: 3}
+    position: {x: 143, y: 76}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 13, y: 19}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: reflection1
+    assetId: garden-reflection1
+    prefab: {fileID: 8521231888565991219, guid: 4df04032ee89d4484bfe209eeb854289, type: 3}
+    position: {x: -57, y: -295}
+    initiallyVisible: 0
+    rotation: 0
+    size: {x: 148, y: 148}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: pool1
+    assetId: garden-pool1
+    prefab: {fileID: 380923840202577833, guid: ee13bc3eb996640cc84ebe6df4d44115, type: 3}
+    position: {x: -57, y: -295}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 92, y: 92}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: spark1
+    assetId: garden-spark1
+    prefab: {fileID: 1411074869037909435, guid: 96cac6a4a42734bb4b21eceb93ed9a7c, type: 3}
+    position: {x: -57, y: -295}
+    initiallyVisible: 0
+    rotation: 0
+    size: {x: 20, y: 26}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: seal1
+    assetId: garden-seal1
+    prefab: {fileID: 795923378048597691, guid: 79cff6aa9ef964828bb2c092d1635cfe, type: 3}
+    position: {x: -57, y: -295}
+    initiallyVisible: 0
+    rotation: 0
+    size: {x: 58, y: 58}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: halo2
+    assetId: garden-halo2
+    prefab: {fileID: 7936899117516686653, guid: 3ebbecb0d6de54408a97f1bcf9c03d72, type: 3}
+    position: {x: 210, y: -55}
+    initiallyVisible: 0
+    rotation: 0
+    size: {x: 218, y: 218}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: rim2
+    assetId: garden-rim2
+    prefab: {fileID: 5529930744968806457, guid: 7697ccc9b3005463ea55e04cbb6c5907, type: 3}
+    position: {x: 210, y: -55}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 102, y: 102}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: bud2
+    assetId: garden-bud2
+    prefab: {fileID: 3461423818353915821, guid: 4cc0c9825d4f7418c8980a86677f4848, type: 3}
+    position: {x: 210, y: -55}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 72, y: 72}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: bloom2
+    assetId: garden-bloom2
+    prefab: {fileID: 4032217684104541022, guid: 12c04a5d685da419c9dd27b15821efe4, type: 3}
+    position: {x: 210, y: -55}
+    initiallyVisible: 0
+    rotation: 0
+    size: {x: 108, y: 108}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: jewel20
+    assetId: garden-jewel20
+    prefab: {fileID: 1317969302599830877, guid: e8bd60c1ac07141fb88105210a6ba065, type: 3}
+    position: {x: 107, y: -34}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 13, y: 19}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: jewel21
+    assetId: garden-jewel21
+    prefab: {fileID: 6095541678650468775, guid: 588094b05349141f59a9534ec7139c85, type: 3}
+    position: {x: 125, y: -34}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 13, y: 19}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: jewel22
+    assetId: garden-jewel22
+    prefab: {fileID: 8879903275511477288, guid: 42d64d82bfb2f4833ba5d19eb393a71c, type: 3}
+    position: {x: 143, y: -34}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 13, y: 19}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: reflection2
+    assetId: garden-reflection2
+    prefab: {fileID: 24968525242624282, guid: 7bcfa3df99f464c60b2ba8ce90e902be, type: 3}
+    position: {x: 57, y: -295}
+    initiallyVisible: 0
+    rotation: 0
+    size: {x: 148, y: 148}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: pool2
+    assetId: garden-pool2
+    prefab: {fileID: 8139064551078940548, guid: c490ecf70b41e480c84f42b044b389be, type: 3}
+    position: {x: 57, y: -295}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 92, y: 92}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: spark2
+    assetId: garden-spark2
+    prefab: {fileID: 3809101239904842264, guid: fe7f252bac7be4391bcf2988c7a3abc6, type: 3}
+    position: {x: 57, y: -295}
+    initiallyVisible: 0
+    rotation: 0
+    size: {x: 20, y: 26}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: seal2
+    assetId: garden-seal2
+    prefab: {fileID: 4773666306674236088, guid: 0e4e5f6add66e42fa9f583adca6a0013, type: 3}
+    position: {x: 57, y: -295}
+    initiallyVisible: 0
+    rotation: 0
+    size: {x: 58, y: 58}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: halo3
+    assetId: garden-halo3
+    prefab: {fileID: 4894708748448246746, guid: 1ea3c93adc23946a1ad25b42d046d38a, type: 3}
+    position: {x: 210, y: -165}
+    initiallyVisible: 0
+    rotation: 0
+    size: {x: 218, y: 218}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: rim3
+    assetId: garden-rim3
+    prefab: {fileID: 7699596573283173623, guid: 0e97f982f4808477bbab72c28725bb56, type: 3}
+    position: {x: 210, y: -165}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 102, y: 102}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: bud3
+    assetId: garden-bud3
+    prefab: {fileID: 8449914506173385482, guid: 97686bd05e7e349bc8377dedada787e6, type: 3}
+    position: {x: 210, y: -165}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 72, y: 72}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: bloom3
+    assetId: garden-bloom3
+    prefab: {fileID: 3333505271190734697, guid: 9ad7d406d30d54a98b89b361b00e94a0, type: 3}
+    position: {x: 210, y: -165}
+    initiallyVisible: 0
+    rotation: 0
+    size: {x: 108, y: 108}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: jewel30
+    assetId: garden-jewel30
+    prefab: {fileID: 970694874885274226, guid: a1502a1a9b2b74656aca9273b0859bc4, type: 3}
+    position: {x: 107, y: -144}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 13, y: 19}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: jewel31
+    assetId: garden-jewel31
+    prefab: {fileID: 6991452483192550323, guid: bcf3591b986b048a7afdbc89a0c3432d, type: 3}
+    position: {x: 125, y: -144}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 13, y: 19}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: jewel32
+    assetId: garden-jewel32
+    prefab: {fileID: 6680536100256052396, guid: 7b326dbf82111438989838646f6818ad, type: 3}
+    position: {x: 143, y: -144}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 13, y: 19}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: reflection3
+    assetId: garden-reflection3
+    prefab: {fileID: 3244156892423175335, guid: 19a6ac5a58a6e4a96b7df630e37140a5, type: 3}
+    position: {x: 171, y: -295}
+    initiallyVisible: 0
+    rotation: 0
+    size: {x: 148, y: 148}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: pool3
+    assetId: garden-pool3
+    prefab: {fileID: 4114800942763264119, guid: bcfc1edd13d44419290aca8c0c9fa6be, type: 3}
+    position: {x: 171, y: -295}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 92, y: 92}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: spark3
+    assetId: garden-spark3
+    prefab: {fileID: 3689365064542610506, guid: 6a62e3a0fe6dc4c6fa837250bed900d1, type: 3}
+    position: {x: 171, y: -295}
+    initiallyVisible: 0
+    rotation: 0
+    size: {x: 20, y: 26}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: seal3
+    assetId: garden-seal3
+    prefab: {fileID: 3839183191047039921, guid: 354896e7e197f4a0f8216c7601c55d7f, type: 3}
+    position: {x: 171, y: -295}
+    initiallyVisible: 0
+    rotation: 0
+    size: {x: 58, y: 58}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: motes
+    assetId: garden-motes
+    prefab: {fileID: 3463711729232861574, guid: fe6764c5515174784ab6878472dee54a, type: 3}
+    position: {x: 0, y: 4}
+    initiallyVisible: 0
+    rotation: 0
+    size: {x: 595, y: 575}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  symbols:
+  - id: sun
+    displayText: sun
+  - id: seed
+    displayText: seed
+  - id: rain
+    displayText: rain
+  - id: flower
+    displayText: flower
+  - id: moon
+    displayText: moon
+  - id: eye
+    displayText: eye
+  answerSymbolIds:
+  - eye
+  - flower
+  - moon
+  - seed
+  requireAnswerReveal: 1
+  answerOrdered: 1
+  hints:
+  - id: chain
+    text: The chains run past the flowers. Can the lights follow them?
+  - id: colour
+    text: A flower remembers the light that matches its petals.
+  - id: gems
+    text: Gold inlays show which chains to use, in order from the left.
+  hintIds: []
+  ruleIds: []
+  snapTargets: []
+  variables: []
+  rules:
+  - id: open0
+    enabled: 1
+    trigger:
+      kind: 42
+      fieldId: 
+      sourceId: 
+      receiverId: cup0
+      liquidTargetId: 
+      entityId: 
+      targetId: 
+      otherEntityId: 
+      variableId: 
+      timerId: 
+      symbolId: 
+      stateName: 
+      filterBoolean: 0
+      boolean: 0
+      filterValue: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      filterNumber: 0
+      number: 0
+      tolerance: 0
+      comparison: 0
+      filterBodyMode: 0
+      bodyMode: 2
+    conditions: []
+    actions:
+    - kind: 4
+      entityId: bud0
+      referenceId: 
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 3
+      entityId: halo0
+      referenceId: 
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 3
+      entityId: reflection0
+      referenceId: 
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 3
+      entityId: spark0
+      referenceId: 
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 3
+      entityId: bloom0
+      referenceId: 
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 15
+      entityId: 
+      referenceId: 
+      text: glass0
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    priority: 0
+    policy: 0
+    maximumExecutions: 1
+    cooldown: 0
+  - id: open1
+    enabled: 1
+    trigger:
+      kind: 42
+      fieldId: 
+      sourceId: 
+      receiverId: cup1
+      liquidTargetId: 
+      entityId: 
+      targetId: 
+      otherEntityId: 
+      variableId: 
+      timerId: 
+      symbolId: 
+      stateName: 
+      filterBoolean: 0
+      boolean: 0
+      filterValue: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      filterNumber: 0
+      number: 0
+      tolerance: 0
+      comparison: 0
+      filterBodyMode: 0
+      bodyMode: 2
+    conditions: []
+    actions:
+    - kind: 4
+      entityId: bud1
+      referenceId: 
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 3
+      entityId: halo1
+      referenceId: 
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 3
+      entityId: reflection1
+      referenceId: 
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 3
+      entityId: spark1
+      referenceId: 
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 3
+      entityId: bloom1
+      referenceId: 
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 15
+      entityId: 
+      referenceId: 
+      text: glass1
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    priority: 0
+    policy: 0
+    maximumExecutions: 1
+    cooldown: 0
+  - id: open2
+    enabled: 1
+    trigger:
+      kind: 42
+      fieldId: 
+      sourceId: 
+      receiverId: cup2
+      liquidTargetId: 
+      entityId: 
+      targetId: 
+      otherEntityId: 
+      variableId: 
+      timerId: 
+      symbolId: 
+      stateName: 
+      filterBoolean: 0
+      boolean: 0
+      filterValue: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      filterNumber: 0
+      number: 0
+      tolerance: 0
+      comparison: 0
+      filterBodyMode: 0
+      bodyMode: 2
+    conditions: []
+    actions:
+    - kind: 4
+      entityId: bud2
+      referenceId: 
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 3
+      entityId: halo2
+      referenceId: 
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 3
+      entityId: reflection2
+      referenceId: 
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 3
+      entityId: spark2
+      referenceId: 
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 3
+      entityId: bloom2
+      referenceId: 
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 15
+      entityId: 
+      referenceId: 
+      text: glass2
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    priority: 0
+    policy: 0
+    maximumExecutions: 1
+    cooldown: 0
+  - id: open3
+    enabled: 1
+    trigger:
+      kind: 42
+      fieldId: 
+      sourceId: 
+      receiverId: cup3
+      liquidTargetId: 
+      entityId: 
+      targetId: 
+      otherEntityId: 
+      variableId: 
+      timerId: 
+      symbolId: 
+      stateName: 
+      filterBoolean: 0
+      boolean: 0
+      filterValue: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      filterNumber: 0
+      number: 0
+      tolerance: 0
+      comparison: 0
+      filterBodyMode: 0
+      bodyMode: 2
+    conditions: []
+    actions:
+    - kind: 4
+      entityId: bud3
+      referenceId: 
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 3
+      entityId: halo3
+      referenceId: 
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 3
+      entityId: reflection3
+      referenceId: 
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 3
+      entityId: spark3
+      referenceId: 
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 3
+      entityId: bloom3
+      referenceId: 
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 15
+      entityId: 
+      referenceId: 
+      text: glass3
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    priority: 0
+    policy: 0
+    maximumExecutions: 1
+    cooldown: 0
+  - id: reflection
+    enabled: 1
+    trigger:
+      kind: 18
+      fieldId: 
+      sourceId: 
+      receiverId: 
+      liquidTargetId: 
+      entityId: 
+      targetId: 
+      otherEntityId: 
+      variableId: 
+      timerId: 
+      symbolId: 
+      stateName: 
+      filterBoolean: 0
+      boolean: 0
+      filterValue: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      filterNumber: 0
+      number: 0
+      tolerance: 0
+      comparison: 0
+      filterBodyMode: 0
+      bodyMode: 2
+    conditions:
+    - kind: 0
+      entityId: 
+      otherEntityId: 
+      referenceId: 
+      stateName: 
+      position: {x: 0, y: 0}
+      number: 0
+      tolerance: 0
+      boolean: 1
+      comparison: 0
+      children: 01000000020000000300000004000000i
+      bodyMode: 2
+    - kind: 7
+      entityId: bloom0
+      otherEntityId: 
+      referenceId: 
+      stateName: 
+      position: {x: 0, y: 0}
+      number: 0
+      tolerance: 0
+      boolean: 1
+      comparison: 0
+      children: 
+      bodyMode: 2
+    - kind: 7
+      entityId: bloom1
+      otherEntityId: 
+      referenceId: 
+      stateName: 
+      position: {x: 0, y: 0}
+      number: 0
+      tolerance: 0
+      boolean: 1
+      comparison: 0
+      children: 
+      bodyMode: 2
+    - kind: 7
+      entityId: bloom2
+      otherEntityId: 
+      referenceId: 
+      stateName: 
+      position: {x: 0, y: 0}
+      number: 0
+      tolerance: 0
+      boolean: 1
+      comparison: 0
+      children: 
+      bodyMode: 2
+    - kind: 7
+      entityId: bloom3
+      otherEntityId: 
+      referenceId: 
+      stateName: 
+      position: {x: 0, y: 0}
+      number: 0
+      tolerance: 0
+      boolean: 1
+      comparison: 0
+      children: 
+      bodyMode: 2
+    actions:
+    - kind: 4
+      entityId: spark0
+      referenceId: 
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 3
+      entityId: seal0
+      referenceId: 
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 14
+      entityId: 
+      referenceId: eye
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 4
+      entityId: spark1
+      referenceId: 
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 3
+      entityId: seal1
+      referenceId: 
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 14
+      entityId: 
+      referenceId: flower
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 4
+      entityId: spark2
+      referenceId: 
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 3
+      entityId: seal2
+      referenceId: 
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 14
+      entityId: 
+      referenceId: moon
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 4
+      entityId: spark3
+      referenceId: 
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 3
+      entityId: seal3
+      referenceId: 
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 14
+      entityId: 
+      referenceId: seed
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 3
+      entityId: motes
+      referenceId: 
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    priority: 0
+    policy: 0
+    maximumExecutions: 1
+    cooldown: 0
+  sequences: []
+  timerIds: []
+  maximumRuleExecutionsPerCycle: 128
+  maximumQueuedEvents: 1024
+  physicalMaterials: []
+  forceFields: []
+  maximumEnvironmentalForce: 100
+  liquids:
+    liquids: []
+    containers: []
+    sources: []
+    drains: []
+    connections: []
+    valves: []
+    receivers: []
+  optics:
+    sources:
+    - id: ray0
+      ownerId: lamp0
+      kind: 3
+      enabled: 1
+      position: {x: 0, y: -6}
+      angle: 0
+      intensity: 1
+      range: 426
+      coneAngle: 60
+      rgb: {x: 1, y: 0.04, z: 0.05}
+      visibilityMask: 4294967295
+    - id: ray1
+      ownerId: lamp1
+      kind: 3
+      enabled: 1
+      position: {x: 0, y: -6}
+      angle: 0
+      intensity: 1
+      range: 294
+      coneAngle: 60
+      rgb: {x: 0.04, y: 1, z: 0.05}
+      visibilityMask: 4294967295
+    - id: ray2
+      ownerId: lamp2
+      kind: 3
+      enabled: 1
+      position: {x: 0, y: -6}
+      angle: 0
+      intensity: 1
+      range: 162
+      coneAngle: 60
+      rgb: {x: 0.04, y: 0.04, z: 1}
+      visibilityMask: 4294967295
+    surfaces: []
+    materials: []
+    receivers:
+    - id: cup0
+      ownerId: 
+      position: {x: 210, y: 165}
+      radius: 33
+      minimumIntensity: 0.5
+      colorTolerance: 0.055
+      hysteresis: 0.01
+      expectColor: 1
+      expectedColor: {x: 0.9904762, y: 0.07619048, z: 1}
+      duration: 0.55
+      sourceIds: []
+    - id: cup1
+      ownerId: 
+      position: {x: 210, y: 55}
+      radius: 33
+      minimumIntensity: 0.5
+      colorTolerance: 0.055
+      hysteresis: 0.01
+      expectColor: 1
+      expectedColor: {x: 0.07619048, y: 0.9904762, z: 1}
+      duration: 0.55
+      sourceIds: []
+    - id: cup2
+      ownerId: 
+      position: {x: 210, y: -55}
+      radius: 33
+      minimumIntensity: 0.5
+      colorTolerance: 0.055
+      hysteresis: 0.01
+      expectColor: 1
+      expectedColor: {x: 1, y: 1, z: 0.09615385}
+      duration: 0.55
+      sourceIds: []
+    - id: cup3
+      ownerId: 
+      position: {x: 210, y: -165}
+      radius: 33
+      minimumIntensity: 0.5
+      colorTolerance: 0.055
+      hysteresis: 0.01
+      expectColor: 1
+      expectedColor: {x: 0.9818181, y: 0.9818181, z: 1}
+      duration: 0.55
+      sourceIds: []
+    shadows: []
+    maximumReflections: 4
+    maximumRays: 2048
+    maximumSegments: 8192
+    maximumDistance: 10000
+    minimumIntensity: 0.001
+  physicsWorld:
+    gravity: {x: 0, y: -981}
+    timeStep: 0.016666668
+    maximumSubsteps: 4
+    maximumContactPairs: 512

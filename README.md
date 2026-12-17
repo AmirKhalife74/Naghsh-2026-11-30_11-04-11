@@ -1,10 +1,11 @@
-# NAGHSH — The Cloth Remembers
+# NAGHSH
 
-Open `Assets/Naghsh/Scenes/MainMenu.unity` in Unity 6000.6.11f1, choose a portrait Game view and press **Play**. The production catalog has one active puzzle. The five earlier chapter examples are archived in `Backups/ProductionChapter01-2026-12-01`.
+Open `Assets/Naghsh/Scenes/MainMenu.unity` in Unity 6000.6.11f1 and choose a portrait Game view. **Play** resumes the first unfinished puzzle. After both are complete, Play opens Level 02 for replay. The level grid and the in-game chapter panel offer unlocked levels.
 
-Restore a Persian printer’s carving, make an impression and submit its three marks. **Hint** gives three progressively more direct clues. **Clear** empties the answer. **Reset** restores all nine blocks and the cloth. The back arrow opens the chapter panel. The menu’s development entry opens the separate fixture list.
+1. [The Cloth Remembers](Docs/Press/README.md) is the original printer’s workshop.
+2. [The Garden After Dusk](Docs/Garden/README.md) opens after completing the workshop.
 
-See [the design, walkthrough and gameplay captures](Docs/Press/README.md).
+**Hint** offers three progressive clues per level. **Clear** empties the answer. **Reset** restores the current puzzle. Every answer requires manual submission. The separate development entry still leads to all 25 fixtures.
 
 ## Requirements and quick start
 
@@ -34,7 +35,7 @@ Level assets stay unchanged during play. The loader validates and snapshots auth
 - **Naghsh → Create Missing Rule Fixtures** creates the three Phase 3 fixtures and appends their references to the shared scene. Existing fixture assets are preserved.
 - **Naghsh → Create Missing Physics Fixtures** creates three opt-in physics fixtures, six shared material presets, basic collider-matching placeholder prefabs, and appends the Physics Levels list.
 - **Window → General → Test Runner**: run EditMode and PlayMode tests. The gameplay scene must be in the global build scene list for the PlayMode test.
-- **Naghsh → Build Android Development APK** builds MainMenu and Gameplay to `Builds/Android/Naghsh-press-development.apk`, using Unity's installed Android tools. It temporarily selects the bundled SDK/NDK/JDK and restores previous External Tools paths in a finally block. The command requires Android support. This development build includes the fixture entry.
+- **Naghsh → Build Android Development APK** builds MainMenu and Gameplay to `Builds/Android/Naghsh-garden-development.apk`, using Unity's installed Android tools. It temporarily selects the bundled SDK/NDK/JDK and restores previous External Tools paths in a finally block. The command requires Android support. This development build includes the fixture entry.
 
 Batch equivalents (use a closed project or a separate copy):
 
@@ -47,7 +48,7 @@ Unity -batchmode -nographics -projectPath "$PROJECT" -buildTarget Android -execu
 
 Do not use `-quit` with `-runTests`; the test runner exits when complete.
 
-See [Active production puzzle](Docs/Press/README.md), [Art direction](Docs/ART_DIRECTION.md), [Production level guide](Docs/PRODUCTION_LEVEL_GUIDE.md), [Architecture](Docs/ARCHITECTURE.md), [Roadmap](Docs/ROADMAP.md), and [Verification results](Docs/VERIFICATION.md).
+See [Level 02](Docs/Garden/README.md), [Art direction](Docs/ART_DIRECTION.md), [Production level guide](Docs/PRODUCTION_LEVEL_GUIDE.md), [Architecture](Docs/ARCHITECTURE.md), [Roadmap](Docs/ROADMAP.md), and [Verification results](Docs/VERIFICATION.md).
 
 Interact with touch or the left mouse button. Assembly pieces turn 45° on tap and drag into matching sockets; Rotation demonstrates tap and continuous angular motion; Playground demonstrates toggles, overlap, and constrained movement. Reset cancels active gestures and restores all original state. See [Interaction system](Docs/INTERACTION_SYSTEM.md) for controls, data fields, conflicts, and event contracts.
 

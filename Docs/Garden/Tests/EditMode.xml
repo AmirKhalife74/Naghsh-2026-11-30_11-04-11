@@ -1,0 +1,1715 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="261" result="Passed" total="261" passed="261" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.3750872">
+  <test-suite type="TestSuite" id="1000" name="Naghsh" fullname="Naghsh" runstate="Runnable" testcasecount="261" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.375087" total="261" passed="261" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1302" name="Naghsh.EditModeTests.dll" fullname="/Users/busnet/Naghsh/Library/ScriptAssemblies/Naghsh.EditModeTests.dll" runstate="Runnable" testcasecount="261" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.368268" total="261" passed="261" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="53982" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1303" name="Naghsh" fullname="Naghsh" runstate="Runnable" testcasecount="261" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.368143" total="261" passed="261" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1304" name="Tests" fullname="Naghsh.Tests" runstate="Runnable" testcasecount="261" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.368053" total="261" passed="261" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1001" name="AnswerSystemTests" fullname="Naghsh.Tests.AnswerSystemTests" classname="Naghsh.Tests.AnswerSystemTests" runstate="Runnable" testcasecount="11" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.015007" total="11" passed="11" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1006" name="HintsAreRevealedOneStepAtATimeAndNeverRepeat" fullname="Naghsh.Tests.AnswerSystemTests.HintsAreRevealedOneStepAtATimeAndNeverRepeat" methodname="HintsAreRevealedOneStepAtATimeAndNeverRepeat" classname="Naghsh.Tests.AnswerSystemTests" runstate="Runnable" seed="657026915" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.006728" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1004" name="IncompleteAndWrongSubmissionsDoNotCompleteAndKeepTheSelection" fullname="Naghsh.Tests.AnswerSystemTests.IncompleteAndWrongSubmissionsDoNotCompleteAndKeepTheSelection" methodname="IncompleteAndWrongSubmissionsDoNotCompleteAndKeepTheSelection" classname="Naghsh.Tests.AnswerSystemTests" runstate="Runnable" seed="39477833" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000866" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1013" name="LegacySlotsDoNotCompleteNewPuzzles" fullname="Naghsh.Tests.AnswerSystemTests.LegacySlotsDoNotCompleteNewPuzzles" classname="Naghsh.Tests.AnswerSystemTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.001470" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1009" name="LegacySlotsDoNotCompleteNewPuzzles(0,0)" fullname="Naghsh.Tests.AnswerSystemTests.LegacySlotsDoNotCompleteNewPuzzles(0,0)" methodname="LegacySlotsDoNotCompleteNewPuzzles" classname="Naghsh.Tests.AnswerSystemTests" runstate="Runnable" seed="1027355847" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000543" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1010" name="LegacySlotsDoNotCompleteNewPuzzles(1,1)" fullname="Naghsh.Tests.AnswerSystemTests.LegacySlotsDoNotCompleteNewPuzzles(1,1)" methodname="LegacySlotsDoNotCompleteNewPuzzles" classname="Naghsh.Tests.AnswerSystemTests" runstate="Runnable" seed="1227527714" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000029" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1011" name="LegacySlotsDoNotCompleteNewPuzzles(31,1)" fullname="Naghsh.Tests.AnswerSystemTests.LegacySlotsDoNotCompleteNewPuzzles(31,1)" methodname="LegacySlotsDoNotCompleteNewPuzzles" classname="Naghsh.Tests.AnswerSystemTests" runstate="Runnable" seed="861283360" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000026" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1012" name="LegacySlotsDoNotCompleteNewPuzzles(2,0)" fullname="Naghsh.Tests.AnswerSystemTests.LegacySlotsDoNotCompleteNewPuzzles(2,0)" methodname="LegacySlotsDoNotCompleteNewPuzzles" classname="Naghsh.Tests.AnswerSystemTests" runstate="Runnable" seed="1317123292" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000025" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1008" name="LevelsWithoutHintsReportNoHintSteps" fullname="Naghsh.Tests.AnswerSystemTests.LevelsWithoutHintsReportNoHintSteps" methodname="LevelsWithoutHintsReportNoHintSteps" classname="Naghsh.Tests.AnswerSystemTests" runstate="Runnable" seed="1160283974" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000060" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1003" name="OrderedAnswersCompareSlotBySlotAndUnorderedAnswersCompareAsMultiset" fullname="Naghsh.Tests.AnswerSystemTests.OrderedAnswersCompareSlotBySlotAndUnorderedAnswersCompareAsMultiset" methodname="OrderedAnswersCompareSlotBySlotAndUnorderedAnswersCompareAsMultiset" classname="Naghsh.Tests.AnswerSystemTests" runstate="Runnable" seed="866827462" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000092" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1002" name="PlaceRemoveAndClearKeepSlotsWithinTheAuthoredAnswer" fullname="Naghsh.Tests.AnswerSystemTests.PlaceRemoveAndClearKeepSlotsWithinTheAuthoredAnswer" methodname="PlaceRemoveAndClearKeepSlotsWithinTheAuthoredAnswer" classname="Naghsh.Tests.AnswerSystemTests" runstate="Runnable" seed="1302792014" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000173" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1007" name="ProgressContinuesFromTheFirstUnfinishedLevelAndPersists" fullname="Naghsh.Tests.AnswerSystemTests.ProgressContinuesFromTheFirstUnfinishedLevelAndPersists" methodname="ProgressContinuesFromTheFirstUnfinishedLevelAndPersists" classname="Naghsh.Tests.AnswerSystemTests" runstate="Runnable" seed="1932628363" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000239" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1005" name="SolvedAnswerIsIdempotentSoCompletionCannotFireTwice" fullname="Naghsh.Tests.AnswerSystemTests.SolvedAnswerIsIdempotentSoCompletionCannotFireTwice" methodname="SolvedAnswerIsIdempotentSoCompletionCannotFireTwice" classname="Naghsh.Tests.AnswerSystemTests" runstate="Runnable" seed="1076819013" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000112" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1014" name="ForceFieldDomainTests" fullname="Naghsh.Tests.ForceFieldDomainTests" classname="Naghsh.Tests.ForceFieldDomainTests" runstate="Runnable" testcasecount="35" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.042477" total="35" passed="35" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1048" name="AccumulationCapsOnceAndMagneticPairsAreUnique" fullname="Naghsh.Tests.ForceFieldDomainTests.AccumulationCapsOnceAndMagneticPairsAreUnique" methodname="AccumulationCapsOnceAndMagneticPairsAreUnique" classname="Naghsh.Tests.ForceFieldDomainTests" runstate="Runnable" seed="1028195813" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.022608" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1052" name="ConfigurationCommandsValidateAndResetAllAuthoredValues" fullname="Naghsh.Tests.ForceFieldDomainTests.ConfigurationCommandsValidateAndResetAllAuthoredValues" methodname="ConfigurationCommandsValidateAndResetAllAuthoredValues" classname="Naghsh.Tests.ForceFieldDomainTests" runstate="Runnable" seed="620474378" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000771" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1025" name="FalloffIsClampedAndFinite" fullname="Naghsh.Tests.ForceFieldDomainTests.FalloffIsClampedAndFinite" classname="Naghsh.Tests.ForceFieldDomainTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000556" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1020" name="FalloffIsClampedAndFinite(Constant,0.5f,1)" fullname="Naghsh.Tests.ForceFieldDomainTests.FalloffIsClampedAndFinite(Constant,0.5f,1)" methodname="FalloffIsClampedAndFinite" classname="Naghsh.Tests.ForceFieldDomainTests" runstate="Runnable" seed="259623818" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000100" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1021" name="FalloffIsClampedAndFinite(Linear,0.5f,0.5f)" fullname="Naghsh.Tests.ForceFieldDomainTests.FalloffIsClampedAndFinite(Linear,0.5f,0.5f)" methodname="FalloffIsClampedAndFinite" classname="Naghsh.Tests.ForceFieldDomainTests" runstate="Runnable" seed="1718542706" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000026" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1022" name="FalloffIsClampedAndFinite(InverseSquare,0.5f,0.04f)" fullname="Naghsh.Tests.ForceFieldDomainTests.FalloffIsClampedAndFinite(InverseSquare,0.5f,0.04f)" methodname="FalloffIsClampedAndFinite" classname="Naghsh.Tests.ForceFieldDomainTests" runstate="Runnable" seed="1322076735" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000024" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1023" name="FalloffIsClampedAndFinite(InverseSquare,0,1)" fullname="Naghsh.Tests.ForceFieldDomainTests.FalloffIsClampedAndFinite(InverseSquare,0,1)" methodname="FalloffIsClampedAndFinite" classname="Naghsh.Tests.ForceFieldDomainTests" runstate="Runnable" seed="1691758184" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000023" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1024" name="FalloffIsClampedAndFinite(Linear,2,0)" fullname="Naghsh.Tests.ForceFieldDomainTests.FalloffIsClampedAndFinite(Linear,2,0)" methodname="FalloffIsClampedAndFinite" classname="Naghsh.Tests.ForceFieldDomainTests" runstate="Runnable" seed="718409696" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000023" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1047" name="FiltersAndWindResponseCombine" fullname="Naghsh.Tests.ForceFieldDomainTests.FiltersAndWindResponseCombine" methodname="FiltersAndWindResponseCombine" classname="Naghsh.Tests.ForceFieldDomainTests" runstate="Runnable" seed="463202706" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000372" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1019" name="ForceDirectionAndMagnitude" fullname="Naghsh.Tests.ForceFieldDomainTests.ForceDirectionAndMagnitude" classname="Naghsh.Tests.ForceFieldDomainTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000619" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1015" name="ForceDirectionAndMagnitude(Wind,4)" fullname="Naghsh.Tests.ForceFieldDomainTests.ForceDirectionAndMagnitude(Wind,4)" methodname="ForceDirectionAndMagnitude" classname="Naghsh.Tests.ForceFieldDomainTests" runstate="Runnable" seed="379973682" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000187" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1016" name="ForceDirectionAndMagnitude(Directional,4)" fullname="Naghsh.Tests.ForceFieldDomainTests.ForceDirectionAndMagnitude(Directional,4)" methodname="ForceDirectionAndMagnitude" classname="Naghsh.Tests.ForceFieldDomainTests" runstate="Runnable" seed="305208772" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000074" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1017" name="ForceDirectionAndMagnitude(RadialAttraction,-4)" fullname="Naghsh.Tests.ForceFieldDomainTests.ForceDirectionAndMagnitude(RadialAttraction,-4)" methodname="ForceDirectionAndMagnitude" classname="Naghsh.Tests.ForceFieldDomainTests" runstate="Runnable" seed="498953087" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000066" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1018" name="ForceDirectionAndMagnitude(RadialRepulsion,4)" fullname="Naghsh.Tests.ForceFieldDomainTests.ForceDirectionAndMagnitude(RadialRepulsion,4)" methodname="ForceDirectionAndMagnitude" classname="Naghsh.Tests.ForceFieldDomainTests" runstate="Runnable" seed="236707511" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000077" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="ParameterizedMethod" id="1046" name="InvalidFieldsAreRejectedBeforeReplacingState" fullname="Naghsh.Tests.ForceFieldDomainTests.InvalidFieldsAreRejectedBeforeReplacingState" classname="Naghsh.Tests.ForceFieldDomainTests" runstate="Runnable" testcasecount="11" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.007261" total="11" passed="11" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1035" name="InvalidFieldsAreRejectedBeforeReplacingState(&quot;duplicate&quot;)" fullname="Naghsh.Tests.ForceFieldDomainTests.InvalidFieldsAreRejectedBeforeReplacingState(&quot;duplicate&quot;)" methodname="InvalidFieldsAreRejectedBeforeReplacingState" classname="Naghsh.Tests.ForceFieldDomainTests" runstate="Runnable" seed="2091438547" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000930" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1036" name="InvalidFieldsAreRejectedBeforeReplacingState(&quot;dimension&quot;)" fullname="Naghsh.Tests.ForceFieldDomainTests.InvalidFieldsAreRejectedBeforeReplacingState(&quot;dimension&quot;)" methodname="InvalidFieldsAreRejectedBeforeReplacingState" classname="Naghsh.Tests.ForceFieldDomainTests" runstate="Runnable" seed="1694247192" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000108" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1037" name="InvalidFieldsAreRejectedBeforeReplacingState(&quot;number&quot;)" fullname="Naghsh.Tests.ForceFieldDomainTests.InvalidFieldsAreRejectedBeforeReplacingState(&quot;number&quot;)" methodname="InvalidFieldsAreRejectedBeforeReplacingState" classname="Naghsh.Tests.ForceFieldDomainTests" runstate="Runnable" seed="1894526550" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.002964" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1038" name="InvalidFieldsAreRejectedBeforeReplacingState(&quot;direction&quot;)" fullname="Naghsh.Tests.ForceFieldDomainTests.InvalidFieldsAreRejectedBeforeReplacingState(&quot;direction&quot;)" methodname="InvalidFieldsAreRejectedBeforeReplacingState" classname="Naghsh.Tests.ForceFieldDomainTests" runstate="Runnable" seed="2125948712" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000096" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1039" name="InvalidFieldsAreRejectedBeforeReplacingState(&quot;owner&quot;)" fullname="Naghsh.Tests.ForceFieldDomainTests.InvalidFieldsAreRejectedBeforeReplacingState(&quot;owner&quot;)" methodname="InvalidFieldsAreRejectedBeforeReplacingState" classname="Naghsh.Tests.ForceFieldDomainTests" runstate="Runnable" seed="1837901143" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000094" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1040" name="InvalidFieldsAreRejectedBeforeReplacingState(&quot;target&quot;)" fullname="Naghsh.Tests.ForceFieldDomainTests.InvalidFieldsAreRejectedBeforeReplacingState(&quot;target&quot;)" methodname="InvalidFieldsAreRejectedBeforeReplacingState" classname="Naghsh.Tests.ForceFieldDomainTests" runstate="Runnable" seed="1373118583" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000090" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1041" name="InvalidFieldsAreRejectedBeforeReplacingState(&quot;material&quot;)" fullname="Naghsh.Tests.ForceFieldDomainTests.InvalidFieldsAreRejectedBeforeReplacingState(&quot;material&quot;)" methodname="InvalidFieldsAreRejectedBeforeReplacingState" classname="Naghsh.Tests.ForceFieldDomainTests" runstate="Runnable" seed="749493945" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000091" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1042" name="InvalidFieldsAreRejectedBeforeReplacingState(&quot;gust&quot;)" fullname="Naghsh.Tests.ForceFieldDomainTests.InvalidFieldsAreRejectedBeforeReplacingState(&quot;gust&quot;)" methodname="InvalidFieldsAreRejectedBeforeReplacingState" classname="Naghsh.Tests.ForceFieldDomainTests" runstate="Runnable" seed="371545665" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000091" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1043" name="InvalidFieldsAreRejectedBeforeReplacingState(&quot;enum&quot;)" fullname="Naghsh.Tests.ForceFieldDomainTests.InvalidFieldsAreRejectedBeforeReplacingState(&quot;enum&quot;)" methodname="InvalidFieldsAreRejectedBeforeReplacingState" classname="Naghsh.Tests.ForceFieldDomainTests" runstate="Runnable" seed="286091429" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000088" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1044" name="InvalidFieldsAreRejectedBeforeReplacingState(&quot;magnetic&quot;)" fullname="Naghsh.Tests.ForceFieldDomainTests.InvalidFieldsAreRejectedBeforeReplacingState(&quot;magnetic&quot;)" methodname="InvalidFieldsAreRejectedBeforeReplacingState" classname="Naghsh.Tests.ForceFieldDomainTests" runstate="Runnable" seed="1438468123" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000094" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1045" name="InvalidFieldsAreRejectedBeforeReplacingState(&quot;action&quot;)" fullname="Naghsh.Tests.ForceFieldDomainTests.InvalidFieldsAreRejectedBeforeReplacingState(&quot;action&quot;)" methodname="InvalidFieldsAreRejectedBeforeReplacingState" classname="Naghsh.Tests.ForceFieldDomainTests" runstate="Runnable" seed="500278115" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.002121" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1049" name="MembershipInitialEnterDisableExitAndResetAreChangedOnly" fullname="Naghsh.Tests.ForceFieldDomainTests.MembershipInitialEnterDisableExitAndResetAreChangedOnly" methodname="MembershipInitialEnterDisableExitAndResetAreChangedOnly" classname="Naghsh.Tests.ForceFieldDomainTests" runstate="Runnable" seed="1296818375" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000931" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1034" name="PolePairPolicy" fullname="Naghsh.Tests.ForceFieldDomainTests.PolePairPolicy" classname="Naghsh.Tests.ForceFieldDomainTests" runstate="Runnable" testcasecount="7" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000832" total="7" passed="7" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1027" name="PolePairPolicy(North,South,1)" fullname="Naghsh.Tests.ForceFieldDomainTests.PolePairPolicy(North,South,1)" methodname="PolePairPolicy" classname="Naghsh.Tests.ForceFieldDomainTests" runstate="Runnable" seed="582634613" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000088" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1028" name="PolePairPolicy(North,North,-1)" fullname="Naghsh.Tests.ForceFieldDomainTests.PolePairPolicy(North,North,-1)" methodname="PolePairPolicy" classname="Naghsh.Tests.ForceFieldDomainTests" runstate="Runnable" seed="984442382" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000036" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1029" name="PolePairPolicy(South,South,-1)" fullname="Naghsh.Tests.ForceFieldDomainTests.PolePairPolicy(South,South,-1)" methodname="PolePairPolicy" classname="Naghsh.Tests.ForceFieldDomainTests" runstate="Runnable" seed="1381436120" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000033" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1030" name="PolePairPolicy(North,Attractable,1)" fullname="Naghsh.Tests.ForceFieldDomainTests.PolePairPolicy(North,Attractable,1)" methodname="PolePairPolicy" classname="Naghsh.Tests.ForceFieldDomainTests" runstate="Runnable" seed="2138949978" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000033" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1031" name="PolePairPolicy(South,Attractable,1)" fullname="Naghsh.Tests.ForceFieldDomainTests.PolePairPolicy(South,Attractable,1)" methodname="PolePairPolicy" classname="Naghsh.Tests.ForceFieldDomainTests" runstate="Runnable" seed="1412627028" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000034" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1032" name="PolePairPolicy(Attractable,Attractable,0)" fullname="Naghsh.Tests.ForceFieldDomainTests.PolePairPolicy(Attractable,Attractable,0)" methodname="PolePairPolicy" classname="Naghsh.Tests.ForceFieldDomainTests" runstate="Runnable" seed="82106306" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000033" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1033" name="PolePairPolicy(North,None,0)" fullname="Naghsh.Tests.ForceFieldDomainTests.PolePairPolicy(North,None,0)" methodname="PolePairPolicy" classname="Naghsh.Tests.ForceFieldDomainTests" runstate="Runnable" seed="1319094850" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000034" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1053" name="RectangularMembershipFollowsOwnerAndHiddenOwnerDisablesField" fullname="Naghsh.Tests.ForceFieldDomainTests.RectangularMembershipFollowsOwnerAndHiddenOwnerDisablesField" methodname="RectangularMembershipFollowsOwnerAndHiddenOwnerDisablesField" classname="Naghsh.Tests.ForceFieldDomainTests" runstate="Runnable" seed="1382113546" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000204" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1050" name="RuleFieldActionsAndConditionsUseGuardedPipeline" fullname="Naghsh.Tests.ForceFieldDomainTests.RuleFieldActionsAndConditionsUseGuardedPipeline" methodname="RuleFieldActionsAndConditionsUseGuardedPipeline" classname="Naghsh.Tests.ForceFieldDomainTests" runstate="Runnable" seed="827787671" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.006603" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1051" name="StateIsolationPolarityPermissionAndGustReset" fullname="Naghsh.Tests.ForceFieldDomainTests.StateIsolationPolarityPermissionAndGustReset" methodname="StateIsolationPolarityPermissionAndGustReset" classname="Naghsh.Tests.ForceFieldDomainTests" runstate="Runnable" seed="1405687140" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000669" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1026" name="ZeroDistanceAndForceClampRemainFinite" fullname="Naghsh.Tests.ForceFieldDomainTests.ZeroDistanceAndForceClampRemainFinite" methodname="ZeroDistanceAndForceClampRemainFinite" classname="Naghsh.Tests.ForceFieldDomainTests" runstate="Runnable" seed="1200598319" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000182" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1054" name="InteractionTests" fullname="Naghsh.Tests.InteractionTests" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" testcasecount="48" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.018362" total="48" passed="48" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="ParameterizedMethod" id="1075" name="AngleSnappingWraps" fullname="Naghsh.Tests.InteractionTests.AngleSnappingWraps" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000442" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1071" name="AngleSnappingWraps(14,30,0)" fullname="Naghsh.Tests.InteractionTests.AngleSnappingWraps(14,30,0)" methodname="AngleSnappingWraps" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="525454071" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000209" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1072" name="AngleSnappingWraps(16,30,30)" fullname="Naghsh.Tests.InteractionTests.AngleSnappingWraps(16,30,30)" methodname="AngleSnappingWraps" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="1563758047" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000018" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1073" name="AngleSnappingWraps(355,30,0)" fullname="Naghsh.Tests.InteractionTests.AngleSnappingWraps(355,30,0)" methodname="AngleSnappingWraps" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="1533971859" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000016" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1074" name="AngleSnappingWraps(-10,45,0)" fullname="Naghsh.Tests.InteractionTests.AngleSnappingWraps(-10,45,0)" methodname="AngleSnappingWraps" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="772632999" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000016" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="ParameterizedMethod" id="1070" name="AnglesNormalize" fullname="Naghsh.Tests.InteractionTests.AnglesNormalize" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000280" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1066" name="AnglesNormalize(-10,350)" fullname="Naghsh.Tests.InteractionTests.AnglesNormalize(-10,350)" methodname="AnglesNormalize" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="1894556057" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000060" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1067" name="AnglesNormalize(360,0)" fullname="Naghsh.Tests.InteractionTests.AnglesNormalize(360,0)" methodname="AnglesNormalize" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="710272940" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000015" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1068" name="AnglesNormalize(725,5)" fullname="Naghsh.Tests.InteractionTests.AnglesNormalize(725,5)" methodname="AnglesNormalize" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="429578745" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000017" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1069" name="AnglesNormalize(-725,355)" fullname="Naghsh.Tests.InteractionTests.AnglesNormalize(-725,355)" methodname="AnglesNormalize" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="1097765343" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000015" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1096" name="AuthoredInteractionSnapshotCopiesCollections" fullname="Naghsh.Tests.InteractionTests.AuthoredInteractionSnapshotCopiesCollections" methodname="AuthoredInteractionSnapshotCopiesCollections" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="1206443900" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000352" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1090" name="CancelRestoresPoseAndOriginalSnapMembership" fullname="Naghsh.Tests.InteractionTests.CancelRestoresPoseAndOriginalSnapMembership" methodname="CancelRestoresPoseAndOriginalSnapMembership" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="859109812" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.001933" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1064" name="CommandsEnforceAxesAndBounds" fullname="Naghsh.Tests.InteractionTests.CommandsEnforceAxesAndBounds" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000487" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1061" name="CommandsEnforceAxesAndBounds(Free,40,30)" fullname="Naghsh.Tests.InteractionTests.CommandsEnforceAxesAndBounds(Free,40,30)" methodname="CommandsEnforceAxesAndBounds" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="293970108" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000177" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1062" name="CommandsEnforceAxesAndBounds(Horizontal,40,0)" fullname="Naghsh.Tests.InteractionTests.CommandsEnforceAxesAndBounds(Horizontal,40,0)" methodname="CommandsEnforceAxesAndBounds" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="522866064" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000068" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1063" name="CommandsEnforceAxesAndBounds(Vertical,0,30)" fullname="Naghsh.Tests.InteractionTests.CommandsEnforceAxesAndBounds(Vertical,0,30)" methodname="CommandsEnforceAxesAndBounds" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="2003160748" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000063" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1095" name="CommandsRejectNonfiniteValuesAndUnknownEntities" fullname="Naghsh.Tests.InteractionTests.CommandsRejectNonfiniteValuesAndUnknownEntities" methodname="CommandsRejectNonfiniteValuesAndUnknownEntities" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="2073040797" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000210" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1076" name="ContinuousRotationCrossesWrapWithoutJumpAndSnapsOnRelease" fullname="Naghsh.Tests.InteractionTests.ContinuousRotationCrossesWrapWithoutJumpAndSnapsOnRelease" methodname="ContinuousRotationCrossesWrapWithoutJumpAndSnapsOnRelease" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="417265322" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.003385" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1065" name="DragPreservesPointerOffsetAndCapturesOnePointer" fullname="Naghsh.Tests.InteractionTests.DragPreservesPointerOffsetAndCapturesOnePointer" methodname="DragPreservesPointerOffsetAndCapturesOnePointer" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="1078224671" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000250" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1078" name="ExplicitPreferenceResolvesDragVersusRotation" fullname="Naghsh.Tests.InteractionTests.ExplicitPreferenceResolvesDragVersusRotation" methodname="ExplicitPreferenceResolvesDragVersusRotation" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="949954344" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000143" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1092" name="InitiallySnappedOccupancyAndLockAreRestored" fullname="Naghsh.Tests.InteractionTests.InitiallySnappedOccupancyAndLockAreRestored" methodname="InitiallySnappedOccupancyAndLockAreRestored" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="829170830" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000178" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1109" name="InvalidConfigurationsProduceActionableErrors" fullname="Naghsh.Tests.InteractionTests.InvalidConfigurationsProduceActionableErrors" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" testcasecount="12" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.002352" total="12" passed="12" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1097" name="InvalidConfigurationsProduceActionableErrors(&quot;bounds&quot;,&quot;bounds&quot;)" fullname="Naghsh.Tests.InteractionTests.InvalidConfigurationsProduceActionableErrors(&quot;bounds&quot;,&quot;bounds&quot;)" methodname="InvalidConfigurationsProduceActionableErrors" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="77761899" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.001223" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1098" name="InvalidConfigurationsProduceActionableErrors(&quot;rotation&quot;,&quot;constraints&quot;)" fullname="Naghsh.Tests.InteractionTests.InvalidConfigurationsProduceActionableErrors(&quot;rotation&quot;,&quot;constraints&quot;)" methodname="InvalidConfigurationsProduceActionableErrors" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="800795853" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000058" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1099" name="InvalidConfigurationsProduceActionableErrors(&quot;tolerance&quot;,&quot;tolerances&quot;)" fullname="Naghsh.Tests.InteractionTests.InvalidConfigurationsProduceActionableErrors(&quot;tolerance&quot;,&quot;tolerances&quot;)" methodname="InvalidConfigurationsProduceActionableErrors" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="1210405828" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000051" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1100" name="InvalidConfigurationsProduceActionableErrors(&quot;duplicate&quot;,&quot;Duplicate snap&quot;)" fullname="Naghsh.Tests.InteractionTests.InvalidConfigurationsProduceActionableErrors(&quot;duplicate&quot;,&quot;Duplicate snap&quot;)" methodname="InvalidConfigurationsProduceActionableErrors" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="1716432485" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000062" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1101" name="InvalidConfigurationsProduceActionableErrors(&quot;missing&quot;,&quot;missing snap target&quot;)" fullname="Naghsh.Tests.InteractionTests.InvalidConfigurationsProduceActionableErrors(&quot;missing&quot;,&quot;missing snap target&quot;)" methodname="InvalidConfigurationsProduceActionableErrors" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="667871156" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000044" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1102" name="InvalidConfigurationsProduceActionableErrors(&quot;reference&quot;,&quot;unknown entity&quot;)" fullname="Naghsh.Tests.InteractionTests.InvalidConfigurationsProduceActionableErrors(&quot;reference&quot;,&quot;unknown entity&quot;)" methodname="InvalidConfigurationsProduceActionableErrors" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="1080206465" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000059" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1103" name="InvalidConfigurationsProduceActionableErrors(&quot;conflict&quot;,&quot;explicit Drag or Rotate&quot;)" fullname="Naghsh.Tests.InteractionTests.InvalidConfigurationsProduceActionableErrors(&quot;conflict&quot;,&quot;explicit Drag or Rotate&quot;)" methodname="InvalidConfigurationsProduceActionableErrors" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="1600016407" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000048" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1104" name="InvalidConfigurationsProduceActionableErrors(&quot;toggle&quot;,&quot;toggle states&quot;)" fullname="Naghsh.Tests.InteractionTests.InvalidConfigurationsProduceActionableErrors(&quot;toggle&quot;,&quot;toggle states&quot;)" methodname="InvalidConfigurationsProduceActionableErrors" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="617104288" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000064" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1105" name="InvalidConfigurationsProduceActionableErrors(&quot;overlap&quot;,&quot;overlap threshold&quot;)" fullname="Naghsh.Tests.InteractionTests.InvalidConfigurationsProduceActionableErrors(&quot;overlap&quot;,&quot;overlap threshold&quot;)" methodname="InvalidConfigurationsProduceActionableErrors" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="1867745791" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000047" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1106" name="InvalidConfigurationsProduceActionableErrors(&quot;occupancy&quot;,&quot;already occupied&quot;)" fullname="Naghsh.Tests.InteractionTests.InvalidConfigurationsProduceActionableErrors(&quot;occupancy&quot;,&quot;already occupied&quot;)" methodname="InvalidConfigurationsProduceActionableErrors" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="18804699" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000058" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1107" name="InvalidConfigurationsProduceActionableErrors(&quot;axis&quot;,&quot;movement axis&quot;)" fullname="Naghsh.Tests.InteractionTests.InvalidConfigurationsProduceActionableErrors(&quot;axis&quot;,&quot;movement axis&quot;)" methodname="InvalidConfigurationsProduceActionableErrors" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="1392444922" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000048" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1108" name="InvalidConfigurationsProduceActionableErrors(&quot;unsupported&quot;,&quot;unsupported gesture&quot;)" fullname="Naghsh.Tests.InteractionTests.InvalidConfigurationsProduceActionableErrors(&quot;unsupported&quot;,&quot;unsupported gesture&quot;)" methodname="InvalidConfigurationsProduceActionableErrors" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="906918734" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000048" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1089" name="InvalidDropReturnsToOriginWithoutTap" fullname="Naghsh.Tests.InteractionTests.InvalidDropReturnsToOriginWithoutTap" methodname="InvalidDropReturnsToOriginWithoutTap" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="1207391204" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000268" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1088" name="LockOnSnapBlocksAllInteractionCommands" fullname="Naghsh.Tests.InteractionTests.LockOnSnapBlocksAllInteractionCommands" methodname="LockOnSnapBlocksAllInteractionCommands" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="1047153035" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000533" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1093" name="OverlapUsesAabbAreaAndEmitsOnlyTransitions" fullname="Naghsh.Tests.InteractionTests.OverlapUsesAabbAreaAndEmitsOnlyTransitions" methodname="OverlapUsesAabbAreaAndEmitsOnlyTransitions" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="1167903745" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000562" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1091" name="ResetDisposesCaptureAndRestoresOriginalRotationLogicalLockAndOccupancy" fullname="Naghsh.Tests.InteractionTests.ResetDisposesCaptureAndRestoresOriginalRotationLogicalLockAndOccupancy" methodname="ResetDisposesCaptureAndRestoresOriginalRotationLogicalLockAndOccupancy" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="1405509433" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000376" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1060" name="ReturningPointerDoesNotTurnDragIntoTap" fullname="Naghsh.Tests.InteractionTests.ReturningPointerDoesNotTurnDragIntoTap" methodname="ReturningPointerDoesNotTurnDragIntoTap" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="335436840" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000148" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1077" name="RotationConstraintsDoNotWrapAcrossForbiddenArc" fullname="Naghsh.Tests.InteractionTests.RotationConstraintsDoNotWrapAcrossForbiddenArc" methodname="RotationConstraintsDoNotWrapAcrossForbiddenArc" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="747037060" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000153" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1094" name="RotationReevaluatesRotatedBoundsOverlap" fullname="Naghsh.Tests.InteractionTests.RotationReevaluatesRotatedBoundsOverlap" methodname="RotationReevaluatesRotatedBoundsOverlap" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="201312543" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000119" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1087" name="SnapOccupancyIsDerivedFromRuntimeMembership" fullname="Naghsh.Tests.InteractionTests.SnapOccupancyIsDerivedFromRuntimeMembership" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000376" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1085" name="SnapOccupancyIsDerivedFromRuntimeMembership(True,False)" fullname="Naghsh.Tests.InteractionTests.SnapOccupancyIsDerivedFromRuntimeMembership(True,False)" methodname="SnapOccupancyIsDerivedFromRuntimeMembership" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="495596270" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000181" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1086" name="SnapOccupancyIsDerivedFromRuntimeMembership(False,True)" fullname="Naghsh.Tests.InteractionTests.SnapOccupancyIsDerivedFromRuntimeMembership(False,True)" methodname="SnapOccupancyIsDerivedFromRuntimeMembership" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="1001887632" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000062" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="ParameterizedMethod" id="1084" name="SnappingUsesInclusiveDistanceAndCircularAngleTolerances" fullname="Naghsh.Tests.InteractionTests.SnappingUsesInclusiveDistanceAndCircularAngleTolerances" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000556" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1080" name="SnappingUsesInclusiveDistanceAndCircularAngleTolerances(20,10,True)" fullname="Naghsh.Tests.InteractionTests.SnappingUsesInclusiveDistanceAndCircularAngleTolerances(20,10,True)" methodname="SnappingUsesInclusiveDistanceAndCircularAngleTolerances" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="523828931" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000187" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1081" name="SnappingUsesInclusiveDistanceAndCircularAngleTolerances(20.01f,10,False)" fullname="Naghsh.Tests.InteractionTests.SnappingUsesInclusiveDistanceAndCircularAngleTolerances(20.01f,10,False)" methodname="SnappingUsesInclusiveDistanceAndCircularAngleTolerances" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="1318658410" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000058" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1082" name="SnappingUsesInclusiveDistanceAndCircularAngleTolerances(20,10.01f,False)" fullname="Naghsh.Tests.InteractionTests.SnappingUsesInclusiveDistanceAndCircularAngleTolerances(20,10.01f,False)" methodname="SnappingUsesInclusiveDistanceAndCircularAngleTolerances" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="1020526608" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000064" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1083" name="SnappingUsesInclusiveDistanceAndCircularAngleTolerances(0,350,True)" fullname="Naghsh.Tests.InteractionTests.SnappingUsesInclusiveDistanceAndCircularAngleTolerances(0,350,True)" methodname="SnappingUsesInclusiveDistanceAndCircularAngleTolerances" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="218193069" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000059" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="ParameterizedMethod" id="1059" name="TapAndDragAreExclusive" fullname="Naghsh.Tests.InteractionTests.TapAndDragAreExclusive" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000730" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1055" name="TapAndDragAreExclusive(5,0.2d,True,False)" fullname="Naghsh.Tests.InteractionTests.TapAndDragAreExclusive(5,0.2d,True,False)" methodname="TapAndDragAreExclusive" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="354376138" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000318" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1056" name="TapAndDragAreExclusive(20,0.2d,False,True)" fullname="Naghsh.Tests.InteractionTests.TapAndDragAreExclusive(20,0.2d,False,True)" methodname="TapAndDragAreExclusive" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="1906459577" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000065" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1057" name="TapAndDragAreExclusive(5,1,False,False)" fullname="Naghsh.Tests.InteractionTests.TapAndDragAreExclusive(5,1,False,False)" methodname="TapAndDragAreExclusive" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="643365618" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000072" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1058" name="TapAndDragAreExclusive(12,0.2d,True,False)" fullname="Naghsh.Tests.InteractionTests.TapAndDragAreExclusive(12,0.2d,True,False)" methodname="TapAndDragAreExclusive" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="1321725742" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000078" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1079" name="TapCanRotateAndToggleWithTypedPayloads" fullname="Naghsh.Tests.InteractionTests.TapCanRotateAndToggleWithTypedPayloads" methodname="TapCanRotateAndToggleWithTypedPayloads" classname="Naghsh.Tests.InteractionTests" runstate="Runnable" seed="2051946377" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000552" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1110" name="LiquidDomainTests" fullname="Naghsh.Tests.LiquidDomainTests" classname="Naghsh.Tests.LiquidDomainTests" runstate="Runnable" testcasecount="33" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.088093" total="33" passed="33" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1129" name="BuoyancyOpposesEffectiveGravityCapsAndHandlesZeroGravity" fullname="Naghsh.Tests.LiquidDomainTests.BuoyancyOpposesEffectiveGravityCapsAndHandlesZeroGravity" methodname="BuoyancyOpposesEffectiveGravityCapsAndHandlesZeroGravity" classname="Naghsh.Tests.LiquidDomainTests" runstate="Runnable" seed="707458424" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000191" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1131" name="CommandedFlowPulseSurvivesUntilAnObservedBoundary" fullname="Naghsh.Tests.LiquidDomainTests.CommandedFlowPulseSurvivesUntilAnObservedBoundary" methodname="CommandedFlowPulseSurvivesUntilAnObservedBoundary" classname="Naghsh.Tests.LiquidDomainTests" runstate="Runnable" seed="920242808" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.003769" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1116" name="DrainsMoveToReservoirOrExplicitRemovalLedger" fullname="Naghsh.Tests.LiquidDomainTests.DrainsMoveToReservoirOrExplicitRemovalLedger" methodname="DrainsMoveToReservoirOrExplicitRemovalLedger" classname="Naghsh.Tests.LiquidDomainTests" runstate="Runnable" seed="1130980748" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000666" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1134" name="ExhaustedSourcesDirtyFlowVisualsAndCommandsPreserveOtherActiveFlow" fullname="Naghsh.Tests.LiquidDomainTests.ExhaustedSourcesDirtyFlowVisualsAndCommandsPreserveOtherActiveFlow" methodname="ExhaustedSourcesDirtyFlowVisualsAndCommandsPreserveOtherActiveFlow" classname="Naghsh.Tests.LiquidDomainTests" runstate="Runnable" seed="1014133151" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000826" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1124" name="ExplicitAddsAndRemovalsAccountOnlyAcceptedAmount" fullname="Naghsh.Tests.LiquidDomainTests.ExplicitAddsAndRemovalsAccountOnlyAcceptedAmount" methodname="ExplicitAddsAndRemovalsAccountOnlyAcceptedAmount" classname="Naghsh.Tests.LiquidDomainTests" runstate="Runnable" seed="549486670" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000144" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1114" name="FiniteSupplyExhaustionAndInfiniteCreationAreAccounted" fullname="Naghsh.Tests.LiquidDomainTests.FiniteSupplyExhaustionAndInfiniteCreationAreAccounted" methodname="FiniteSupplyExhaustionAndInfiniteCreationAreAccounted" classname="Naghsh.Tests.LiquidDomainTests" runstate="Runnable" seed="394103480" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.001206" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1123" name="GravityTransferGatesDirectionAndApproachesEqualSurfaces" fullname="Naghsh.Tests.LiquidDomainTests.GravityTransferGatesDirectionAndApproachesEqualSurfaces" methodname="GravityTransferGatesDirectionAndApproachesEqualSurfaces" classname="Naghsh.Tests.LiquidDomainTests" runstate="Runnable" seed="36118522" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.001521" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1133" name="InfiniteSupplyComparisonsAndSharedValveValidationAreExplicit" fullname="Naghsh.Tests.LiquidDomainTests.InfiniteSupplyComparisonsAndSharedValveValidationAreExplicit" methodname="InfiniteSupplyComparisonsAndSharedValveValidationAreExplicit" classname="Naghsh.Tests.LiquidDomainTests" runstate="Runnable" seed="998675413" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000341" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1146" name="InvalidLiquidDefinitionsRejectBeforeReplacement" fullname="Naghsh.Tests.LiquidDomainTests.InvalidLiquidDefinitionsRejectBeforeReplacement" classname="Naghsh.Tests.LiquidDomainTests" runstate="Runnable" testcasecount="10" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.001762" total="10" passed="10" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1136" name="InvalidLiquidDefinitionsRejectBeforeReplacement(&quot;capacity&quot;)" fullname="Naghsh.Tests.LiquidDomainTests.InvalidLiquidDefinitionsRejectBeforeReplacement(&quot;capacity&quot;)" methodname="InvalidLiquidDefinitionsRejectBeforeReplacement" classname="Naghsh.Tests.LiquidDomainTests" runstate="Runnable" seed="1491887159" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000399" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1137" name="InvalidLiquidDefinitionsRejectBeforeReplacement(&quot;negative&quot;)" fullname="Naghsh.Tests.LiquidDomainTests.InvalidLiquidDefinitionsRejectBeforeReplacement(&quot;negative&quot;)" methodname="InvalidLiquidDefinitionsRejectBeforeReplacement" classname="Naghsh.Tests.LiquidDomainTests" runstate="Runnable" seed="1968357927" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000081" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1138" name="InvalidLiquidDefinitionsRejectBeforeReplacement(&quot;overfull&quot;)" fullname="Naghsh.Tests.LiquidDomainTests.InvalidLiquidDefinitionsRejectBeforeReplacement(&quot;overfull&quot;)" methodname="InvalidLiquidDefinitionsRejectBeforeReplacement" classname="Naghsh.Tests.LiquidDomainTests" runstate="Runnable" seed="510088507" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000078" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1139" name="InvalidLiquidDefinitionsRejectBeforeReplacement(&quot;nan&quot;)" fullname="Naghsh.Tests.LiquidDomainTests.InvalidLiquidDefinitionsRejectBeforeReplacement(&quot;nan&quot;)" methodname="InvalidLiquidDefinitionsRejectBeforeReplacement" classname="Naghsh.Tests.LiquidDomainTests" runstate="Runnable" seed="49912602" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000081" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1140" name="InvalidLiquidDefinitionsRejectBeforeReplacement(&quot;duplicate&quot;)" fullname="Naghsh.Tests.LiquidDomainTests.InvalidLiquidDefinitionsRejectBeforeReplacement(&quot;duplicate&quot;)" methodname="InvalidLiquidDefinitionsRejectBeforeReplacement" classname="Naghsh.Tests.LiquidDomainTests" runstate="Runnable" seed="807407886" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000082" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1141" name="InvalidLiquidDefinitionsRejectBeforeReplacement(&quot;mixed&quot;)" fullname="Naghsh.Tests.LiquidDomainTests.InvalidLiquidDefinitionsRejectBeforeReplacement(&quot;mixed&quot;)" methodname="InvalidLiquidDefinitionsRejectBeforeReplacement" classname="Naghsh.Tests.LiquidDomainTests" runstate="Runnable" seed="1400990539" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000080" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1142" name="InvalidLiquidDefinitionsRejectBeforeReplacement(&quot;missing&quot;)" fullname="Naghsh.Tests.LiquidDomainTests.InvalidLiquidDefinitionsRejectBeforeReplacement(&quot;missing&quot;)" methodname="InvalidLiquidDefinitionsRejectBeforeReplacement" classname="Naghsh.Tests.LiquidDomainTests" runstate="Runnable" seed="1218853544" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000079" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1143" name="InvalidLiquidDefinitionsRejectBeforeReplacement(&quot;cycle&quot;)" fullname="Naghsh.Tests.LiquidDomainTests.InvalidLiquidDefinitionsRejectBeforeReplacement(&quot;cycle&quot;)" methodname="InvalidLiquidDefinitionsRejectBeforeReplacement" classname="Naghsh.Tests.LiquidDomainTests" runstate="Runnable" seed="1444029922" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000111" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1144" name="InvalidLiquidDefinitionsRejectBeforeReplacement(&quot;tilt&quot;)" fullname="Naghsh.Tests.LiquidDomainTests.InvalidLiquidDefinitionsRejectBeforeReplacement(&quot;tilt&quot;)" methodname="InvalidLiquidDefinitionsRejectBeforeReplacement" classname="Naghsh.Tests.LiquidDomainTests" runstate="Runnable" seed="1730942605" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000096" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1145" name="InvalidLiquidDefinitionsRejectBeforeReplacement(&quot;action&quot;)" fullname="Naghsh.Tests.LiquidDomainTests.InvalidLiquidDefinitionsRejectBeforeReplacement(&quot;action&quot;)" methodname="InvalidLiquidDefinitionsRejectBeforeReplacement" classname="Naghsh.Tests.LiquidDomainTests" runstate="Runnable" seed="1778322236" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000089" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1122" name="LongRunningCyclicNetworkAndOverflowRemainConservative" fullname="Naghsh.Tests.LiquidDomainTests.LongRunningCyclicNetworkAndOverflowRemainConservative" methodname="LongRunningCyclicNetworkAndOverflowRemainConservative" classname="Naghsh.Tests.LiquidDomainTests" runstate="Runnable" seed="66413851" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.068689" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1113" name="NewlyReceivedVolumeCannotTraverseAnotherOrdinaryConnectionSameStep" fullname="Naghsh.Tests.LiquidDomainTests.NewlyReceivedVolumeCannotTraverseAnotherOrdinaryConnectionSameStep" methodname="NewlyReceivedVolumeCannotTraverseAnotherOrdinaryConnectionSameStep" classname="Naghsh.Tests.LiquidDomainTests" runstate="Runnable" seed="1908446674" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000281" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1120" name="OverflowNeverSilentlyDeletesVolume" fullname="Naghsh.Tests.LiquidDomainTests.OverflowNeverSilentlyDeletesVolume" classname="Naghsh.Tests.LiquidDomainTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.001590" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1117" name="OverflowNeverSilentlyDeletesVolume(Stop)" fullname="Naghsh.Tests.LiquidDomainTests.OverflowNeverSilentlyDeletesVolume(Stop)" methodname="OverflowNeverSilentlyDeletesVolume" classname="Naghsh.Tests.LiquidDomainTests" runstate="Runnable" seed="974852822" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000503" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1118" name="OverflowNeverSilentlyDeletesVolume(Spill)" fullname="Naghsh.Tests.LiquidDomainTests.OverflowNeverSilentlyDeletesVolume(Spill)" methodname="OverflowNeverSilentlyDeletesVolume" classname="Naghsh.Tests.LiquidDomainTests" runstate="Runnable" seed="1081175562" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000286" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1119" name="OverflowNeverSilentlyDeletesVolume(Route)" fullname="Naghsh.Tests.LiquidDomainTests.OverflowNeverSilentlyDeletesVolume(Route)" methodname="OverflowNeverSilentlyDeletesVolume" classname="Naghsh.Tests.LiquidDomainTests" runstate="Runnable" seed="1647292826" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000527" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1121" name="OverflowRateAndClosedValveBackpressurePreserveSupply" fullname="Naghsh.Tests.LiquidDomainTests.OverflowRateAndClosedValveBackpressurePreserveSupply" methodname="OverflowRateAndClosedValveBackpressurePreserveSupply" classname="Naghsh.Tests.LiquidDomainTests" runstate="Runnable" seed="1160413367" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.003377" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1111" name="PartialAndUntilBlockedTransfersConserveEightUnits" fullname="Naghsh.Tests.LiquidDomainTests.PartialAndUntilBlockedTransfersConserveEightUnits" methodname="PartialAndUntilBlockedTransfersConserveEightUnits" classname="Naghsh.Tests.LiquidDomainTests" runstate="Runnable" seed="105786123" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000180" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1135" name="PauseResetAndIsolationRestoreReservesAndPendingWork" fullname="Naghsh.Tests.LiquidDomainTests.PauseResetAndIsolationRestoreReservesAndPendingWork" methodname="PauseResetAndIsolationRestoreReservesAndPendingWork" classname="Naghsh.Tests.LiquidDomainTests" runstate="Runnable" seed="1220611651" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000562" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1112" name="StableIdsAllocateCompetingSourceAndDestinationBudgets" fullname="Naghsh.Tests.LiquidDomainTests.StableIdsAllocateCompetingSourceAndDestinationBudgets" methodname="StableIdsAllocateCompetingSourceAndDestinationBudgets" classname="Naghsh.Tests.LiquidDomainTests" runstate="Runnable" seed="224548359" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000274" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1128" name="SubmergedRectangleFraction" fullname="Naghsh.Tests.LiquidDomainTests.SubmergedRectangleFraction" classname="Naghsh.Tests.LiquidDomainTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000358" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1125" name="SubmergedRectangleFraction(0,0)" fullname="Naghsh.Tests.LiquidDomainTests.SubmergedRectangleFraction(0,0)" methodname="SubmergedRectangleFraction" classname="Naghsh.Tests.LiquidDomainTests" runstate="Runnable" seed="1030831841" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000146" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1126" name="SubmergedRectangleFraction(10,0.5d)" fullname="Naghsh.Tests.LiquidDomainTests.SubmergedRectangleFraction(10,0.5d)" methodname="SubmergedRectangleFraction" classname="Naghsh.Tests.LiquidDomainTests" runstate="Runnable" seed="337052119" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000018" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1127" name="SubmergedRectangleFraction(20,1)" fullname="Naghsh.Tests.LiquidDomainTests.SubmergedRectangleFraction(20,1)" methodname="SubmergedRectangleFraction" classname="Naghsh.Tests.LiquidDomainTests" runstate="Runnable" seed="1833363222" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000018" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1130" name="ThresholdRulesDeduplicateAndObserverReentryCannotAdvanceFlow" fullname="Naghsh.Tests.LiquidDomainTests.ThresholdRulesDeduplicateAndObserverReentryCannotAdvanceFlow" methodname="ThresholdRulesDeduplicateAndObserverReentryCannotAdvanceFlow" classname="Naghsh.Tests.LiquidDomainTests" runstate="Runnable" seed="291496385" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000295" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1115" name="ValvesLimitAndStopFlowAndRatesReset" fullname="Naghsh.Tests.LiquidDomainTests.ValvesLimitAndStopFlowAndRatesReset" methodname="ValvesLimitAndStopFlowAndRatesReset" classname="Naghsh.Tests.LiquidDomainTests" runstate="Runnable" seed="1685435859" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000686" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1132" name="VolumeNotificationsCoalesceWhileReceiverThresholdsRemainExact" fullname="Naghsh.Tests.LiquidDomainTests.VolumeNotificationsCoalesceWhileReceiverThresholdsRemainExact" methodname="VolumeNotificationsCoalesceWhileReceiverThresholdsRemainExact" classname="Naghsh.Tests.LiquidDomainTests" runstate="Runnable" seed="1489377385" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000177" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1147" name="OpticalDomainTests" fullname="Naghsh.Tests.OpticalDomainTests" classname="Naghsh.Tests.OpticalDomainTests" runstate="Runnable" testcasecount="37" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.018631" total="37" passed="37" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1167" name="AdditiveLinearRgbAndSourceFilteringAreDistinctFromPigmentMixing" fullname="Naghsh.Tests.OpticalDomainTests.AdditiveLinearRgbAndSourceFilteringAreDistinctFromPigmentMixing" methodname="AdditiveLinearRgbAndSourceFilteringAreDistinctFromPigmentMixing" classname="Naghsh.Tests.OpticalDomainTests" runstate="Runnable" seed="1583053904" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.002047" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1161" name="BacksideMirrorPolicyIsExplicit" fullname="Naghsh.Tests.OpticalDomainTests.BacksideMirrorPolicyIsExplicit" classname="Naghsh.Tests.OpticalDomainTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.001271" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1159" name="BacksideMirrorPolicyIsExplicit(False,False)" fullname="Naghsh.Tests.OpticalDomainTests.BacksideMirrorPolicyIsExplicit(False,False)" methodname="BacksideMirrorPolicyIsExplicit" classname="Naghsh.Tests.OpticalDomainTests" runstate="Runnable" seed="2071887672" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.001003" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1160" name="BacksideMirrorPolicyIsExplicit(True,True)" fullname="Naghsh.Tests.OpticalDomainTests.BacksideMirrorPolicyIsExplicit(True,True)" methodname="BacksideMirrorPolicyIsExplicit" classname="Naghsh.Tests.OpticalDomainTests" runstate="Runnable" seed="511480427" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000140" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1179" name="BudgetFaultFailsClosedUntilReset" fullname="Naghsh.Tests.OpticalDomainTests.BudgetFaultFailsClosedUntilReset" methodname="BudgetFaultFailsClosedUntilReset" classname="Naghsh.Tests.OpticalDomainTests" runstate="Runnable" seed="1760985535" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000221" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1152" name="CircleBoundarySupportsTangentAndInsideExit" fullname="Naghsh.Tests.OpticalDomainTests.CircleBoundarySupportsTangentAndInsideExit" methodname="CircleBoundarySupportsTangentAndInsideExit" classname="Naghsh.Tests.OpticalDomainTests" runstate="Runnable" seed="357299938" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000146" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1162" name="ClosedOneSidedMirrorUsesOutwardNormalsAndCoincidentReceiversAreFinite" fullname="Naghsh.Tests.OpticalDomainTests.ClosedOneSidedMirrorUsesOutwardNormalsAndCoincidentReceiversAreFinite" methodname="ClosedOneSidedMirrorUsesOutwardNormalsAndCoincidentReceiversAreFinite" classname="Naghsh.Tests.OpticalDomainTests" runstate="Runnable" seed="870444076" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000289" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1171" name="DirectSourceKindsRespectAngleAndForwardHalfSpace" fullname="Naghsh.Tests.OpticalDomainTests.DirectSourceKindsRespectAngleAndForwardHalfSpace" classname="Naghsh.Tests.OpticalDomainTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000448" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1168" name="DirectSourceKindsRespectAngleAndForwardHalfSpace(Point,True)" fullname="Naghsh.Tests.OpticalDomainTests.DirectSourceKindsRespectAngleAndForwardHalfSpace(Point,True)" methodname="DirectSourceKindsRespectAngleAndForwardHalfSpace" classname="Naghsh.Tests.OpticalDomainTests" runstate="Runnable" seed="1798130958" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000154" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1169" name="DirectSourceKindsRespectAngleAndForwardHalfSpace(Cone,False)" fullname="Naghsh.Tests.OpticalDomainTests.DirectSourceKindsRespectAngleAndForwardHalfSpace(Cone,False)" methodname="DirectSourceKindsRespectAngleAndForwardHalfSpace" classname="Naghsh.Tests.OpticalDomainTests" runstate="Runnable" seed="444765151" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000060" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1170" name="DirectSourceKindsRespectAngleAndForwardHalfSpace(Directional,False)" fullname="Naghsh.Tests.OpticalDomainTests.DirectSourceKindsRespectAngleAndForwardHalfSpace(Directional,False)" methodname="DirectSourceKindsRespectAngleAndForwardHalfSpace" classname="Naghsh.Tests.OpticalDomainTests" runstate="Runnable" seed="1116710443" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000058" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1173" name="DurationUsesGameplayClockPauseResetAndChangedOnlyEvents" fullname="Naghsh.Tests.OpticalDomainTests.DurationUsesGameplayClockPauseResetAndChangedOnlyEvents" methodname="DurationUsesGameplayClockPauseResetAndChangedOnlyEvents" classname="Naghsh.Tests.OpticalDomainTests" runstate="Runnable" seed="117513800" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000310" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1156" name="ExactAuthoredOccludersBlockBeam" fullname="Naghsh.Tests.OpticalDomainTests.ExactAuthoredOccludersBlockBeam" classname="Naghsh.Tests.OpticalDomainTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000754" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1153" name="ExactAuthoredOccludersBlockBeam(Box)" fullname="Naghsh.Tests.OpticalDomainTests.ExactAuthoredOccludersBlockBeam(Box)" methodname="ExactAuthoredOccludersBlockBeam" classname="Naghsh.Tests.OpticalDomainTests" runstate="Runnable" seed="1740128275" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000246" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1154" name="ExactAuthoredOccludersBlockBeam(Circle)" fullname="Naghsh.Tests.OpticalDomainTests.ExactAuthoredOccludersBlockBeam(Circle)" methodname="ExactAuthoredOccludersBlockBeam" classname="Naghsh.Tests.OpticalDomainTests" runstate="Runnable" seed="486630149" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000142" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1155" name="ExactAuthoredOccludersBlockBeam(Polygon)" fullname="Naghsh.Tests.OpticalDomainTests.ExactAuthoredOccludersBlockBeam(Polygon)" methodname="ExactAuthoredOccludersBlockBeam" classname="Naghsh.Tests.OpticalDomainTests" runstate="Runnable" seed="1759457352" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000208" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="ParameterizedMethod" id="1189" name="InvalidOpticsRejectBeforeReplacingLevel" fullname="Naghsh.Tests.OpticalDomainTests.InvalidOpticsRejectBeforeReplacingLevel" classname="Naghsh.Tests.OpticalDomainTests" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.005156" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1180" name="InvalidOpticsRejectBeforeReplacingLevel(&quot;duplicate&quot;)" fullname="Naghsh.Tests.OpticalDomainTests.InvalidOpticsRejectBeforeReplacingLevel(&quot;duplicate&quot;)" methodname="InvalidOpticsRejectBeforeReplacingLevel" classname="Naghsh.Tests.OpticalDomainTests" runstate="Runnable" seed="1826327727" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000433" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1181" name="InvalidOpticsRejectBeforeReplacingLevel(&quot;nan&quot;)" fullname="Naghsh.Tests.OpticalDomainTests.InvalidOpticsRejectBeforeReplacingLevel(&quot;nan&quot;)" methodname="InvalidOpticsRejectBeforeReplacingLevel" classname="Naghsh.Tests.OpticalDomainTests" runstate="Runnable" seed="863987082" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000134" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1182" name="InvalidOpticsRejectBeforeReplacingLevel(&quot;polygon&quot;)" fullname="Naghsh.Tests.OpticalDomainTests.InvalidOpticsRejectBeforeReplacingLevel(&quot;polygon&quot;)" methodname="InvalidOpticsRejectBeforeReplacingLevel" classname="Naghsh.Tests.OpticalDomainTests" runstate="Runnable" seed="950260153" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000082" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1183" name="InvalidOpticsRejectBeforeReplacingLevel(&quot;curved-mirror&quot;)" fullname="Naghsh.Tests.OpticalDomainTests.InvalidOpticsRejectBeforeReplacingLevel(&quot;curved-mirror&quot;)" methodname="InvalidOpticsRejectBeforeReplacingLevel" classname="Naghsh.Tests.OpticalDomainTests" runstate="Runnable" seed="207401107" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000078" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1184" name="InvalidOpticsRejectBeforeReplacingLevel(&quot;owner&quot;)" fullname="Naghsh.Tests.OpticalDomainTests.InvalidOpticsRejectBeforeReplacingLevel(&quot;owner&quot;)" methodname="InvalidOpticsRejectBeforeReplacingLevel" classname="Naghsh.Tests.OpticalDomainTests" runstate="Runnable" seed="1152439574" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000080" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1185" name="InvalidOpticsRejectBeforeReplacingLevel(&quot;sample&quot;)" fullname="Naghsh.Tests.OpticalDomainTests.InvalidOpticsRejectBeforeReplacingLevel(&quot;sample&quot;)" methodname="InvalidOpticsRejectBeforeReplacingLevel" classname="Naghsh.Tests.OpticalDomainTests" runstate="Runnable" seed="628567054" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000686" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1186" name="InvalidOpticsRejectBeforeReplacingLevel(&quot;color&quot;)" fullname="Naghsh.Tests.OpticalDomainTests.InvalidOpticsRejectBeforeReplacingLevel(&quot;color&quot;)" methodname="InvalidOpticsRejectBeforeReplacingLevel" classname="Naghsh.Tests.OpticalDomainTests" runstate="Runnable" seed="924047155" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000078" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1187" name="InvalidOpticsRejectBeforeReplacingLevel(&quot;limit&quot;)" fullname="Naghsh.Tests.OpticalDomainTests.InvalidOpticsRejectBeforeReplacingLevel(&quot;limit&quot;)" methodname="InvalidOpticsRejectBeforeReplacingLevel" classname="Naghsh.Tests.OpticalDomainTests" runstate="Runnable" seed="632216164" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000073" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1188" name="InvalidOpticsRejectBeforeReplacingLevel(&quot;action&quot;)" fullname="Naghsh.Tests.OpticalDomainTests.InvalidOpticsRejectBeforeReplacingLevel(&quot;action&quot;)" methodname="InvalidOpticsRejectBeforeReplacingLevel" classname="Naghsh.Tests.OpticalDomainTests" runstate="Runnable" seed="1367778873" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000316" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1177" name="MovingAndRotatingMirrorOwnerInvalidatesOnlyCommittedSolution" fullname="Naghsh.Tests.OpticalDomainTests.MovingAndRotatingMirrorOwnerInvalidatesOnlyCommittedSolution" methodname="MovingAndRotatingMirrorOwnerInvalidatesOnlyCommittedSolution" classname="Naghsh.Tests.OpticalDomainTests" runstate="Runnable" seed="1892383587" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000265" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1175" name="OpticalObserversCannotReenterAndDropPendingTransitions" fullname="Naghsh.Tests.OpticalDomainTests.OpticalObserversCannotReenterAndDropPendingTransitions" methodname="OpticalObserversCannotReenterAndDropPendingTransitions" classname="Naghsh.Tests.OpticalDomainTests" runstate="Runnable" seed="372291451" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000542" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1174" name="OpticalRulesUseCommittedQueriesAndNextBoundaryChanges" fullname="Naghsh.Tests.OpticalDomainTests.OpticalRulesUseCommittedQueriesAndNextBoundaryChanges" methodname="OpticalRulesUseCommittedQueriesAndNextBoundaryChanges" classname="Naghsh.Tests.OpticalDomainTests" runstate="Runnable" seed="268913092" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000251" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1151" name="RaySegmentsHandleParallelGrazingAndSurfaceOrigin" fullname="Naghsh.Tests.OpticalDomainTests.RaySegmentsHandleParallelGrazingAndSurfaceOrigin" methodname="RaySegmentsHandleParallelGrazingAndSurfaceOrigin" classname="Naghsh.Tests.OpticalDomainTests" runstate="Runnable" seed="1216882328" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000127" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1163" name="ReflectionLimitAndSelfIntersectionCannotLoop" fullname="Naghsh.Tests.OpticalDomainTests.ReflectionLimitAndSelfIntersectionCannotLoop" methodname="ReflectionLimitAndSelfIntersectionCannotLoop" classname="Naghsh.Tests.OpticalDomainTests" runstate="Runnable" seed="251530851" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000458" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1150" name="ReflectionUsesNormalizedVectors" fullname="Naghsh.Tests.OpticalDomainTests.ReflectionUsesNormalizedVectors" classname="Naghsh.Tests.OpticalDomainTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000296" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1148" name="ReflectionUsesNormalizedVectors(0,1,-1,0)" fullname="Naghsh.Tests.OpticalDomainTests.ReflectionUsesNormalizedVectors(0,1,-1,0)" methodname="ReflectionUsesNormalizedVectors" classname="Naghsh.Tests.OpticalDomainTests" runstate="Runnable" seed="706093984" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000113" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1149" name="ReflectionUsesNormalizedVectors(1,0,0,-1)" fullname="Naghsh.Tests.OpticalDomainTests.ReflectionUsesNormalizedVectors(1,0,0,-1)" methodname="ReflectionUsesNormalizedVectors" classname="Naghsh.Tests.OpticalDomainTests" runstate="Runnable" seed="1409612665" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000019" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1178" name="ResetRestoresAllOpticalConfigurationAndSurfaceState" fullname="Naghsh.Tests.OpticalDomainTests.ResetRestoresAllOpticalConfigurationAndSurfaceState" methodname="ResetRestoresAllOpticalConfigurationAndSurfaceState" classname="Naghsh.Tests.OpticalDomainTests" runstate="Runnable" seed="313717147" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000458" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1157" name="RotatedBoxUsesPreciseBoundaryNotAabb" fullname="Naghsh.Tests.OpticalDomainTests.RotatedBoxUsesPreciseBoundaryNotAabb" methodname="RotatedBoxUsesPreciseBoundaryNotAabb" classname="Naghsh.Tests.OpticalDomainTests" runstate="Runnable" seed="203876581" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000095" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1172" name="ShadowPatternsRequireLitNegativeSamplesAndAnActiveBaseline" fullname="Naghsh.Tests.OpticalDomainTests.ShadowPatternsRequireLitNegativeSamplesAndAnActiveBaseline" methodname="ShadowPatternsRequireLitNegativeSamplesAndAnActiveBaseline" classname="Naghsh.Tests.OpticalDomainTests" runstate="Runnable" seed="1809661175" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000468" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1166" name="StableTieBreakingUsesSurfaceIdAndLayerMask" fullname="Naghsh.Tests.OpticalDomainTests.StableTieBreakingUsesSurfaceIdAndLayerMask" methodname="StableTieBreakingUsesSurfaceIdAndLayerMask" classname="Naghsh.Tests.OpticalDomainTests" runstate="Runnable" seed="1104744201" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000212" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1165" name="StartingInsideOpaqueBlocksAndInsideGlassTransmits" fullname="Naghsh.Tests.OpticalDomainTests.StartingInsideOpaqueBlocksAndInsideGlassTransmits" methodname="StartingInsideOpaqueBlocksAndInsideGlassTransmits" classname="Naghsh.Tests.OpticalDomainTests" runstate="Runnable" seed="553204863" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000220" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1176" name="StaticSolutionsAreCachedAndRuntimeStateIsIsolated" fullname="Naghsh.Tests.OpticalDomainTests.StaticSolutionsAreCachedAndRuntimeStateIsIsolated" methodname="StaticSolutionsAreCachedAndRuntimeStateIsIsolated" classname="Naghsh.Tests.OpticalDomainTests" runstate="Runnable" seed="124526264" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000244" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1164" name="TransmissionAttenuatesOncePerClosedVolumeAndOnEachNewPass" fullname="Naghsh.Tests.OpticalDomainTests.TransmissionAttenuatesOncePerClosedVolumeAndOnEachNewPass" methodname="TransmissionAttenuatesOncePerClosedVolumeAndOnEachNewPass" classname="Naghsh.Tests.OpticalDomainTests" runstate="Runnable" seed="990691875" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000159" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1158" name="TwoMirrorsCreateRealSequentialReflectionPath" fullname="Naghsh.Tests.OpticalDomainTests.TwoMirrorsCreateRealSequentialReflectionPath" methodname="TwoMirrorsCreateRealSequentialReflectionPath" classname="Naghsh.Tests.OpticalDomainTests" runstate="Runnable" seed="1862360595" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000174" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1190" name="PhysicsDomainTests" fullname="Naghsh.Tests.PhysicsDomainTests" classname="Naghsh.Tests.PhysicsDomainTests" runstate="Runnable" testcasecount="31" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.009178" total="31" passed="31" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1208" name="ColliderPairsDeduplicateBothCallbacksAndMultipleShapes" fullname="Naghsh.Tests.PhysicsDomainTests.ColliderPairsDeduplicateBothCallbacksAndMultipleShapes" methodname="ColliderPairsDeduplicateBothCallbacksAndMultipleShapes" classname="Naghsh.Tests.PhysicsDomainTests" runstate="Runnable" seed="1153684197" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.001613" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1218" name="CommandCompatibilityIsValidated" fullname="Naghsh.Tests.PhysicsDomainTests.CommandCompatibilityIsValidated" classname="Naghsh.Tests.PhysicsDomainTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000631" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1212" name="CommandCompatibilityIsValidated(Static,ApplyForce,False)" fullname="Naghsh.Tests.PhysicsDomainTests.CommandCompatibilityIsValidated(Static,ApplyForce,False)" methodname="CommandCompatibilityIsValidated" classname="Naghsh.Tests.PhysicsDomainTests" runstate="Runnable" seed="1672429227" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000140" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1213" name="CommandCompatibilityIsValidated(Kinematic,ApplyImpulse,False)" fullname="Naghsh.Tests.PhysicsDomainTests.CommandCompatibilityIsValidated(Kinematic,ApplyImpulse,False)" methodname="CommandCompatibilityIsValidated" classname="Naghsh.Tests.PhysicsDomainTests" runstate="Runnable" seed="1200787926" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000036" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1214" name="CommandCompatibilityIsValidated(Dynamic,ApplyImpulse,True)" fullname="Naghsh.Tests.PhysicsDomainTests.CommandCompatibilityIsValidated(Dynamic,ApplyImpulse,True)" methodname="CommandCompatibilityIsValidated" classname="Naghsh.Tests.PhysicsDomainTests" runstate="Runnable" seed="1015200675" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000035" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1215" name="CommandCompatibilityIsValidated(Kinematic,SetLinearVelocity,True)" fullname="Naghsh.Tests.PhysicsDomainTests.CommandCompatibilityIsValidated(Kinematic,SetLinearVelocity,True)" methodname="CommandCompatibilityIsValidated" classname="Naghsh.Tests.PhysicsDomainTests" runstate="Runnable" seed="601503855" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000036" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1216" name="CommandCompatibilityIsValidated(Static,EnableGravity,False)" fullname="Naghsh.Tests.PhysicsDomainTests.CommandCompatibilityIsValidated(Static,EnableGravity,False)" methodname="CommandCompatibilityIsValidated" classname="Naghsh.Tests.PhysicsDomainTests" runstate="Runnable" seed="763331759" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000034" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1217" name="CommandCompatibilityIsValidated(Dynamic,Sleep,True)" fullname="Naghsh.Tests.PhysicsDomainTests.CommandCompatibilityIsValidated(Dynamic,Sleep,True)" methodname="CommandCompatibilityIsValidated" classname="Naghsh.Tests.PhysicsDomainTests" runstate="Runnable" seed="750348254" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000034" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1223" name="FaultsRetainCommittedQueriesAndRejectNewCommandsUntilReset" fullname="Naghsh.Tests.PhysicsDomainTests.FaultsRetainCommittedQueriesAndRejectNewCommandsUntilReset" methodname="FaultsRetainCommittedQueriesAndRejectNewCommandsUntilReset" classname="Naghsh.Tests.PhysicsDomainTests" runstate="Runnable" seed="1319341277" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000648" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1202" name="InvalidDefinitionsFailBeforeReplacingExistingState" fullname="Naghsh.Tests.PhysicsDomainTests.InvalidDefinitionsFailBeforeReplacingExistingState" classname="Naghsh.Tests.PhysicsDomainTests" runstate="Runnable" testcasecount="11" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.002544" total="11" passed="11" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1191" name="InvalidDefinitionsFailBeforeReplacingExistingState(&quot;mass&quot;,&quot;mass&quot;)" fullname="Naghsh.Tests.PhysicsDomainTests.InvalidDefinitionsFailBeforeReplacingExistingState(&quot;mass&quot;,&quot;mass&quot;)" methodname="InvalidDefinitionsFailBeforeReplacingExistingState" classname="Naghsh.Tests.PhysicsDomainTests" runstate="Runnable" seed="2131068620" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000484" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1192" name="InvalidDefinitionsFailBeforeReplacingExistingState(&quot;numeric&quot;,&quot;finite&quot;)" fullname="Naghsh.Tests.PhysicsDomainTests.InvalidDefinitionsFailBeforeReplacingExistingState(&quot;numeric&quot;,&quot;finite&quot;)" methodname="InvalidDefinitionsFailBeforeReplacingExistingState" classname="Naghsh.Tests.PhysicsDomainTests" runstate="Runnable" seed="1826417537" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000115" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1193" name="InvalidDefinitionsFailBeforeReplacingExistingState(&quot;material&quot;,&quot;missing physical material&quot;)" fullname="Naghsh.Tests.PhysicsDomainTests.InvalidDefinitionsFailBeforeReplacingExistingState(&quot;material&quot;,&quot;missing physical material&quot;)" methodname="InvalidDefinitionsFailBeforeReplacingExistingState" classname="Naghsh.Tests.PhysicsDomainTests" runstate="Runnable" seed="1631304750" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000119" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1194" name="InvalidDefinitionsFailBeforeReplacingExistingState(&quot;geometry&quot;,&quot;box dimensions&quot;)" fullname="Naghsh.Tests.PhysicsDomainTests.InvalidDefinitionsFailBeforeReplacingExistingState(&quot;geometry&quot;,&quot;box dimensions&quot;)" methodname="InvalidDefinitionsFailBeforeReplacingExistingState" classname="Naghsh.Tests.PhysicsDomainTests" runstate="Runnable" seed="672524767" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000113" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1195" name="InvalidDefinitionsFailBeforeReplacingExistingState(&quot;polygon&quot;,&quot;malformed polygon&quot;)" fullname="Naghsh.Tests.PhysicsDomainTests.InvalidDefinitionsFailBeforeReplacingExistingState(&quot;polygon&quot;,&quot;malformed polygon&quot;)" methodname="InvalidDefinitionsFailBeforeReplacingExistingState" classname="Naghsh.Tests.PhysicsDomainTests" runstate="Runnable" seed="827645646" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000403" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1196" name="InvalidDefinitionsFailBeforeReplacingExistingState(&quot;filter&quot;,&quot;collision layer&quot;)" fullname="Naghsh.Tests.PhysicsDomainTests.InvalidDefinitionsFailBeforeReplacingExistingState(&quot;filter&quot;,&quot;collision layer&quot;)" methodname="InvalidDefinitionsFailBeforeReplacingExistingState" classname="Naghsh.Tests.PhysicsDomainTests" runstate="Runnable" seed="149265890" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000117" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1197" name="InvalidDefinitionsFailBeforeReplacingExistingState(&quot;asymmetric&quot;,&quot;symmetric&quot;)" fullname="Naghsh.Tests.PhysicsDomainTests.InvalidDefinitionsFailBeforeReplacingExistingState(&quot;asymmetric&quot;,&quot;symmetric&quot;)" methodname="InvalidDefinitionsFailBeforeReplacingExistingState" classname="Naghsh.Tests.PhysicsDomainTests" runstate="Runnable" seed="1228768966" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000124" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1198" name="InvalidDefinitionsFailBeforeReplacingExistingState(&quot;rotation&quot;,&quot;manual rotation&quot;)" fullname="Naghsh.Tests.PhysicsDomainTests.InvalidDefinitionsFailBeforeReplacingExistingState(&quot;rotation&quot;,&quot;manual rotation&quot;)" methodname="InvalidDefinitionsFailBeforeReplacingExistingState" classname="Naghsh.Tests.PhysicsDomainTests" runstate="Runnable" seed="422749180" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000233" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1199" name="InvalidDefinitionsFailBeforeReplacingExistingState(&quot;drag&quot;,&quot;physics dragging&quot;)" fullname="Naghsh.Tests.PhysicsDomainTests.InvalidDefinitionsFailBeforeReplacingExistingState(&quot;drag&quot;,&quot;physics dragging&quot;)" methodname="InvalidDefinitionsFailBeforeReplacingExistingState" classname="Naghsh.Tests.PhysicsDomainTests" runstate="Runnable" seed="2044295139" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000113" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1200" name="InvalidDefinitionsFailBeforeReplacingExistingState(&quot;velocity&quot;,&quot;zero initial velocity&quot;)" fullname="Naghsh.Tests.PhysicsDomainTests.InvalidDefinitionsFailBeforeReplacingExistingState(&quot;velocity&quot;,&quot;zero initial velocity&quot;)" methodname="InvalidDefinitionsFailBeforeReplacingExistingState" classname="Naghsh.Tests.PhysicsDomainTests" runstate="Runnable" seed="299778235" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000112" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1201" name="InvalidDefinitionsFailBeforeReplacingExistingState(&quot;world&quot;,&quot;Physics world&quot;)" fullname="Naghsh.Tests.PhysicsDomainTests.InvalidDefinitionsFailBeforeReplacingExistingState(&quot;world&quot;,&quot;Physics world&quot;)" methodname="InvalidDefinitionsFailBeforeReplacingExistingState" classname="Naghsh.Tests.PhysicsDomainTests" runstate="Runnable" seed="586593344" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000111" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1207" name="MaterialMassAndImmutableColliderGeometryAreIsolated" fullname="Naghsh.Tests.PhysicsDomainTests.MaterialMassAndImmutableColliderGeometryAreIsolated" methodname="MaterialMassAndImmutableColliderGeometryAreIsolated" classname="Naghsh.Tests.PhysicsDomainTests" runstate="Runnable" seed="1668369107" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000193" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1206" name="MaterialPresetsValidateFrictionRestitutionAndDefaultMass" fullname="Naghsh.Tests.PhysicsDomainTests.MaterialPresetsValidateFrictionRestitutionAndDefaultMass" classname="Naghsh.Tests.PhysicsDomainTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000351" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1203" name="MaterialPresetsValidateFrictionRestitutionAndDefaultMass(-1,0,1)" fullname="Naghsh.Tests.PhysicsDomainTests.MaterialPresetsValidateFrictionRestitutionAndDefaultMass(-1,0,1)" methodname="MaterialPresetsValidateFrictionRestitutionAndDefaultMass" classname="Naghsh.Tests.PhysicsDomainTests" runstate="Runnable" seed="1142769146" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000092" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1204" name="MaterialPresetsValidateFrictionRestitutionAndDefaultMass(0.5f,2,1)" fullname="Naghsh.Tests.PhysicsDomainTests.MaterialPresetsValidateFrictionRestitutionAndDefaultMass(0.5f,2,1)" methodname="MaterialPresetsValidateFrictionRestitutionAndDefaultMass" classname="Naghsh.Tests.PhysicsDomainTests" runstate="Runnable" seed="437045968" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000040" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1205" name="MaterialPresetsValidateFrictionRestitutionAndDefaultMass(0.5f,0.5f,0)" fullname="Naghsh.Tests.PhysicsDomainTests.MaterialPresetsValidateFrictionRestitutionAndDefaultMass(0.5f,0.5f,0)" methodname="MaterialPresetsValidateFrictionRestitutionAndDefaultMass" classname="Naghsh.Tests.PhysicsDomainTests" runstate="Runnable" seed="1377343652" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000042" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1211" name="OwnershipChangesAndNoThrowReleaseAreConsistent" fullname="Naghsh.Tests.PhysicsDomainTests.OwnershipChangesAndNoThrowReleaseAreConsistent" methodname="OwnershipChangesAndNoThrowReleaseAreConsistent" classname="Naghsh.Tests.PhysicsDomainTests" runstate="Runnable" seed="1259196274" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000685" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1221" name="PhysicsActionsUseExistingFailureSemantics" fullname="Naghsh.Tests.PhysicsDomainTests.PhysicsActionsUseExistingFailureSemantics" methodname="PhysicsActionsUseExistingFailureSemantics" classname="Naghsh.Tests.PhysicsDomainTests" runstate="Runnable" seed="1089784130" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000332" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1224" name="PhysicsDiagnosticsCannotTriggerRules" fullname="Naghsh.Tests.PhysicsDomainTests.PhysicsDiagnosticsCannotTriggerRules" methodname="PhysicsDiagnosticsCannotTriggerRules" classname="Naghsh.Tests.PhysicsDomainTests" runstate="Runnable" seed="400852282" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000029" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1222" name="PhysicsEventFiltersUseStableIdsModesAndRelativeSpeed" fullname="Naghsh.Tests.PhysicsDomainTests.PhysicsEventFiltersUseStableIdsModesAndRelativeSpeed" methodname="PhysicsEventFiltersUseStableIdsModesAndRelativeSpeed" classname="Naghsh.Tests.PhysicsDomainTests" runstate="Runnable" seed="165540315" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000151" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1210" name="PointerAndRulePoseCommandsRouteThroughDriverAndNativeCommitsNeverRouteBack" fullname="Naghsh.Tests.PhysicsDomainTests.PointerAndRulePoseCommandsRouteThroughDriverAndNativeCommitsNeverRouteBack" methodname="PointerAndRulePoseCommandsRouteThroughDriverAndNativeCommitsNeverRouteBack" classname="Naghsh.Tests.PhysicsDomainTests" runstate="Runnable" seed="650284705" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000240" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1219" name="ResetDisposesDriverRestoresBodiesAndRejectsStaleWork" fullname="Naghsh.Tests.PhysicsDomainTests.ResetDisposesDriverRestoresBodiesAndRejectsStaleWork" methodname="ResetDisposesDriverRestoresBodiesAndRejectsStaleWork" classname="Naghsh.Tests.PhysicsDomainTests" runstate="Runnable" seed="459547029" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000344" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1220" name="RulesQueryCommittedContactsModesMassSpeedAndMaterials" fullname="Naghsh.Tests.PhysicsDomainTests.RulesQueryCommittedContactsModesMassSpeedAndMaterials" methodname="RulesQueryCommittedContactsModesMassSpeedAndMaterials" classname="Naghsh.Tests.PhysicsDomainTests" runstate="Runnable" seed="2072809731" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000347" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1209" name="TriggerDirectionContactPayloadAndPairLimitAreExplicit" fullname="Naghsh.Tests.PhysicsDomainTests.TriggerDirectionContactPayloadAndPairLimitAreExplicit" methodname="TriggerDirectionContactPayloadAndPairLimitAreExplicit" classname="Naghsh.Tests.PhysicsDomainTests" runstate="Runnable" seed="1790621022" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000182" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1225" name="ProductionLaunchTests" fullname="Naghsh.Tests.ProductionLaunchTests" classname="Naghsh.Tests.ProductionLaunchTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.001497" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="ParameterizedMethod" id="1228" name="CheckingForDevelopmentDoesNotDiscardPlay" fullname="Naghsh.Tests.ProductionLaunchTests.CheckingForDevelopmentDoesNotDiscardPlay" classname="Naghsh.Tests.ProductionLaunchTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000989" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1226" name="CheckingForDevelopmentDoesNotDiscardPlay(0)" fullname="Naghsh.Tests.ProductionLaunchTests.CheckingForDevelopmentDoesNotDiscardPlay(0)" methodname="CheckingForDevelopmentDoesNotDiscardPlay" classname="Naghsh.Tests.ProductionLaunchTests" runstate="Runnable" seed="984479473" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000838" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1227" name="CheckingForDevelopmentDoesNotDiscardPlay(3)" fullname="Naghsh.Tests.ProductionLaunchTests.CheckingForDevelopmentDoesNotDiscardPlay(3)" methodname="CheckingForDevelopmentDoesNotDiscardPlay" classname="Naghsh.Tests.ProductionLaunchTests" runstate="Runnable" seed="1783387482" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000039" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1229" name="CheckingForPlayDoesNotDiscardDevelopment" fullname="Naghsh.Tests.ProductionLaunchTests.CheckingForPlayDoesNotDiscardDevelopment" methodname="CheckingForPlayDoesNotDiscardDevelopment" classname="Naghsh.Tests.ProductionLaunchTests" runstate="Runnable" seed="391999990" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000080" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1230" name="RuleEngineTests" fullname="Naghsh.Tests.RuleEngineTests" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" testcasecount="49" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.104972" total="49" passed="49" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="ParameterizedMethod" id="1279" name="AuthoredDefinitionsRejectInvalidContentBeforeLoad" fullname="Naghsh.Tests.RuleEngineTests.AuthoredDefinitionsRejectInvalidContentBeforeLoad" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" testcasecount="17" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.007136" total="17" passed="17" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1262" name="AuthoredDefinitionsRejectInvalidContentBeforeLoad(&quot;duplicate&quot;,&quot;Duplicate rule&quot;)" fullname="Naghsh.Tests.RuleEngineTests.AuthoredDefinitionsRejectInvalidContentBeforeLoad(&quot;duplicate&quot;,&quot;Duplicate rule&quot;)" methodname="AuthoredDefinitionsRejectInvalidContentBeforeLoad" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="2008925584" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.004216" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1263" name="AuthoredDefinitionsRejectInvalidContentBeforeLoad(&quot;entity&quot;,&quot;unknown entity&quot;)" fullname="Naghsh.Tests.RuleEngineTests.AuthoredDefinitionsRejectInvalidContentBeforeLoad(&quot;entity&quot;,&quot;unknown entity&quot;)" methodname="AuthoredDefinitionsRejectInvalidContentBeforeLoad" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="1672939576" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000163" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1264" name="AuthoredDefinitionsRejectInvalidContentBeforeLoad(&quot;variable&quot;,&quot;unknown variable&quot;)" fullname="Naghsh.Tests.RuleEngineTests.AuthoredDefinitionsRejectInvalidContentBeforeLoad(&quot;variable&quot;,&quot;unknown variable&quot;)" methodname="AuthoredDefinitionsRejectInvalidContentBeforeLoad" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="2074205656" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000144" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1265" name="AuthoredDefinitionsRejectInvalidContentBeforeLoad(&quot;symbol&quot;,&quot;unknown symbol&quot;)" fullname="Naghsh.Tests.RuleEngineTests.AuthoredDefinitionsRejectInvalidContentBeforeLoad(&quot;symbol&quot;,&quot;unknown symbol&quot;)" methodname="AuthoredDefinitionsRejectInvalidContentBeforeLoad" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="945768064" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000132" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1266" name="AuthoredDefinitionsRejectInvalidContentBeforeLoad(&quot;state&quot;,&quot;invalid state name&quot;)" fullname="Naghsh.Tests.RuleEngineTests.AuthoredDefinitionsRejectInvalidContentBeforeLoad(&quot;state&quot;,&quot;invalid state name&quot;)" methodname="AuthoredDefinitionsRejectInvalidContentBeforeLoad" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="343919766" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000134" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1267" name="AuthoredDefinitionsRejectInvalidContentBeforeLoad(&quot;target&quot;,&quot;unknown snap target&quot;)" fullname="Naghsh.Tests.RuleEngineTests.AuthoredDefinitionsRejectInvalidContentBeforeLoad(&quot;target&quot;,&quot;unknown snap target&quot;)" methodname="AuthoredDefinitionsRejectInvalidContentBeforeLoad" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="28327736" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000147" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1268" name="AuthoredDefinitionsRejectInvalidContentBeforeLoad(&quot;filter&quot;,&quot;unsupported timer event filter&quot;)" fullname="Naghsh.Tests.RuleEngineTests.AuthoredDefinitionsRejectInvalidContentBeforeLoad(&quot;filter&quot;,&quot;unsupported timer event filter&quot;)" methodname="AuthoredDefinitionsRejectInvalidContentBeforeLoad" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="785614957" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000139" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1269" name="AuthoredDefinitionsRejectInvalidContentBeforeLoad(&quot;group&quot;,&quot;malformed logical&quot;)" fullname="Naghsh.Tests.RuleEngineTests.AuthoredDefinitionsRejectInvalidContentBeforeLoad(&quot;group&quot;,&quot;malformed logical&quot;)" methodname="AuthoredDefinitionsRejectInvalidContentBeforeLoad" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="597159508" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000137" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1270" name="AuthoredDefinitionsRejectInvalidContentBeforeLoad(&quot;duration&quot;,&quot;duration&quot;)" fullname="Naghsh.Tests.RuleEngineTests.AuthoredDefinitionsRejectInvalidContentBeforeLoad(&quot;duration&quot;,&quot;duration&quot;)" methodname="AuthoredDefinitionsRejectInvalidContentBeforeLoad" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="751621610" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000130" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1271" name="AuthoredDefinitionsRejectInvalidContentBeforeLoad(&quot;policy&quot;,&quot;execution policy&quot;)" fullname="Naghsh.Tests.RuleEngineTests.AuthoredDefinitionsRejectInvalidContentBeforeLoad(&quot;policy&quot;,&quot;execution policy&quot;)" methodname="AuthoredDefinitionsRejectInvalidContentBeforeLoad" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="1202881442" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000131" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1272" name="AuthoredDefinitionsRejectInvalidContentBeforeLoad(&quot;type&quot;,&quot;incompatible variable&quot;)" fullname="Naghsh.Tests.RuleEngineTests.AuthoredDefinitionsRejectInvalidContentBeforeLoad(&quot;type&quot;,&quot;incompatible variable&quot;)" methodname="AuthoredDefinitionsRejectInvalidContentBeforeLoad" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="1300380229" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000143" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1273" name="AuthoredDefinitionsRejectInvalidContentBeforeLoad(&quot;capability&quot;,&quot;requires Draggable&quot;)" fullname="Naghsh.Tests.RuleEngineTests.AuthoredDefinitionsRejectInvalidContentBeforeLoad(&quot;capability&quot;,&quot;requires Draggable&quot;)" methodname="AuthoredDefinitionsRejectInvalidContentBeforeLoad" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="1610023240" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000130" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1274" name="AuthoredDefinitionsRejectInvalidContentBeforeLoad(&quot;limits&quot;,&quot;processing limits&quot;)" fullname="Naghsh.Tests.RuleEngineTests.AuthoredDefinitionsRejectInvalidContentBeforeLoad(&quot;limits&quot;,&quot;processing limits&quot;)" methodname="AuthoredDefinitionsRejectInvalidContentBeforeLoad" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="281922242" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000131" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1275" name="AuthoredDefinitionsRejectInvalidContentBeforeLoad(&quot;timer&quot;,&quot;unknown timer&quot;)" fullname="Naghsh.Tests.RuleEngineTests.AuthoredDefinitionsRejectInvalidContentBeforeLoad(&quot;timer&quot;,&quot;unknown timer&quot;)" methodname="AuthoredDefinitionsRejectInvalidContentBeforeLoad" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="2041502420" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000137" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1276" name="AuthoredDefinitionsRejectInvalidContentBeforeLoad(&quot;sequence&quot;,&quot;unknown sequence&quot;)" fullname="Naghsh.Tests.RuleEngineTests.AuthoredDefinitionsRejectInvalidContentBeforeLoad(&quot;sequence&quot;,&quot;unknown sequence&quot;)" methodname="AuthoredDefinitionsRejectInvalidContentBeforeLoad" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="1778197229" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000132" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1277" name="AuthoredDefinitionsRejectInvalidContentBeforeLoad(&quot;condition-type&quot;,&quot;incompatible variable condition&quot;)" fullname="Naghsh.Tests.RuleEngineTests.AuthoredDefinitionsRejectInvalidContentBeforeLoad(&quot;condition-type&quot;,&quot;incompatible variable condition&quot;)" methodname="AuthoredDefinitionsRejectInvalidContentBeforeLoad" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="826968736" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000140" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1278" name="AuthoredDefinitionsRejectInvalidContentBeforeLoad(&quot;float&quot;,&quot;finite&quot;)" fullname="Naghsh.Tests.RuleEngineTests.AuthoredDefinitionsRejectInvalidContentBeforeLoad(&quot;float&quot;,&quot;finite&quot;)" methodname="AuthoredDefinitionsRejectInvalidContentBeforeLoad" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="1966127674" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000127" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1258" name="CancelledTimersPauseAndLifecycleBoundariesDiscardOldGenerations" fullname="Naghsh.Tests.RuleEngineTests.CancelledTimersPauseAndLifecycleBoundariesDiscardOldGenerations" methodname="CancelledTimersPauseAndLifecycleBoundariesDiscardOldGenerations" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="716810094" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.001035" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1252" name="CooldownsUseGameplayTimeAndRespectPauseWithoutCatchup" fullname="Naghsh.Tests.RuleEngineTests.CooldownsUseGameplayTimeAndRespectPauseWithoutCatchup" methodname="CooldownsUseGameplayTimeAndRespectPauseWithoutCatchup" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="111873883" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000153" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1281" name="DefinitionsCopyAuthoredListsAndConditionTreesAreBounded" fullname="Naghsh.Tests.RuleEngineTests.DefinitionsCopyAuthoredListsAndConditionTreesAreBounded" methodname="DefinitionsCopyAuthoredListsAndConditionTreesAreBounded" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="1029917101" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000198" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1256" name="DiagnosticEventsCannotBecomeRecursiveTriggers" fullname="Naghsh.Tests.RuleEngineTests.DiagnosticEventsCannotBecomeRecursiveTriggers" methodname="DiagnosticEventsCannotBecomeRecursiveTriggers" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="2004166647" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000228" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1261" name="EquivalentDiscreteEventSequencesProduceIdenticalResults" fullname="Naghsh.Tests.RuleEngineTests.EquivalentDiscreteEventSequencesProduceIdenticalResults" methodname="EquivalentDiscreteEventSequencesProduceIdenticalResults" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="671932985" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.003093" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1233" name="EventFiltersReadTypedPayloadsAndDoNotMatchOtherSources" fullname="Naghsh.Tests.RuleEngineTests.EventFiltersReadTypedPayloadsAndDoNotMatchOtherSources" methodname="EventFiltersReadTypedPayloadsAndDoNotMatchOtherSources" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="555530713" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000249" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1231" name="EventsAreQueuedUntilAnExplicitBoundaryAndSecondaryRulesAreNotRecursive" fullname="Naghsh.Tests.RuleEngineTests.EventsAreQueuedUntilAnExplicitBoundaryAndSecondaryRulesAreNotRecursive" methodname="EventsAreQueuedUntilAnExplicitBoundaryAndSecondaryRulesAreNotRecursive" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="486247186" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000771" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1251" name="ExecutionPoliciesReserveCountersBeforeEffects" fullname="Naghsh.Tests.RuleEngineTests.ExecutionPoliciesReserveCountersBeforeEffects" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000608" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1248" name="ExecutionPoliciesReserveCountersBeforeEffects(Once,1)" fullname="Naghsh.Tests.RuleEngineTests.ExecutionPoliciesReserveCountersBeforeEffects(Once,1)" methodname="ExecutionPoliciesReserveCountersBeforeEffects" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="1096636012" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000161" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1249" name="ExecutionPoliciesReserveCountersBeforeEffects(Repeat,4)" fullname="Naghsh.Tests.RuleEngineTests.ExecutionPoliciesReserveCountersBeforeEffects(Repeat,4)" methodname="ExecutionPoliciesReserveCountersBeforeEffects" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="427875154" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000085" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1250" name="ExecutionPoliciesReserveCountersBeforeEffects(Bounded,2)" fullname="Naghsh.Tests.RuleEngineTests.ExecutionPoliciesReserveCountersBeforeEffects(Bounded,2)" methodname="ExecutionPoliciesReserveCountersBeforeEffects" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="1532254844" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000077" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1260" name="IndependentSessionsAndResetRestoreAllRuleState" fullname="Naghsh.Tests.RuleEngineTests.IndependentSessionsAndResetRestoreAllRuleState" methodname="IndependentSessionsAndResetRestoreAllRuleState" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="1282795646" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000315" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1254" name="InfiniteSecondaryEventChainsStopWithDiagnosticAndResetRecovers" fullname="Naghsh.Tests.RuleEngineTests.InfiniteSecondaryEventChainsStopWithDiagnosticAndResetRecovers" methodname="InfiniteSecondaryEventChainsStopWithDiagnosticAndResetRecovers" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="756015456" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000773" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1280" name="InspectorTreesRejectCyclesUnreachableNodesAndInvalidIndices" fullname="Naghsh.Tests.RuleEngineTests.InspectorTreesRejectCyclesUnreachableNodesAndInvalidIndices" methodname="InspectorTreesRejectCyclesUnreachableNodesAndInvalidIndices" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="699917337" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.001001" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1242" name="IntegerOperators" fullname="Naghsh.Tests.RuleEngineTests.IntegerOperators" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000921" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1236" name="IntegerOperators(Equal,3,3,True)" fullname="Naghsh.Tests.RuleEngineTests.IntegerOperators(Equal,3,3,True)" methodname="IntegerOperators" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="1907473271" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000202" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1237" name="IntegerOperators(NotEqual,3,4,True)" fullname="Naghsh.Tests.RuleEngineTests.IntegerOperators(NotEqual,3,4,True)" methodname="IntegerOperators" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="1067634608" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000093" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1238" name="IntegerOperators(Less,3,4,True)" fullname="Naghsh.Tests.RuleEngineTests.IntegerOperators(Less,3,4,True)" methodname="IntegerOperators" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="977883779" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000082" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1239" name="IntegerOperators(LessOrEqual,3,3,True)" fullname="Naghsh.Tests.RuleEngineTests.IntegerOperators(LessOrEqual,3,3,True)" methodname="IntegerOperators" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="1124912105" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000078" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1240" name="IntegerOperators(Greater,4,3,True)" fullname="Naghsh.Tests.RuleEngineTests.IntegerOperators(Greater,4,3,True)" methodname="IntegerOperators" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="1705781807" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000078" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1241" name="IntegerOperators(GreaterOrEqual,3,3,True)" fullname="Naghsh.Tests.RuleEngineTests.IntegerOperators(GreaterOrEqual,3,3,True)" methodname="IntegerOperators" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="1950433192" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000079" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="ParameterizedMethod" id="1284" name="MeasureRepresentativeIndexedWorkload" fullname="Naghsh.Tests.RuleEngineTests.MeasureRepresentativeIndexedWorkload" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.079283" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1282" name="MeasureRepresentativeIndexedWorkload(10,1000)" fullname="Naghsh.Tests.RuleEngineTests.MeasureRepresentativeIndexedWorkload(10,1000)" methodname="MeasureRepresentativeIndexedWorkload" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="371710297" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.008205" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[RULE_WORKLOAD rules=10 events=1000 executions=10000 elapsed_ms=6.599 allocated_bytes=unavailable
+]]></output>
+              </test-case>
+              <test-case id="1283" name="MeasureRepresentativeIndexedWorkload(100,1000)" fullname="Naghsh.Tests.RuleEngineTests.MeasureRepresentativeIndexedWorkload(100,1000)" methodname="MeasureRepresentativeIndexedWorkload" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="1275463195" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.070568" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[RULE_WORKLOAD rules=100 events=1000 executions=100000 elapsed_ms=66.721 allocated_bytes=unavailable
+]]></output>
+              </test-case>
+            </test-suite>
+            <test-case id="1234" name="NestedAndOrNotAreSideEffectFree" fullname="Naghsh.Tests.RuleEngineTests.NestedAndOrNotAreSideEffectFree" methodname="NestedAndOrNotAreSideEffectFree" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="1266968869" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000362" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1235" name="PositionAngleDistanceAndBoundingBoxConditionsUseAuthoritativeState" fullname="Naghsh.Tests.RuleEngineTests.PositionAngleDistanceAndBoundingBoxConditionsUseAuthoritativeState" methodname="PositionAngleDistanceAndBoundingBoxConditionsUseAuthoritativeState" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="1482203071" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000282" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1232" name="PriorityAndAuthoredOrderAreStableAndConditionsUseLatestState" fullname="Naghsh.Tests.RuleEngineTests.PriorityAndAuthoredOrderAreStableAndConditionsUseLatestState" methodname="PriorityAndAuthoredOrderAreStableAndConditionsUseLatestState" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="1437045964" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000256" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1255" name="QueueCapacityStopsStaleWorkRatherThanFreezing" fullname="Naghsh.Tests.RuleEngineTests.QueueCapacityStopsStaleWorkRatherThanFreezing" methodname="QueueCapacityStopsStaleWorkRatherThanFreezing" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="164252264" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000141" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1247" name="ResetSequenceActionAndRuleEnableStateAreRuntimeOnly" fullname="Naghsh.Tests.RuleEngineTests.ResetSequenceActionAndRuleEnableStateAreRuntimeOnly" methodname="ResetSequenceActionAndRuleEnableStateAreRuntimeOnly" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="15772086" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.004335" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1253" name="RuntimeActionFailureStopsRemainingActionsWithoutRollback" fullname="Naghsh.Tests.RuleEngineTests.RuntimeActionFailureStopsRemainingActionsWithoutRollback" methodname="RuntimeActionFailureStopsRemainingActionsWithoutRollback" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="93668832" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000319" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1246" name="SequencesTrackOrderAndOptionallyResetOnInvalidRelevantEvents" fullname="Naghsh.Tests.RuleEngineTests.SequencesTrackOrderAndOptionallyResetOnInvalidRelevantEvents" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000584" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1244" name="SequencesTrackOrderAndOptionallyResetOnInvalidRelevantEvents(True,0)" fullname="Naghsh.Tests.RuleEngineTests.SequencesTrackOrderAndOptionallyResetOnInvalidRelevantEvents(True,0)" methodname="SequencesTrackOrderAndOptionallyResetOnInvalidRelevantEvents" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="52212312" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000287" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1245" name="SequencesTrackOrderAndOptionallyResetOnInvalidRelevantEvents(False,1)" fullname="Naghsh.Tests.RuleEngineTests.SequencesTrackOrderAndOptionallyResetOnInvalidRelevantEvents(False,1)" methodname="SequencesTrackOrderAndOptionallyResetOnInvalidRelevantEvents" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="711126234" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000079" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1259" name="StateCommandsAndPresentationRequestsRemainDomainEvents" fullname="Naghsh.Tests.RuleEngineTests.StateCommandsAndPresentationRequestsRemainDomainEvents" methodname="StateCommandsAndPresentationRequestsRemainDomainEvents" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="117868563" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000619" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1257" name="TimersExecuteInDueThenStartOrderAndZeroDelayWaitsForNextPump" fullname="Naghsh.Tests.RuleEngineTests.TimersExecuteInDueThenStartOrderAndZeroDelayWaitsForNextPump" methodname="TimersExecuteInDueThenStartOrderAndZeroDelayWaitsForNextPump" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="652598872" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000432" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1243" name="VariableTypesToleranceAndActualChangeEventsAreEnforced" fullname="Naghsh.Tests.RuleEngineTests.VariableTypesToleranceAndActualChangeEventsAreEnforced" methodname="VariableTypesToleranceAndActualChangeEventsAreEnforced" classname="Naghsh.Tests.RuleEngineTests" runstate="Runnable" seed="1855929555" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000385" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1285" name="RuleSerializationTests" fullname="Naghsh.Tests.RuleSerializationTests" classname="Naghsh.Tests.RuleSerializationTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.065080" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1286" name="RulesVariablesSequencesAndNestedGroupsSurviveAssetSaveAndReimport" fullname="Naghsh.Tests.RuleSerializationTests.RulesVariablesSequencesAndNestedGroupsSurviveAssetSaveAndReimport" methodname="RulesVariablesSequencesAndNestedGroupsSurviveAssetSaveAndReimport" classname="Naghsh.Tests.RuleSerializationTests" runstate="Runnable" seed="160768948" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.064842" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1287" name="SessionTests" fullname="Naghsh.Tests.SessionTests" classname="Naghsh.Tests.SessionTests" runstate="Runnable" testcasecount="13" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.003765" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1299" name="CompletionIsEmittedOncePerAttempt" fullname="Naghsh.Tests.SessionTests.CompletionIsEmittedOncePerAttempt" methodname="CompletionIsEmittedOncePerAttempt" classname="Naghsh.Tests.SessionTests" runstate="Runnable" seed="852596387" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000358" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1301" name="DefinitionCopiesInputCollections" fullname="Naghsh.Tests.SessionTests.DefinitionCopiesInputCollections" methodname="DefinitionCopiesInputCollections" classname="Naghsh.Tests.SessionTests" runstate="Runnable" seed="1797013217" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000082" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1291" name="DuplicateEntityIdentifiersAreRejected" fullname="Naghsh.Tests.SessionTests.DuplicateEntityIdentifiersAreRejected" methodname="DuplicateEntityIdentifiersAreRejected" classname="Naghsh.Tests.SessionTests" runstate="Runnable" seed="522986536" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000110" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1295" name="EmptyAnswerIsRejected" fullname="Naghsh.Tests.SessionTests.EmptyAnswerIsRejected" methodname="EmptyAnswerIsRejected" classname="Naghsh.Tests.SessionTests" runstate="Runnable" seed="2120440030" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000071" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1288" name="InitializationIsRequiredAndLoadStartsFresh" fullname="Naghsh.Tests.SessionTests.InitializationIsRequiredAndLoadStartsFresh" methodname="InitializationIsRequiredAndLoadStartsFresh" classname="Naghsh.Tests.SessionTests" runstate="Runnable" seed="2018318446" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000183" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1298" name="MissingAuthoredPrefabIsRejected" fullname="Naghsh.Tests.SessionTests.MissingAuthoredPrefabIsRejected" methodname="MissingAuthoredPrefabIsRejected" classname="Naghsh.Tests.SessionTests" runstate="Runnable" seed="616547724" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000600" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1297" name="MissingEntityAssetIdentifierIsRejected" fullname="Naghsh.Tests.SessionTests.MissingEntityAssetIdentifierIsRejected" methodname="MissingEntityAssetIdentifierIsRejected" classname="Naghsh.Tests.SessionTests" runstate="Runnable" seed="1216212985" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000082" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1294" name="MissingLevelIdentifierIsRejected" fullname="Naghsh.Tests.SessionTests.MissingLevelIdentifierIsRejected" classname="Naghsh.Tests.SessionTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000237" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1292" name="MissingLevelIdentifierIsRejected(&quot;&quot;)" fullname="Naghsh.Tests.SessionTests.MissingLevelIdentifierIsRejected(&quot;&quot;)" methodname="MissingLevelIdentifierIsRejected" classname="Naghsh.Tests.SessionTests" runstate="Runnable" seed="1100499434" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000065" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1293" name="MissingLevelIdentifierIsRejected(null)" fullname="Naghsh.Tests.SessionTests.MissingLevelIdentifierIsRejected(null)" methodname="MissingLevelIdentifierIsRejected" classname="Naghsh.Tests.SessionTests" runstate="Runnable" seed="1389454079" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000035" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-case id="1290" name="ResetRestoresOriginalStateWithNewInstances" fullname="Naghsh.Tests.SessionTests.ResetRestoresOriginalStateWithNewInstances" methodname="ResetRestoresOriginalStateWithNewInstances" classname="Naghsh.Tests.SessionTests" runstate="Runnable" seed="2087660298" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000223" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1289" name="RuntimeStateIsIsolatedFromDefinitionsAndOtherSessions" fullname="Naghsh.Tests.SessionTests.RuntimeStateIsIsolatedFromDefinitionsAndOtherSessions" methodname="RuntimeStateIsIsolatedFromDefinitionsAndOtherSessions" classname="Naghsh.Tests.SessionTests" runstate="Runnable" seed="948788472" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000177" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1300" name="SwitchingUnloadsAndInvalidReplacementPreservesState" fullname="Naghsh.Tests.SessionTests.SwitchingUnloadsAndInvalidReplacementPreservesState" methodname="SwitchingUnloadsAndInvalidReplacementPreservesState" classname="Naghsh.Tests.SessionTests" runstate="Runnable" seed="1005577186" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000242" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1296" name="UnknownAnswerSymbolIsRejected" fullname="Naghsh.Tests.SessionTests.UnknownAnswerSymbolIsRejected" methodname="UnknownAnswerSymbolIsRejected" classname="Naghsh.Tests.SessionTests" runstate="Runnable" seed="55134374" result="Passed" start-time="2026-12-17 07:36:44Z" end-time="2026-12-17 07:36:44Z" duration="0.000071" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Saving results to: /Users/busnet/Library/Application Support/Maratus/Naghsh/TestResults.xml
+Saving results to: /Users/busnet/Library/Application Support/Maratus/Naghsh/TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

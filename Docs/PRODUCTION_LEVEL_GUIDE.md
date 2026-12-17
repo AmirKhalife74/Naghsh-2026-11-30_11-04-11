@@ -63,11 +63,11 @@ new AuthoredRule {
 }
 ```
 
-A `RequestSound` or `RequestFeedback` action only publishes a presentation request; audio can be attached later without touching the data.
+The production presenter handles `RequestSound` by resolving the action text as a clip name under `Assets/Naghsh/Resources/NaghshSounds/`. It respects the existing Sound preference. `RequestFeedback` handles visual feedback.
 
 ## 6. Register the level
 
-Append the level to the Levels list in `Assets/Naghsh/Content/ProductionCatalog.asset`. MainMenu and Gameplay use that same asset. Keep the order stable because progress tracks catalog indices. The legacy direct list is ignored when the catalog is assigned.
+Append the level to the Levels list in `Assets/Naghsh/Content/ProductionCatalog.asset`. MainMenu and Gameplay use that same asset. Keep the order stable because progress tracks catalog indices. The legacy direct list is ignored when the catalog is assigned. Both selectors check the previous completion bit. The active save uses naghsh.press.progress and reads the old bit zero only when no active save exists.
 
 Enable **Require Answer Reveal** if every answer symbol must first be revealed by rules. Leave it off for puzzles whose solution is inferred without explicit symbol events. Only manual Submit can finish the level through the production interface.
 

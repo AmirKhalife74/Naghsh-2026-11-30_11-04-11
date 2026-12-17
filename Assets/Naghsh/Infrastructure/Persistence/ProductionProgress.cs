@@ -23,13 +23,20 @@ namespace Naghsh.Content
     public sealed class ProductionProgress
     {
         public const int MaximumLevels = 31;
-        public const string DefaultKey = "naghsh.chapter01.progress";
+        public const string LegacyKey = "naghsh.chapter01.progress";
+        public const string DefaultKey = "naghsh.press.progress";
         private readonly IProgressStore store;
         private readonly string key;
         public ProductionProgress(IProgressStore store = null, string key = DefaultKey)
         { this.store = store ?? new PlayerPrefsProgressStore(); this.key = key ?? DefaultKey; }
-        public int Mask => store.Read(key, 0);
+        // The approved press level used bit zero. Higher legacy bits refer to archived
+        // content, so they cannot grant completion to new catalog entries.
+        public int Mask => key == DefaultKey
+            ? store.Read(key, store.Read(LegacyKey, 0) & 1)
+            : store.Read(key, 0);
         public bool IsCompleted(int index) => index >= 0 && index < MaximumLevels && (Mask & (1 << index)) != 0;
+        public bool IsUnlocked(int index) => index >= 0 && index < MaximumLevels &&
+            (index == 0 || IsCompleted(index) || IsCompleted(index - 1));
         public bool MarkCompleted(int index)
         {
             if (index < 0 || index >= MaximumLevels) return false;
@@ -50,6 +57,11 @@ namespace Naghsh.Content
             for (var i = 0; i < Math.Min(count, MaximumLevels); i++) if (!IsCompleted(i)) return i;
             return count - 1;
         }
-        public void Clear() => store.Delete(key);
+        public void Clear()
+        {
+            // An explicit reset must take precedence over a previously imported save.
+            if (key == DefaultKey) store.Write(key, 0);
+            else store.Delete(key);
+        }
     }
 }
