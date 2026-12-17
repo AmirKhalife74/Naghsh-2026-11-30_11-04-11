@@ -1,0 +1,5 @@
+# Graphics-enabled pointer check
+
+Before Level 02, a temporary trace at pointer sampling, hold and move reproduced the original failure in the [full suite](probe-full.xml). With a 640-pixel window and canvas scale 0.8888889, the two mouse X samples were sent and received unchanged at 133.333344 and 97.77777. The ball moved from −209.999985 to −209.897308 before the drag, ending at −249.897308. In isolation it stayed at −209.999985 and ended at −250.
+
+The original test started a radius-32 ball at (−210,0) inside the inclined 210 × 20 box centred on (−140,−30), angle −18°. The centre is only about 7 units from the box centreline. A physics step between repositioning and pointer capture could resolve that penetration, changing the pointer offset. The corrected setup starts the ball at (−210,70) in free space. The three ±0.1 checks, release assertions, simulation and authored fixture are unchanged. The diagnostic logging was removed. The [full graphics suite](physics-fixed.xml) then passed 80/80.

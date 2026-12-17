@@ -65,7 +65,9 @@ namespace Naghsh.Tests
                 InputSystem.settings.updateMode=InputSettings.UpdateMode.ProcessEventsManually;InputSystem.settings.backgroundBehavior=InputSettings.BackgroundBehavior.IgnoreFocus;
                 InputSystem.settings.editorInputBehaviorInPlayMode=InputSettings.EditorInputBehaviorInPlayMode.AllDeviceInputAlwaysGoesToGameView;
                 mouse=InputSystem.AddDevice<Mouse>();controller.LoadLevel(8);yield return null;
-                controller.Session.Interactions.MoveEntity("ball",-210,0);controller.RefreshEntities();Canvas.ForceUpdateCanvases();
+                // Start clear of the inclined collider so contact resolution cannot shift
+                // the drag origin between the screen sample and pointer capture.
+                controller.Session.Interactions.MoveEntity("ball",-210,70);controller.RefreshEntities();Canvas.ForceUpdateCanvases();
                 var point=RectTransformUtility.WorldToScreenPoint(null,controller.GetEntityView("ball").transform.position);
                 InputSystem.QueueStateEvent(mouse,new MouseState{position=point}.WithButton(MouseButton.Left));InputSystem.Update();yield return null;yield return null;
                 Assert.IsTrue(controller.Session.State.PhysicsBodies["ball"].Held);Assert.AreEqual(RigidbodyType2D.Kinematic,controller.PhysicsAdapter.GetBody("ball").bodyType);
