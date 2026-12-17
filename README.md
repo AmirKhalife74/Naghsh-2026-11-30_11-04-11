@@ -1,5 +1,7 @@
 # NAGHSH
 
+Both production levels are manually tested and approved. See [the approved-state record](Docs/Approval/README.md). Level 03 is not started.
+
 Open `Assets/Naghsh/Scenes/MainMenu.unity` in Unity 6000.6.11f1 and choose a portrait Game view. **Play** resumes the first unfinished puzzle. After both are complete, Play opens Level 02 for replay. The level grid and the in-game chapter panel offer unlocked levels.
 
 1. [The Cloth Remembers](Docs/Press/README.md) is the original printer’s workshop.
