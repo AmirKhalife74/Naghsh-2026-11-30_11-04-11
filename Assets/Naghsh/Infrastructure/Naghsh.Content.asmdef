@@ -1,0 +1,11 @@
+{
+  "name": "Naghsh.Content",
+  "rootNamespace": "Naghsh",
+  "references": [
+    "Naghsh.Core",
+    "Unity.ugui"
+  ],
+  "includePlatforms": [],
+  "autoReferenced": true,
+  "noEngineReferences": false
+}

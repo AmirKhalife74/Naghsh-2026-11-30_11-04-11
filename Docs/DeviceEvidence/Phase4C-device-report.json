@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-01",
+  "device": "Xiaomi Mi Note 10",
+  "android": "11 / API 30",
+  "resolution": "1080x2340 portrait",
+  "apkSha256": "418d07f032bbb9d509c9fe8e4d4a660f59027b1d92edd09c6e483a3d7f102a4f",
+  "install": "adb install -r: Success",
+  "launch": "UnityPlayerGameActivity launched successfully",
+  "userReport": "nice, all of them works.",
+  "manualPassed": [
+    "corrected Phase 4B magnetic polarity fixture (13), included in requested-check pass report",
+    "Shadow Reveal (15)",
+    "Hall of Mirrors (16)",
+    "Colored Windows (17)",
+    "Light and Darkness (18)",
+    "Environmental Optical Chain (19)",
+    "touch mirror rotation and visible beam alignment",
+    "light/shadow gameplay consistency",
+    "reset while illuminated/moving",
+    "background/resume"
+  ],
+  "independentLogEvidence": [
+    "K/L/M/N/O reveals",
+    "reveal-K/L/M/N/O success=True",
+    "lights-switch success=True",
+    "wind-switch success=True"
+  ],
+  "polarityLogEvidence": "No I reveal captured in retained Phase4C process log; corrected polarity repeat rests on the user requested-check pass report.",
+  "runtimeLog": "No new managed gameplay exception, failed-rule record or Android fatal crash in captured process log. Nonfatal AssetPackManager lookup error is also present in prior Phase 3 evidence.",
+  "performance": "Editor CPU benchmarks measured; instantaneous device memory and Android UI graphics samples collected. Sustained Unity frame pacing, thermal performance and quantitative device optical CPU time unverified.",
+  "otherAspectRatios": "unverified"
+}

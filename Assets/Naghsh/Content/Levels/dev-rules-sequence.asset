@@ -1,0 +1,512 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584df451bd4d5433faa06810e35123c1, type: 3}
+  m_Name: dev-rules-sequence
+  m_EditorClassIdentifier: Naghsh.Content::Naghsh.Content.LevelAsset
+  levelId: dev-rules-sequence
+  schemaVersion: 1
+  contentRevision: 1
+  displayName: "DEV 3B \u2014 Sequence 0 \u2192 2 \u2192 1 \u2192 3"
+  entities:
+  - id: button-0
+    assetId: interaction-piece
+    prefab: {fileID: 2128836358656384813, guid: 43fe3bbdf87d74868b24176e4543c249, type: 3}
+    position: {x: -225, y: 70}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 110, y: 70}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 1
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+  - id: button-1
+    assetId: interaction-piece
+    prefab: {fileID: 2128836358656384813, guid: 43fe3bbdf87d74868b24176e4543c249, type: 3}
+    position: {x: -75, y: 70}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 110, y: 70}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 1
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+  - id: button-2
+    assetId: interaction-piece
+    prefab: {fileID: 2128836358656384813, guid: 43fe3bbdf87d74868b24176e4543c249, type: 3}
+    position: {x: 75, y: 70}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 110, y: 70}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 1
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+  - id: button-3
+    assetId: interaction-piece
+    prefab: {fileID: 2128836358656384813, guid: 43fe3bbdf87d74868b24176e4543c249, type: 3}
+    position: {x: 225, y: 70}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 110, y: 70}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 1
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+  - id: lock
+    assetId: interaction-piece
+    prefab: {fileID: 2128836358656384813, guid: 43fe3bbdf87d74868b24176e4543c249, type: 3}
+    position: {x: 0, y: -80}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 110, y: 70}
+    category: 
+    initialLogicalState: closed
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 0
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 1
+      toggleOnTap: 0
+      states:
+      - closed
+      - open
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+  - id: clue-B
+    assetId: interaction-piece
+    prefab: {fileID: 2128836358656384813, guid: 43fe3bbdf87d74868b24176e4543c249, type: 3}
+    position: {x: 0, y: -220}
+    initiallyVisible: 0
+    rotation: 0
+    size: {x: 110, y: 70}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+  symbols:
+  - id: B
+    displayText: B
+  answerSymbolIds:
+  - B
+  hintIds: []
+  ruleIds: []
+  snapTargets: []
+  variables: []
+  rules:
+  - id: open-sequence-lock
+    enabled: 1
+    trigger:
+      kind: 5
+      entityId: 
+      targetId: 
+      otherEntityId: 
+      variableId: 
+      timerId: 
+      symbolId: 
+      stateName: 
+      filterBoolean: 0
+      boolean: 0
+      filterValue: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      filterNumber: 0
+      number: 0
+      tolerance: 0
+      comparison: 0
+    conditions:
+    - kind: 15
+      entityId: 
+      otherEntityId: 
+      referenceId: lock-sequence
+      stateName: 
+      position: {x: 0, y: 0}
+      number: 0
+      tolerance: 0
+      boolean: 1
+      comparison: 0
+      children: 
+    actions:
+    - kind: 2
+      entityId: lock
+      referenceId: 
+      text: open
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+    - kind: 3
+      entityId: clue-B
+      referenceId: 
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+    - kind: 14
+      entityId: 
+      referenceId: B
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+    - kind: 16
+      entityId: lock
+      referenceId: 
+      text: lock-open
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+    - kind: 5
+      entityId: button-0
+      referenceId: 
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+    - kind: 5
+      entityId: button-1
+      referenceId: 
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+    - kind: 5
+      entityId: button-2
+      referenceId: 
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+    - kind: 5
+      entityId: button-3
+      referenceId: 
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+    priority: 0
+    policy: 0
+    maximumExecutions: 1
+    cooldown: 0
+  sequences:
+  - id: lock-sequence
+    resetOnInvalid: 1
+    steps:
+    - kind: 5
+      entityId: button-0
+      targetId: 
+      otherEntityId: 
+      variableId: 
+      timerId: 
+      symbolId: 
+      stateName: 
+      filterBoolean: 0
+      boolean: 0
+      filterValue: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      filterNumber: 0
+      number: 0
+      tolerance: 0
+      comparison: 0
+    - kind: 5
+      entityId: button-2
+      targetId: 
+      otherEntityId: 
+      variableId: 
+      timerId: 
+      symbolId: 
+      stateName: 
+      filterBoolean: 0
+      boolean: 0
+      filterValue: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      filterNumber: 0
+      number: 0
+      tolerance: 0
+      comparison: 0
+    - kind: 5
+      entityId: button-1
+      targetId: 
+      otherEntityId: 
+      variableId: 
+      timerId: 
+      symbolId: 
+      stateName: 
+      filterBoolean: 0
+      boolean: 0
+      filterValue: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      filterNumber: 0
+      number: 0
+      tolerance: 0
+      comparison: 0
+    - kind: 5
+      entityId: button-3
+      targetId: 
+      otherEntityId: 
+      variableId: 
+      timerId: 
+      symbolId: 
+      stateName: 
+      filterBoolean: 0
+      boolean: 0
+      filterValue: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      filterNumber: 0
+      number: 0
+      tolerance: 0
+      comparison: 0
+  timerIds: []
+  maximumRuleExecutionsPerCycle: 128
+  maximumQueuedEvents: 1024

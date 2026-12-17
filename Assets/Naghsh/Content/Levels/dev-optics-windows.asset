@@ -1,0 +1,344 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584df451bd4d5433faa06810e35123c1, type: 3}
+  m_Name: dev-optics-windows
+  m_EditorClassIdentifier: Naghsh.Content::Naghsh.Content.LevelAsset
+  levelId: dev-optics-windows
+  schemaVersion: 1
+  contentRevision: 1
+  displayName: "DEV 4C \u2014 Drag red/green windows onto both rays"
+  entities:
+  - id: red-window
+    assetId: InteractionPiece
+    prefab: {fileID: 2128836358656384813, guid: 43fe3bbdf87d74868b24176e4543c249, type: 3}
+    position: {x: -80, y: 200}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 22, y: 80}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 1
+        axis: 0
+        bounded: 1
+        minimum: {x: -290, y: -230}
+        maximum: {x: 290, y: 230}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 0
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: green-window
+    assetId: InteractionPiece
+    prefab: {fileID: 2128836358656384813, guid: 43fe3bbdf87d74868b24176e4543c249, type: 3}
+    position: {x: -80, y: -200}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 22, y: 80}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 1
+        axis: 0
+        bounded: 1
+        minimum: {x: -290, y: -230}
+        maximum: {x: 290, y: 230}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 0
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  symbols:
+  - id: M
+    displayText: M
+  answerSymbolIds:
+  - M
+  hintIds: []
+  ruleIds: []
+  snapTargets: []
+  variables: []
+  rules:
+  - id: reveal-M
+    enabled: 1
+    trigger:
+      kind: 42
+      fieldId: 
+      sourceId: 
+      receiverId: receiver
+      entityId: 
+      targetId: 
+      otherEntityId: 
+      variableId: 
+      timerId: 
+      symbolId: 
+      stateName: 
+      filterBoolean: 0
+      boolean: 0
+      filterValue: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      filterNumber: 0
+      number: 0
+      tolerance: 0
+      comparison: 0
+      filterBodyMode: 0
+      bodyMode: 2
+    conditions:
+    - kind: 33
+      entityId: 
+      otherEntityId: 
+      referenceId: receiver
+      stateName: 
+      position: {x: 0, y: 0}
+      number: 0
+      tolerance: 0
+      boolean: 1
+      comparison: 0
+      children: 
+      bodyMode: 2
+    actions:
+    - kind: 14
+      entityId: 
+      referenceId: M
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    priority: 0
+    policy: 0
+    maximumExecutions: 1
+    cooldown: 0
+  sequences: []
+  timerIds: []
+  maximumRuleExecutionsPerCycle: 128
+  maximumQueuedEvents: 1024
+  physicalMaterials: []
+  forceFields: []
+  maximumEnvironmentalForce: 100
+  optics:
+    sources:
+    - id: warm
+      ownerId: 
+      kind: 2
+      enabled: 1
+      position: {x: -260, y: 100}
+      angle: -15.52
+      intensity: 1
+      range: 1000
+      coneAngle: 45
+      rgb: {x: 1, y: 0.3, z: 0.3}
+      visibilityMask: 4294967295
+    - id: cool
+      ownerId: 
+      kind: 2
+      enabled: 1
+      position: {x: -260, y: -100}
+      angle: 15.52
+      intensity: 1
+      range: 1000
+      coneAngle: 45
+      rgb: {x: 0.3, y: 1, z: 0.3}
+      visibilityMask: 4294967295
+    surfaces:
+    - id: red-filter
+      materialId: red-glass
+      ownerId: red-window
+      reuseColliderId: 
+      shape: 1
+      enabled: 1
+      castsShadow: 1
+      position: {x: 0, y: 0}
+      angle: 0
+      width: 22
+      height: 80
+      radius: 50
+      layer: 0
+      points: []
+    - id: green-filter
+      materialId: green-glass
+      ownerId: green-window
+      reuseColliderId: 
+      shape: 1
+      enabled: 1
+      castsShadow: 1
+      position: {x: 0, y: 0}
+      angle: 0
+      width: 22
+      height: 80
+      radius: 50
+      layer: 0
+      points: []
+    materials:
+    - {fileID: 11400000, guid: c9f4738eb928240e2a9f14e4bab04378, type: 2}
+    - {fileID: 11400000, guid: 4700f9ee52c0143a196ea7e00b12cb40, type: 2}
+    - {fileID: 11400000, guid: eccf5a936b90242039f7db6e83b28d9b, type: 2}
+    - {fileID: 11400000, guid: 4d407ed7301104e5dbe99fdeb09085a2, type: 2}
+    - {fileID: 11400000, guid: 2fcfb35e87e4e4868a1afab6025a54e9, type: 2}
+    - {fileID: 11400000, guid: 7b09614f06fcd435ba6fe850a05e91b2, type: 2}
+    - {fileID: 11400000, guid: f6d824d1ea93a4e3aa49d5eb6b374668, type: 2}
+    - {fileID: 11400000, guid: 70e7683d85cdb4cf9af78423954a7fda, type: 2}
+    receivers:
+    - id: receiver
+      ownerId: 
+      position: {x: 100, y: 0}
+      radius: 18
+      minimumIntensity: 0.8
+      colorTolerance: 0.08
+      hysteresis: 0.01
+      expectColor: 1
+      expectedColor: {x: 1, y: 1, z: 0}
+      duration: 0
+      sourceIds: []
+    shadows: []
+    maximumReflections: 4
+    maximumRays: 2048
+    maximumSegments: 8192
+    maximumDistance: 10000
+    minimumIntensity: 0.001
+  physicsWorld:
+    gravity: {x: 0, y: 0}
+    timeStep: 0.016666668
+    maximumSubsteps: 4
+    maximumContactPairs: 512

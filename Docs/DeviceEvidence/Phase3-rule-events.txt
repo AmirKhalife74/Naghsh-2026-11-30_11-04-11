@@ -1,0 +1,18 @@
+         1796044465.582   924   987 I Unity   : NAGHSH revealed=A level=dev-rules-assembly generation=11
+         1796044465.583   924   987 I Unity   : NAGHSH rule=assemble-and-reveal success=True count=1 level=dev-rules-assembly generation=11
+         1796044479.015   924   987 I Unity   : NAGHSH revealed=A level=dev-rules-assembly generation=12
+         1796044479.016   924   987 I Unity   : NAGHSH rule=assemble-and-reveal success=True count=1 level=dev-rules-assembly generation=12
+         1796044544.112   924   987 I Unity   : NAGHSH revealed=B level=dev-rules-sequence generation=14
+         1796044544.113   924   987 I Unity   : NAGHSH rule=open-sequence-lock success=True count=1 level=dev-rules-sequence generation=14
+         1796044562.155   924   987 I Unity   : NAGHSH rule=switch-activates-relay success=True count=1 level=dev-rules-chain generation=16
+         1796044562.156   924   987 I Unity   : NAGHSH rule=relay-starts-delay success=True count=1 level=dev-rules-chain generation=16
+         1796044563.162   924   987 I Unity   : NAGHSH timer=reaction-delay level=dev-rules-chain generation=16
+         1796044563.163   924   987 I Unity   : NAGHSH rule=timer-changes-receiver success=True count=1 level=dev-rules-chain generation=16
+         1796044563.164   924   987 I Unity   : NAGHSH revealed=C level=dev-rules-chain generation=16
+         1796044563.164   924   987 I Unity   : NAGHSH rule=receiver-reveals-symbol success=True count=1 level=dev-rules-chain generation=16
+         1796044589.085   924   987 I Unity   : NAGHSH rule=switch-activates-relay success=True count=1 level=dev-rules-chain generation=17
+         1796044589.086   924   987 I Unity   : NAGHSH rule=relay-starts-delay success=True count=1 level=dev-rules-chain generation=17
+         1796044590.093   924   987 I Unity   : NAGHSH timer=reaction-delay level=dev-rules-chain generation=17
+         1796044590.093   924   987 I Unity   : NAGHSH rule=timer-changes-receiver success=True count=1 level=dev-rules-chain generation=17
+         1796044590.094   924   987 I Unity   : NAGHSH revealed=C level=dev-rules-chain generation=17
+         1796044590.097   924   987 I Unity   : NAGHSH rule=receiver-reveals-symbol success=True count=1 level=dev-rules-chain generation=17

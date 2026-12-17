@@ -1,0 +1,1199 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584df451bd4d5433faa06810e35123c1, type: 3}
+  m_Name: dev-liquids-measuring
+  m_EditorClassIdentifier: Naghsh.Content::Naghsh.Content.LevelAsset
+  levelId: dev-liquids-measuring
+  schemaVersion: 1
+  contentRevision: 1
+  displayName: "DEV 4D \u2014 Tap source then destination: make B = 4"
+  entities:
+  - id: A
+    assetId: LiquidContainerHit
+    prefab: {fileID: 187546814509411092, guid: 87c8e0c7e9297439897325002445a728, type: 3}
+    position: {x: -210, y: -60}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 150, y: 260}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 1
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: B
+    assetId: LiquidContainerHit
+    prefab: {fileID: 187546814509411092, guid: 87c8e0c7e9297439897325002445a728, type: 3}
+    position: {x: 0, y: -60}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 150, y: 260}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 1
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: C
+    assetId: LiquidContainerHit
+    prefab: {fileID: 187546814509411092, guid: 87c8e0c7e9297439897325002445a728, type: 3}
+    position: {x: 210, y: -60}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 150, y: 260}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 1
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  symbols:
+  - id: P
+    displayText: P
+  answerSymbolIds:
+  - P
+  hintIds: []
+  ruleIds: []
+  snapTargets: []
+  variables:
+  - id: selected
+    initialValue:
+      type: 1
+      boolean: 0
+      integer: -1
+      number: 0
+  rules:
+  - id: select-A
+    enabled: 1
+    trigger:
+      kind: 5
+      fieldId: 
+      sourceId: 
+      receiverId: 
+      liquidTargetId: 
+      entityId: A
+      targetId: 
+      otherEntityId: 
+      variableId: 
+      timerId: 
+      symbolId: 
+      stateName: 
+      filterBoolean: 0
+      boolean: 0
+      filterValue: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      filterNumber: 0
+      number: 0
+      tolerance: 0
+      comparison: 0
+      filterBodyMode: 0
+      bodyMode: 2
+    conditions:
+    - kind: 13
+      entityId: 
+      otherEntityId: 
+      referenceId: selected
+      stateName: 
+      position: {x: 0, y: 0}
+      number: -1
+      tolerance: 0
+      boolean: 1
+      comparison: 0
+      children: 
+      bodyMode: 2
+    actions:
+    - kind: 11
+      entityId: 
+      referenceId: selected
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 1
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 16
+      entityId: A
+      referenceId: 
+      text: Source A selected
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    priority: 0
+    policy: 1
+    maximumExecutions: 1
+    cooldown: 0
+  - id: select-B
+    enabled: 1
+    trigger:
+      kind: 5
+      fieldId: 
+      sourceId: 
+      receiverId: 
+      liquidTargetId: 
+      entityId: B
+      targetId: 
+      otherEntityId: 
+      variableId: 
+      timerId: 
+      symbolId: 
+      stateName: 
+      filterBoolean: 0
+      boolean: 0
+      filterValue: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      filterNumber: 0
+      number: 0
+      tolerance: 0
+      comparison: 0
+      filterBodyMode: 0
+      bodyMode: 2
+    conditions:
+    - kind: 13
+      entityId: 
+      otherEntityId: 
+      referenceId: selected
+      stateName: 
+      position: {x: 0, y: 0}
+      number: -1
+      tolerance: 0
+      boolean: 1
+      comparison: 0
+      children: 
+      bodyMode: 2
+    actions:
+    - kind: 11
+      entityId: 
+      referenceId: selected
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 1
+        boolean: 0
+        integer: 1
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 16
+      entityId: B
+      referenceId: 
+      text: Source B selected
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    priority: 0
+    policy: 1
+    maximumExecutions: 1
+    cooldown: 0
+  - id: select-C
+    enabled: 1
+    trigger:
+      kind: 5
+      fieldId: 
+      sourceId: 
+      receiverId: 
+      liquidTargetId: 
+      entityId: C
+      targetId: 
+      otherEntityId: 
+      variableId: 
+      timerId: 
+      symbolId: 
+      stateName: 
+      filterBoolean: 0
+      boolean: 0
+      filterValue: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      filterNumber: 0
+      number: 0
+      tolerance: 0
+      comparison: 0
+      filterBodyMode: 0
+      bodyMode: 2
+    conditions:
+    - kind: 13
+      entityId: 
+      otherEntityId: 
+      referenceId: selected
+      stateName: 
+      position: {x: 0, y: 0}
+      number: -1
+      tolerance: 0
+      boolean: 1
+      comparison: 0
+      children: 
+      bodyMode: 2
+    actions:
+    - kind: 11
+      entityId: 
+      referenceId: selected
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 1
+        boolean: 0
+        integer: 2
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 16
+      entityId: C
+      referenceId: 
+      text: Source C selected
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    priority: 0
+    policy: 1
+    maximumExecutions: 1
+    cooldown: 0
+  - id: pour-A-to-B
+    enabled: 1
+    trigger:
+      kind: 5
+      fieldId: 
+      sourceId: 
+      receiverId: 
+      liquidTargetId: 
+      entityId: B
+      targetId: 
+      otherEntityId: 
+      variableId: 
+      timerId: 
+      symbolId: 
+      stateName: 
+      filterBoolean: 0
+      boolean: 0
+      filterValue: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      filterNumber: 0
+      number: 0
+      tolerance: 0
+      comparison: 0
+      filterBodyMode: 0
+      bodyMode: 2
+    conditions:
+    - kind: 13
+      entityId: 
+      otherEntityId: 
+      referenceId: selected
+      stateName: 
+      position: {x: 0, y: 0}
+      number: 0
+      tolerance: 0
+      boolean: 1
+      comparison: 0
+      children: 
+      bodyMode: 2
+    actions:
+    - kind: 64
+      entityId: 
+      referenceId: A-to-B
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 11
+      entityId: 
+      referenceId: selected
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 1
+        boolean: 0
+        integer: -1
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 16
+      entityId: B
+      referenceId: 
+      text: A-to-B
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    priority: 0
+    policy: 1
+    maximumExecutions: 1
+    cooldown: 0
+  - id: pour-A-to-C
+    enabled: 1
+    trigger:
+      kind: 5
+      fieldId: 
+      sourceId: 
+      receiverId: 
+      liquidTargetId: 
+      entityId: C
+      targetId: 
+      otherEntityId: 
+      variableId: 
+      timerId: 
+      symbolId: 
+      stateName: 
+      filterBoolean: 0
+      boolean: 0
+      filterValue: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      filterNumber: 0
+      number: 0
+      tolerance: 0
+      comparison: 0
+      filterBodyMode: 0
+      bodyMode: 2
+    conditions:
+    - kind: 13
+      entityId: 
+      otherEntityId: 
+      referenceId: selected
+      stateName: 
+      position: {x: 0, y: 0}
+      number: 0
+      tolerance: 0
+      boolean: 1
+      comparison: 0
+      children: 
+      bodyMode: 2
+    actions:
+    - kind: 64
+      entityId: 
+      referenceId: A-to-C
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 11
+      entityId: 
+      referenceId: selected
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 1
+        boolean: 0
+        integer: -1
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 16
+      entityId: C
+      referenceId: 
+      text: A-to-C
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    priority: 0
+    policy: 1
+    maximumExecutions: 1
+    cooldown: 0
+  - id: pour-B-to-A
+    enabled: 1
+    trigger:
+      kind: 5
+      fieldId: 
+      sourceId: 
+      receiverId: 
+      liquidTargetId: 
+      entityId: A
+      targetId: 
+      otherEntityId: 
+      variableId: 
+      timerId: 
+      symbolId: 
+      stateName: 
+      filterBoolean: 0
+      boolean: 0
+      filterValue: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      filterNumber: 0
+      number: 0
+      tolerance: 0
+      comparison: 0
+      filterBodyMode: 0
+      bodyMode: 2
+    conditions:
+    - kind: 13
+      entityId: 
+      otherEntityId: 
+      referenceId: selected
+      stateName: 
+      position: {x: 0, y: 0}
+      number: 1
+      tolerance: 0
+      boolean: 1
+      comparison: 0
+      children: 
+      bodyMode: 2
+    actions:
+    - kind: 64
+      entityId: 
+      referenceId: B-to-A
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 11
+      entityId: 
+      referenceId: selected
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 1
+        boolean: 0
+        integer: -1
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 16
+      entityId: A
+      referenceId: 
+      text: B-to-A
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    priority: 0
+    policy: 1
+    maximumExecutions: 1
+    cooldown: 0
+  - id: pour-B-to-C
+    enabled: 1
+    trigger:
+      kind: 5
+      fieldId: 
+      sourceId: 
+      receiverId: 
+      liquidTargetId: 
+      entityId: C
+      targetId: 
+      otherEntityId: 
+      variableId: 
+      timerId: 
+      symbolId: 
+      stateName: 
+      filterBoolean: 0
+      boolean: 0
+      filterValue: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      filterNumber: 0
+      number: 0
+      tolerance: 0
+      comparison: 0
+      filterBodyMode: 0
+      bodyMode: 2
+    conditions:
+    - kind: 13
+      entityId: 
+      otherEntityId: 
+      referenceId: selected
+      stateName: 
+      position: {x: 0, y: 0}
+      number: 1
+      tolerance: 0
+      boolean: 1
+      comparison: 0
+      children: 
+      bodyMode: 2
+    actions:
+    - kind: 64
+      entityId: 
+      referenceId: B-to-C
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 11
+      entityId: 
+      referenceId: selected
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 1
+        boolean: 0
+        integer: -1
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 16
+      entityId: C
+      referenceId: 
+      text: B-to-C
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    priority: 0
+    policy: 1
+    maximumExecutions: 1
+    cooldown: 0
+  - id: pour-C-to-A
+    enabled: 1
+    trigger:
+      kind: 5
+      fieldId: 
+      sourceId: 
+      receiverId: 
+      liquidTargetId: 
+      entityId: A
+      targetId: 
+      otherEntityId: 
+      variableId: 
+      timerId: 
+      symbolId: 
+      stateName: 
+      filterBoolean: 0
+      boolean: 0
+      filterValue: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      filterNumber: 0
+      number: 0
+      tolerance: 0
+      comparison: 0
+      filterBodyMode: 0
+      bodyMode: 2
+    conditions:
+    - kind: 13
+      entityId: 
+      otherEntityId: 
+      referenceId: selected
+      stateName: 
+      position: {x: 0, y: 0}
+      number: 2
+      tolerance: 0
+      boolean: 1
+      comparison: 0
+      children: 
+      bodyMode: 2
+    actions:
+    - kind: 64
+      entityId: 
+      referenceId: C-to-A
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 11
+      entityId: 
+      referenceId: selected
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 1
+        boolean: 0
+        integer: -1
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 16
+      entityId: A
+      referenceId: 
+      text: C-to-A
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    priority: 0
+    policy: 1
+    maximumExecutions: 1
+    cooldown: 0
+  - id: pour-C-to-B
+    enabled: 1
+    trigger:
+      kind: 5
+      fieldId: 
+      sourceId: 
+      receiverId: 
+      liquidTargetId: 
+      entityId: B
+      targetId: 
+      otherEntityId: 
+      variableId: 
+      timerId: 
+      symbolId: 
+      stateName: 
+      filterBoolean: 0
+      boolean: 0
+      filterValue: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      filterNumber: 0
+      number: 0
+      tolerance: 0
+      comparison: 0
+      filterBodyMode: 0
+      bodyMode: 2
+    conditions:
+    - kind: 13
+      entityId: 
+      otherEntityId: 
+      referenceId: selected
+      stateName: 
+      position: {x: 0, y: 0}
+      number: 2
+      tolerance: 0
+      boolean: 1
+      comparison: 0
+      children: 
+      bodyMode: 2
+    actions:
+    - kind: 64
+      entityId: 
+      referenceId: C-to-B
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 11
+      entityId: 
+      referenceId: selected
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 1
+        boolean: 0
+        integer: -1
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 16
+      entityId: B
+      referenceId: 
+      text: C-to-B
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    priority: 0
+    policy: 1
+    maximumExecutions: 1
+    cooldown: 0
+  - id: four-units
+    enabled: 1
+    trigger:
+      kind: 53
+      fieldId: 
+      sourceId: 
+      receiverId: 
+      liquidTargetId: four
+      entityId: 
+      targetId: 
+      otherEntityId: 
+      variableId: 
+      timerId: 
+      symbolId: 
+      stateName: 
+      filterBoolean: 0
+      boolean: 0
+      filterValue: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      filterNumber: 0
+      number: 0
+      tolerance: 0
+      comparison: 0
+      filterBodyMode: 0
+      bodyMode: 2
+    conditions: []
+    actions:
+    - kind: 14
+      entityId: 
+      referenceId: P
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    priority: 0
+    policy: 0
+    maximumExecutions: 1
+    cooldown: 0
+  sequences: []
+  timerIds: []
+  maximumRuleExecutionsPerCycle: 128
+  maximumQueuedEvents: 1024
+  physicalMaterials: []
+  forceFields: []
+  maximumEnvironmentalForce: 100
+  liquids:
+    liquids:
+    - id: water
+      rgb: {x: 0.15, y: 0.55, z: 1}
+      density: 1
+      flowMultiplier: 1
+    containers:
+    - id: A
+      liquidId: water
+      ownerId: 
+      overflowConnectionId: 
+      capacity: 8
+      initialVolume: 8
+      position: {x: -210, y: -190}
+      size: {x: 150, y: 260}
+      overflow: 0
+    - id: B
+      liquidId: water
+      ownerId: 
+      overflowConnectionId: 
+      capacity: 5
+      initialVolume: 0
+      position: {x: 0, y: -190}
+      size: {x: 150, y: 260}
+      overflow: 0
+    - id: C
+      liquidId: water
+      ownerId: 
+      overflowConnectionId: 
+      capacity: 3
+      initialVolume: 0
+      position: {x: 210, y: -190}
+      size: {x: 150, y: 260}
+      overflow: 0
+    sources: []
+    drains: []
+    connections:
+    - id: A-to-B
+      sourceId: A
+      destinationId: B
+      valveId: 
+      enabled: 1
+      rate: 1
+      mode: 2
+    - id: A-to-C
+      sourceId: A
+      destinationId: C
+      valveId: 
+      enabled: 1
+      rate: 1
+      mode: 2
+    - id: B-to-A
+      sourceId: B
+      destinationId: A
+      valveId: 
+      enabled: 1
+      rate: 1
+      mode: 2
+    - id: B-to-C
+      sourceId: B
+      destinationId: C
+      valveId: 
+      enabled: 1
+      rate: 1
+      mode: 2
+    - id: C-to-A
+      sourceId: C
+      destinationId: A
+      valveId: 
+      enabled: 1
+      rate: 1
+      mode: 2
+    - id: C-to-B
+      sourceId: C
+      destinationId: B
+      valveId: 
+      enabled: 1
+      rate: 1
+      mode: 2
+    valves: []
+    receivers:
+    - id: four
+      targetId: B
+      entityId: 
+      kind: 0
+      threshold: 4
+      tolerance: 0.000001
+      comparison: 0
+  optics:
+    sources: []
+    surfaces: []
+    materials: []
+    receivers: []
+    shadows: []
+    maximumReflections: 4
+    maximumRays: 2048
+    maximumSegments: 8192
+    maximumDistance: 10000
+    minimumIntensity: 0.001
+  physicsWorld:
+    gravity: {x: 0, y: -981}
+    timeStep: 0.016666668
+    maximumSubsteps: 4
+    maximumContactPairs: 512

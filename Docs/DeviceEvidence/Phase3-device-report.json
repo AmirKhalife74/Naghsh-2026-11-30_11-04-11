@@ -1,0 +1,21 @@
+{
+  "device": "Xiaomi Mi Note 10",
+  "android_api": 30,
+  "resolution": "1080x2340",
+  "installed_and_launched": true,
+  "automated_input": "Blocked by Android INJECT_EVENTS permission; no security settings changed.",
+  "manual_confirmation": "User confirmed: All three fixtures worked.",
+  "runtime_evidence": [
+    "A revealed in generations 11 and 12, once each",
+    "B revealed in generation 14",
+    "Switch/relay/timer/receiver/C chain succeeded in generations 16 and 17"
+  ],
+  "timer_delay_seconds": [
+    1.006,
+    1.007
+  ],
+  "physical_background_resume_verified": false,
+  "physical_reset_during_timer_verified": false,
+  "sustained_fps_verified": false,
+  "apk_sha256": "7c9d8f1ffeb37cc337ef38b3f534d2b30d6258e411cb2972626cde2e6bc32796"
+}

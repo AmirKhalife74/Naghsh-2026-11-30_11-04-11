@@ -1,0 +1,663 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584df451bd4d5433faa06810e35123c1, type: 3}
+  m_Name: chapter-01-shadow
+  m_EditorClassIdentifier: Naghsh.Content::Naghsh.Content.LevelAsset
+  levelId: chapter-01-shadow
+  schemaVersion: 1
+  contentRevision: 1
+  displayName: The Fish and Its Shadow
+  entities:
+  - id: room
+    assetId: room
+    prefab: {fileID: 7294626906257521715, guid: 7a7a49e27c8f84d8e8f62fd621ff2a94, type: 3}
+    position: {x: 0, y: 0}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 700, y: 800}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: fish
+    assetId: fish
+    prefab: {fileID: 8014363891477981497, guid: 737783937954842899f861fe72f640e4, type: 3}
+    position: {x: 0, y: 60}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 340, y: 240}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: lamp
+    assetId: lamp
+    prefab: {fileID: 5173700873138133824, guid: b66b66bf8ac9c40e79a4c6cd7a7fbeb7, type: 3}
+    position: {x: -190, y: 320}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 160, y: 200}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 1
+        axis: 0
+        bounded: 1
+        minimum: {x: -330, y: 40}
+        maximum: {x: -160, y: 360}
+        startThreshold: 4
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 1
+      snapTargetIds:
+      - lamp-mark
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: clue
+    assetId: glint
+    prefab: {fileID: 566491144502022665, guid: e96ac1264bab1498d8c608f69f54476e, type: 3}
+    position: {x: 210, y: 30}
+    initiallyVisible: 0
+    rotation: 0
+    size: {x: 150, y: 150}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  symbols:
+  - id: glyph-seed
+    displayText: A
+  - id: glyph-wave
+    displayText: B
+  - id: glyph-eye
+    displayText: C
+  - id: glyph-star
+    displayText: D
+  - id: glyph-gate
+    displayText: E
+  - id: glyph-knot
+    displayText: F
+  answerSymbolIds:
+  - glyph-wave
+  answerOrdered: 1
+  hints:
+  - id: h1
+    text: The lamp is the only thing in this room that will move.
+  - id: h2
+    text: Drag the lamp until the fish's shadow fills the engraved medallion.
+  - id: h3
+    text: Hold the lamp low and to the left of the niche; the shadow must sit inside the marks.
+  hintIds: []
+  ruleIds: []
+  snapTargets:
+  - id: lamp-mark
+    position: {x: -260, y: 60}
+    requireRotation: 0
+    rotation: 0
+    positionTolerance: 60
+    rotationTolerance: 12
+    entityIds:
+    - lamp
+    categories: []
+    exclusive: 1
+    lockOnSnap: 0
+  variables: []
+  rules:
+  - id: shadow-aligns-the-glyph
+    enabled: 1
+    trigger:
+      kind: 7
+      fieldId: 
+      sourceId: 
+      receiverId: 
+      liquidTargetId: 
+      entityId: lamp
+      targetId: 
+      otherEntityId: 
+      variableId: 
+      timerId: 
+      symbolId: 
+      stateName: 
+      filterBoolean: 0
+      boolean: 0
+      filterValue: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      filterNumber: 0
+      number: 0
+      tolerance: 0
+      comparison: 0
+      filterBodyMode: 0
+      bodyMode: 2
+    conditions:
+    - kind: 0
+      entityId: 
+      otherEntityId: 
+      referenceId: 
+      stateName: 
+      position: {x: 0, y: 0}
+      number: 0
+      tolerance: 0
+      boolean: 1
+      comparison: 0
+      children: 01000000i
+      bodyMode: 2
+    - kind: 36
+      entityId: 
+      otherEntityId: 
+      referenceId: shadow-fish
+      stateName: 
+      position: {x: 0, y: 0}
+      number: 0
+      tolerance: 0
+      boolean: 1
+      comparison: 0
+      children: 
+      bodyMode: 2
+    actions:
+    - kind: 3
+      entityId: clue
+      referenceId: 
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 14
+      entityId: 
+      referenceId: glyph-wave
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 15
+      entityId: 
+      referenceId: 
+      text: shadow-aligned
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 16
+      entityId: clue
+      referenceId: 
+      text: clue-revealed
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    priority: 0
+    policy: 0
+    maximumExecutions: 1
+    cooldown: 0
+  sequences: []
+  timerIds: []
+  maximumRuleExecutionsPerCycle: 128
+  maximumQueuedEvents: 1024
+  physicalMaterials: []
+  forceFields: []
+  maximumEnvironmentalForce: 200
+  liquids:
+    liquids: []
+    containers: []
+    sources: []
+    drains: []
+    connections: []
+    valves: []
+    receivers: []
+  optics:
+    sources:
+    - id: lamp-light
+      ownerId: lamp
+      kind: 0
+      enabled: 1
+      position: {x: 0, y: 0}
+      angle: 0
+      intensity: 1
+      range: 1400
+      coneAngle: 60
+      rgb: {x: 1, y: 0.92, z: 0.72}
+      visibilityMask: 4294967295
+    surfaces:
+    - id: fish-body
+      materialId: opaque-stone
+      ownerId: fish
+      reuseColliderId: 
+      shape: 3
+      enabled: 1
+      castsShadow: 1
+      position: {x: 0, y: 0}
+      angle: 0
+      width: 100
+      height: 100
+      radius: 50
+      layer: 0
+      points:
+      - {x: 104, y: 0}
+      - {x: 93.70076, y: 24.297491}
+      - {x: 64.84294, y: 43.782562}
+      - {x: 23.14217, y: 54.595963}
+      - {x: -23.142178, y: 54.595963}
+      - {x: -64.84294, y: 43.782562}
+      - {x: -93.70077, y: 24.297482}
+      - {x: -104, y: -0.0000048956754}
+      - {x: -93.70076, y: -24.297491}
+      - {x: -64.84292, y: -43.78257}
+      - {x: -23.142185, y: -54.595963}
+      - {x: 23.142187, y: -54.595963}
+      - {x: 64.842964, y: -43.782555}
+      - {x: 93.70076, y: -24.297491}
+    - id: fish-tail
+      materialId: opaque-stone
+      ownerId: fish
+      reuseColliderId: 
+      shape: 3
+      enabled: 1
+      castsShadow: 1
+      position: {x: 0, y: 0}
+      angle: 0
+      width: 100
+      height: 100
+      radius: 50
+      layer: 0
+      points:
+      - {x: -96, y: 0}
+      - {x: -160, y: 46}
+      - {x: -160, y: -46}
+    - id: fish-fin
+      materialId: opaque-stone
+      ownerId: fish
+      reuseColliderId: 
+      shape: 3
+      enabled: 1
+      castsShadow: 1
+      position: {x: 0, y: 0}
+      angle: 0
+      width: 100
+      height: 100
+      radius: 50
+      layer: 0
+      points:
+      - {x: -4, y: 46}
+      - {x: 52, y: 54}
+      - {x: 10, y: 92}
+    materials:
+    - {fileID: 11400000, guid: 4d407ed7301104e5dbe99fdeb09085a2, type: 2}
+    receivers: []
+    shadows:
+    - id: shadow-fish
+      ownerId: 
+      position: {x: 210, y: 78}
+      coverageThreshold: 0.8
+      minimumLight: 0.1
+      hysteresis: 0.02
+      samples:
+      - position: {x: 0, y: -18}
+        mustBeShadowed: 1
+      - position: {x: 0, y: 9.290322}
+        mustBeShadowed: 1
+      - position: {x: 0, y: -52.18182}
+        mustBeShadowed: 1
+      - position: {x: 0, y: -35.625}
+        mustBeShadowed: 1
+      - position: {x: 0, y: -18}
+        mustBeShadowed: 1
+      - position: {x: 0, y: 53.310345}
+        mustBeShadowed: 1
+      - position: {x: 0, y: 50}
+        mustBeShadowed: 1
+      - position: {x: 0, y: -42}
+        mustBeShadowed: 1
+      - position: {x: 0, y: 252}
+        mustBeShadowed: 0
+      - position: {x: 0, y: -298}
+        mustBeShadowed: 0
+      sourceIds: []
+    maximumReflections: 4
+    maximumRays: 2048
+    maximumSegments: 8192
+    maximumDistance: 10000
+    minimumIntensity: 0.001
+  physicsWorld:
+    gravity: {x: 0, y: -981}
+    timeStep: 0.016666668
+    maximumSubsteps: 4
+    maximumContactPairs: 512

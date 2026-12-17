@@ -1,0 +1,16 @@
+{
+  "name": "Naghsh.Editor",
+  "rootNamespace": "Naghsh",
+  "references": [
+    "Naghsh.Core",
+    "Naghsh.Content",
+    "Naghsh.Presentation",
+    "Unity.ugui",
+    "Unity.InputSystem"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "autoReferenced": true,
+  "noEngineReferences": false
+}

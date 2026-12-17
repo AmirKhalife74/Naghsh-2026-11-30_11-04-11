@@ -1,0 +1,3 @@
+12-01 11:30:01.686 12010 12039 I Unity   : NAGHSH rule=wind-switch success=True count=1 level=dev-optics-chain generation=39
+12-01 11:30:02.455 12010 12039 I Unity   : NAGHSH revealed=O level=dev-optics-chain generation=39
+12-01 11:30:02.456 12010 12039 I Unity   : NAGHSH rule=reveal-O success=True count=1 level=dev-optics-chain generation=39

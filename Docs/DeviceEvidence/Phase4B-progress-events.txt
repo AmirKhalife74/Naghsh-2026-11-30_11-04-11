@@ -1,0 +1,23 @@
+12-01 09:53:38.606  9426  9637 I Unity   : NAGHSH revealed=D level=dev-physics-gravity generation=17
+12-01 09:53:38.607  9426  9637 I Unity   : NAGHSH rule=ball-in-goal success=True count=1 level=dev-physics-gravity generation=17
+12-01 09:53:43.813  9426  9637 I Unity   : NAGHSH revealed=E level=dev-physics-pressure generation=19
+12-01 09:53:43.814  9426  9637 I Unity   : NAGHSH rule=weighted-plate success=True count=1 level=dev-physics-pressure generation=19
+12-01 09:53:52.222  9426  9637 I Unity   : NAGHSH revealed=E level=dev-physics-pressure generation=20
+12-01 09:53:52.223  9426  9637 I Unity   : NAGHSH rule=weighted-plate success=True count=1 level=dev-physics-pressure generation=20
+12-01 09:53:58.849  9426  9637 I Unity   : NAGHSH rule=tip-first-domino success=True count=1 level=dev-physics-domino generation=22
+12-01 09:54:00.498  9426  9637 I Unity   : NAGHSH revealed=F level=dev-physics-domino generation=22
+12-01 09:54:00.499  9426  9637 I Unity   : NAGHSH rule=domino-chain-reveal success=True count=1 level=dev-physics-domino generation=22
+12-01 09:54:11.861  9426  9637 I Unity   : NAGHSH rule=wind-on success=True count=1 level=dev-fields-wind generation=24
+12-01 09:54:13.656  9426  9637 I Unity   : NAGHSH revealed=G level=dev-fields-wind generation=24
+12-01 09:54:13.657  9426  9637 I Unity   : NAGHSH rule=reveal-G success=True count=1 level=dev-fields-wind generation=24
+12-01 09:54:57.044  9426  9637 I Unity   : NAGHSH revealed=H level=dev-fields-key generation=26
+12-01 09:54:57.045  9426  9637 I Unity   : NAGHSH rule=reveal-H success=True count=1 level=dev-fields-key generation=26
+12-01 09:55:20.910  9426  9637 I Unity   : NAGHSH revealed=H level=dev-fields-key generation=27
+12-01 09:55:20.911  9426  9637 I Unity   : NAGHSH rule=reveal-H success=True count=1 level=dev-fields-key generation=27
+12-01 09:55:30.266  9426  9637 I Unity   : NAGHSH rule=reverse-pole success=True count=1 level=dev-fields-polarity generation=29
+12-01 09:55:30.944  9426  9637 I Unity   : NAGHSH revealed=I level=dev-fields-polarity generation=29
+12-01 09:55:30.944  9426  9637 I Unity   : NAGHSH rule=reveal-I success=True count=1 level=dev-fields-polarity generation=29
+12-01 09:55:38.215  9426  9637 I Unity   : NAGHSH rule=start-chain success=True count=1 level=dev-fields-chain generation=31
+12-01 09:55:39.309  9426  9637 I Unity   : NAGHSH rule=magnetic-relay success=True count=1 level=dev-fields-chain generation=31
+12-01 09:55:41.134  9426  9637 I Unity   : NAGHSH revealed=J level=dev-fields-chain generation=31
+12-01 09:55:41.135  9426  9637 I Unity   : NAGHSH rule=reveal-J success=True count=1 level=dev-fields-chain generation=31

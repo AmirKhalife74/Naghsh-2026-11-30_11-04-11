@@ -1,0 +1,1195 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584df451bd4d5433faa06810e35123c1, type: 3}
+  m_Name: chapter-05-cistern
+  m_EditorClassIdentifier: Naghsh.Content::Naghsh.Content.LevelAsset
+  levelId: chapter-05-cistern
+  schemaVersion: 1
+  contentRevision: 1
+  displayName: The Forgotten Cistern
+  entities:
+  - id: room
+    assetId: cistern
+    prefab: {fileID: 418668236623430556, guid: 48aee2e2b5e954dda970ed0aad058b9b, type: 3}
+    position: {x: 0, y: 0}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 700, y: 800}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: basin-vessel
+    assetId: vessel-small
+    prefab: {fileID: 818960506129304743, guid: 21f1db6bacbbd4818ba463183f2f3233, type: 3}
+    position: {x: -190, y: -190}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 240, y: 300}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: tank-vessel
+    assetId: vessel-large
+    prefab: {fileID: 2219932239648138631, guid: 395a965276da04269ba03f513413df4d, type: 3}
+    position: {x: 130, y: -190}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 280, y: 360}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: clue
+    assetId: glint
+    prefab: {fileID: 566491144502022665, guid: e96ac1264bab1498d8c608f69f54476e, type: 3}
+    position: {x: 130, y: 120}
+    initiallyVisible: 0
+    rotation: 0
+    size: {x: 170, y: 170}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: valve-handle
+    assetId: valve
+    prefab: {fileID: 6210669510844061344, guid: b767324995410457fabf93f4efb009fd, type: 3}
+    position: {x: 300, y: 250}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 130, y: 130}
+    category: 
+    initialLogicalState: closed
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 1
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 1
+      toggleOnTap: 1
+      states:
+      - closed
+      - open
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: spring-tap
+    assetId: valve
+    prefab: {fileID: 6210669510844061344, guid: b767324995410457fabf93f4efb009fd, type: 3}
+    position: {x: -300, y: 250}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 130, y: 130}
+    category: 
+    initialLogicalState: closed
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 1
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 1
+      toggleOnTap: 1
+      states:
+      - closed
+      - open
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 0
+      mode: 2
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: tank-shelf
+    assetId: blank
+    prefab: {fileID: 4912755864295792200, guid: d144b0116107142ec93f57476b99bddd, type: 3}
+    position: {x: 130, y: -72}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 220, y: 24}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 0
+      liquidResponse:
+        enabled: 0
+        displacedVolume: 1
+        multiplier: 1
+        resistance: 1
+        size: {x: 40, y: 40}
+        maximumForce: 100
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 1
+      mode: 0
+      materialId: stone
+      mass: 1
+      useMaterialMass: 0
+      gravityEnabled: 0
+      gravityScale: 0
+      linearDamping: 0
+      angularDamping: 0.05
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 0
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 0
+        offset: {x: 0, y: 0}
+        size: {x: 220, y: 24}
+        radius: 50
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 0
+        friction: 0.5
+        restitution: 0
+  - id: boat
+    assetId: float
+    prefab: {fileID: 3939497343267769597, guid: 45c1145458c544af281c67b15f302502, type: 3}
+    position: {x: 130, y: -20}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 110, y: 110}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initiallyInteractionEnabled: 1
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 0
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+    physics:
+      overrideLiquidResponse: 1
+      liquidResponse:
+        enabled: 1
+        displacedVolume: 1.4
+        multiplier: 1.6
+        resistance: 1.2
+        size: {x: 44, y: 44}
+        maximumForce: 80
+      windResponse: 1
+      overrideMagnetism: 0
+      magnetism:
+        polarity: 0
+        strength: 1
+        range: 300
+        allowPolarityChange: 0
+      enabled: 1
+      mode: 2
+      materialId: wood
+      mass: 1.2
+      useMaterialMass: 0
+      gravityEnabled: 1
+      gravityScale: 1
+      linearDamping: 0.2
+      angularDamping: 0.4
+      freezeX: 0
+      freezeY: 0
+      freezeRotation: 1
+      initiallyFrozen: 0
+      initialVelocity: {x: 0, y: 0}
+      initialAngularVelocity: 0
+      collisionDetection: 1
+      interpolate: 0
+      colliders:
+      - id: shape
+        kind: 1
+        offset: {x: 0, y: 0}
+        size: {x: 100, y: 100}
+        radius: 22
+        points: []
+        isTrigger: 0
+        enabled: 1
+        layer: 0
+        collisionMask: 4294967295
+        overrideMaterial: 1
+        friction: 0.2
+        restitution: 0
+  symbols:
+  - id: glyph-seed
+    displayText: A
+  - id: glyph-wave
+    displayText: B
+  - id: glyph-eye
+    displayText: C
+  - id: glyph-star
+    displayText: D
+  - id: glyph-gate
+    displayText: E
+  - id: glyph-knot
+    displayText: F
+  answerSymbolIds:
+  - glyph-star
+  - glyph-wave
+  answerOrdered: 1
+  hints:
+  - id: h1
+    text: The small basin is not enough to lift the little boat.
+  - id: h2
+    text: Open the brass valve, then let the spring above the basin run.
+  - id: h3
+    text: Keep both the valve and the spring open; the level must rise above the stone shelf.
+  hintIds: []
+  ruleIds: []
+  snapTargets: []
+  variables: []
+  rules:
+  - id: valve-open
+    enabled: 1
+    trigger:
+      kind: 12
+      fieldId: 
+      sourceId: 
+      receiverId: 
+      liquidTargetId: 
+      entityId: valve-handle
+      targetId: 
+      otherEntityId: 
+      variableId: 
+      timerId: 
+      symbolId: 
+      stateName: open
+      filterBoolean: 0
+      boolean: 0
+      filterValue: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      filterNumber: 0
+      number: 0
+      tolerance: 0
+      comparison: 0
+      filterBodyMode: 0
+      bodyMode: 2
+    conditions: []
+    actions:
+    - kind: 57
+      entityId: 
+      referenceId: valve-main
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 15
+      entityId: 
+      referenceId: 
+      text: valve-open
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    priority: 0
+    policy: 0
+    maximumExecutions: 1
+    cooldown: 0
+  - id: valve-closed
+    enabled: 1
+    trigger:
+      kind: 12
+      fieldId: 
+      sourceId: 
+      receiverId: 
+      liquidTargetId: 
+      entityId: valve-handle
+      targetId: 
+      otherEntityId: 
+      variableId: 
+      timerId: 
+      symbolId: 
+      stateName: closed
+      filterBoolean: 0
+      boolean: 0
+      filterValue: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      filterNumber: 0
+      number: 0
+      tolerance: 0
+      comparison: 0
+      filterBodyMode: 0
+      bodyMode: 2
+    conditions: []
+    actions:
+    - kind: 58
+      entityId: 
+      referenceId: valve-main
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    priority: 0
+    policy: 0
+    maximumExecutions: 1
+    cooldown: 0
+  - id: spring-on
+    enabled: 1
+    trigger:
+      kind: 12
+      fieldId: 
+      sourceId: 
+      receiverId: 
+      liquidTargetId: 
+      entityId: spring-tap
+      targetId: 
+      otherEntityId: 
+      variableId: 
+      timerId: 
+      symbolId: 
+      stateName: open
+      filterBoolean: 0
+      boolean: 0
+      filterValue: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      filterNumber: 0
+      number: 0
+      tolerance: 0
+      comparison: 0
+      filterBodyMode: 0
+      bodyMode: 2
+    conditions: []
+    actions:
+    - kind: 53
+      entityId: 
+      referenceId: spring
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 15
+      entityId: 
+      referenceId: 
+      text: spring
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    priority: 0
+    policy: 0
+    maximumExecutions: 1
+    cooldown: 0
+  - id: spring-off
+    enabled: 1
+    trigger:
+      kind: 12
+      fieldId: 
+      sourceId: 
+      receiverId: 
+      liquidTargetId: 
+      entityId: spring-tap
+      targetId: 
+      otherEntityId: 
+      variableId: 
+      timerId: 
+      symbolId: 
+      stateName: closed
+      filterBoolean: 0
+      boolean: 0
+      filterValue: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      filterNumber: 0
+      number: 0
+      tolerance: 0
+      comparison: 0
+      filterBodyMode: 0
+      bodyMode: 2
+    conditions: []
+    actions:
+    - kind: 54
+      entityId: 
+      referenceId: spring
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    priority: 0
+    policy: 0
+    maximumExecutions: 1
+    cooldown: 0
+  - id: boat-lifts
+    enabled: 1
+    trigger:
+      kind: 53
+      fieldId: 
+      sourceId: 
+      receiverId: 
+      liquidTargetId: boat-floats
+      entityId: 
+      targetId: 
+      otherEntityId: 
+      variableId: 
+      timerId: 
+      symbolId: 
+      stateName: 
+      filterBoolean: 0
+      boolean: 0
+      filterValue: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      filterNumber: 0
+      number: 0
+      tolerance: 0
+      comparison: 0
+      filterBodyMode: 0
+      bodyMode: 2
+    conditions:
+    - kind: 0
+      entityId: 
+      otherEntityId: 
+      referenceId: 
+      stateName: 
+      position: {x: 0, y: 0}
+      number: 0
+      tolerance: 0
+      boolean: 1
+      comparison: 0
+      children: 01000000i
+      bodyMode: 2
+    - kind: 47
+      entityId: boat
+      otherEntityId: 
+      referenceId: tank
+      stateName: 
+      position: {x: 0, y: 0}
+      number: 0.6
+      tolerance: 0
+      boolean: 1
+      comparison: 5
+      children: 
+      bodyMode: 2
+    actions:
+    - kind: 3
+      entityId: clue
+      referenceId: 
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 14
+      entityId: 
+      referenceId: glyph-star
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 14
+      entityId: 
+      referenceId: glyph-wave
+      text: 
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 15
+      entityId: 
+      referenceId: 
+      text: cistern-solved
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    - kind: 16
+      entityId: clue
+      referenceId: 
+      text: clue-revealed
+      position: {x: 0, y: 0}
+      angle: 0
+      value:
+        type: 0
+        boolean: 0
+        integer: 0
+        number: 0
+      duration: 0
+      physicsValue: 0
+    priority: 0
+    policy: 0
+    maximumExecutions: 1
+    cooldown: 0
+  sequences: []
+  timerIds: []
+  maximumRuleExecutionsPerCycle: 128
+  maximumQueuedEvents: 1024
+  physicalMaterials:
+  - {fileID: 11400000, guid: 646429a992a264acd9050b3a72ae51f6, type: 2}
+  - {fileID: 11400000, guid: 5c16e6b7c951240f1bbb123da538d5b4, type: 2}
+  forceFields: []
+  maximumEnvironmentalForce: 200
+  liquids:
+    liquids:
+    - id: water
+      rgb: {x: 0.15, y: 0.55, z: 1}
+      density: 1
+      flowMultiplier: 1
+    containers:
+    - id: basin
+      liquidId: water
+      ownerId: 
+      overflowConnectionId: 
+      capacity: 8
+      initialVolume: 4
+      position: {x: -190, y: -190}
+      size: {x: 240, y: 300}
+      overflow: 0
+    - id: tank
+      liquidId: water
+      ownerId: 
+      overflowConnectionId: 
+      capacity: 10
+      initialVolume: 0
+      position: {x: 130, y: -190}
+      size: {x: 260, y: 300}
+      overflow: 0
+    sources:
+    - id: spring
+      targetId: basin
+      liquidId: water
+      ownerId: 
+      enabled: 0
+      infinite: 0
+      rate: 1.2
+      supply: 6
+    drains: []
+    connections:
+    - id: flow
+      sourceId: basin
+      destinationId: tank
+      valveId: valve-main
+      enabled: 1
+      rate: 1.4
+      mode: 0
+    valves:
+    - id: valve-main
+      ownerId: 
+      opening: 0
+      maximumRate: 100
+    receivers:
+    - id: boat-floats
+      targetId: tank
+      entityId: boat
+      kind: 5
+      threshold: 0.6
+      tolerance: 0.000001
+      comparison: 5
+  optics:
+    sources: []
+    surfaces: []
+    materials: []
+    receivers: []
+    shadows: []
+    maximumReflections: 4
+    maximumRays: 2048
+    maximumSegments: 8192
+    maximumDistance: 10000
+    minimumIntensity: 0.001
+  physicsWorld:
+    gravity: {x: 0, y: -981}
+    timeStep: 0.016666668
+    maximumSubsteps: 4
+    maximumContactPairs: 512

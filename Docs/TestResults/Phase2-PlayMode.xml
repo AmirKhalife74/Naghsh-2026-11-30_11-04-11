@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="9" result="Passed" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-30 12:30:26Z" end-time="2026-11-30 12:30:27Z" duration="0.3868852">
+  <test-suite type="TestSuite" id="1018" name="Naghsh" fullname="Naghsh" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-11-30 12:30:26Z" end-time="2026-11-30 12:30:27Z" duration="0.386885" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1030" name="Naghsh.PlayModeTests.dll" fullname="/private/tmp/naghsh-phase1-verify/Library/ScriptAssemblies/Naghsh.PlayModeTests.dll" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-11-30 12:30:26Z" end-time="2026-11-30 12:30:27Z" duration="0.383925" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="31028" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1031" name="Naghsh" fullname="Naghsh" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-11-30 12:30:26Z" end-time="2026-11-30 12:30:27Z" duration="0.383765" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1032" name="Tests" fullname="Naghsh.Tests" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-11-30 12:30:26Z" end-time="2026-11-30 12:30:27Z" duration="0.383691" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1019" name="GameplayLifecycleTests" fullname="Naghsh.Tests.GameplayLifecycleTests" classname="Naghsh.Tests.GameplayLifecycleTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-11-30 12:30:26Z" end-time="2026-11-30 12:30:27Z" duration="0.112554" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1020" name="SceneLoadsResetsSwitchesAndCleansUp" fullname="Naghsh.Tests.GameplayLifecycleTests.SceneLoadsResetsSwitchesAndCleansUp" methodname="SceneLoadsResetsSwitchesAndCleansUp" classname="Naghsh.Tests.GameplayLifecycleTests" runstate="Runnable" seed="977916347" result="Passed" start-time="2026-11-30 12:30:26Z" end-time="2026-11-30 12:30:27Z" duration="0.108009" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1021" name="PointerInteractionTests" fullname="Naghsh.Tests.PointerInteractionTests" classname="Naghsh.Tests.PointerInteractionTests" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-11-30 12:30:27Z" end-time="2026-11-30 12:30:27Z" duration="0.270700" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1029" name="AllInteractionFixturesLoadAndConvertCoordinatesWithoutFixedResolution" fullname="Naghsh.Tests.PointerInteractionTests.AllInteractionFixturesLoadAndConvertCoordinatesWithoutFixedResolution" methodname="AllInteractionFixturesLoadAndConvertCoordinatesWithoutFixedResolution" classname="Naghsh.Tests.PointerInteractionTests" runstate="Runnable" seed="1575948872" result="Passed" start-time="2026-11-30 12:30:27Z" end-time="2026-11-30 12:30:27Z" duration="0.049027" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1026" name="ForegroundUiBlocksGameplayEvenWhenOverlappingEntity" fullname="Naghsh.Tests.PointerInteractionTests.ForegroundUiBlocksGameplayEvenWhenOverlappingEntity" methodname="ForegroundUiBlocksGameplayEvenWhenOverlappingEntity" classname="Naghsh.Tests.PointerInteractionTests" runstate="Runnable" seed="329975950" result="Passed" start-time="2026-11-30 12:30:27Z" end-time="2026-11-30 12:30:27Z" duration="0.037084" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1025" name="LevelTransitionCancelsActiveGestureWithoutStaleViews" fullname="Naghsh.Tests.PointerInteractionTests.LevelTransitionCancelsActiveGestureWithoutStaleViews" methodname="LevelTransitionCancelsActiveGestureWithoutStaleViews" classname="Naghsh.Tests.PointerInteractionTests" runstate="Runnable" seed="2059407549" result="Passed" start-time="2026-11-30 12:30:27Z" end-time="2026-11-30 12:30:27Z" duration="0.026828" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1022" name="MouseTapRotatesRenderedEntityAndPreservesAuthoredAssets" fullname="Naghsh.Tests.PointerInteractionTests.MouseTapRotatesRenderedEntityAndPreservesAuthoredAssets" methodname="MouseTapRotatesRenderedEntityAndPreservesAuthoredAssets" classname="Naghsh.Tests.PointerInteractionTests" runstate="Runnable" seed="370809187" result="Passed" start-time="2026-11-30 12:30:27Z" end-time="2026-11-30 12:30:27Z" duration="0.024353" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1027" name="PauseAndFocusLossCancelAndRestoreGesture" fullname="Naghsh.Tests.PointerInteractionTests.PauseAndFocusLossCancelAndRestoreGesture" methodname="PauseAndFocusLossCancelAndRestoreGesture" classname="Naghsh.Tests.PointerInteractionTests" runstate="Runnable" seed="1586098560" result="Passed" start-time="2026-11-30 12:30:27Z" end-time="2026-11-30 12:30:27Z" duration="0.024584" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1024" name="ResetDuringMouseGestureDiscardsCaptureAndRestoresViews" fullname="Naghsh.Tests.PointerInteractionTests.ResetDuringMouseGestureDiscardsCaptureAndRestoresViews" methodname="ResetDuringMouseGestureDiscardsCaptureAndRestoresViews" classname="Naghsh.Tests.PointerInteractionTests" runstate="Runnable" seed="1233617312" result="Passed" start-time="2026-11-30 12:30:27Z" end-time="2026-11-30 12:30:27Z" duration="0.027035" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1023" name="TopmostEntityDragsWithCaptureOutsideItsBounds" fullname="Naghsh.Tests.PointerInteractionTests.TopmostEntityDragsWithCaptureOutsideItsBounds" methodname="TopmostEntityDragsWithCaptureOutsideItsBounds" classname="Naghsh.Tests.PointerInteractionTests" runstate="Runnable" seed="640335705" result="Passed" start-time="2026-11-30 12:30:27Z" end-time="2026-11-30 12:30:27Z" duration="0.024369" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1028" name="TouchCancellationDoesNotCommitTapOrDrag" fullname="Naghsh.Tests.PointerInteractionTests.TouchCancellationDoesNotCommitTapOrDrag" methodname="TouchCancellationDoesNotCommitTapOrDrag" classname="Naghsh.Tests.PointerInteractionTests" runstate="Runnable" seed="1055128700" result="Passed" start-time="2026-11-30 12:30:27Z" end-time="2026-11-30 12:30:27Z" duration="0.056295" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Saving results to: /Users/busnet/Library/Application Support/Maratus/Naghsh/TestResults.xml
+Saving results to: /Users/busnet/Library/Application Support/Maratus/Naghsh/TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

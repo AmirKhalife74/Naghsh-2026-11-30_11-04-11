@@ -1,0 +1,153 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 584df451bd4d5433faa06810e35123c1, type: 3}
+  m_Name: dev-rotation
+  m_EditorClassIdentifier: Naghsh.Content::Naghsh.Content.LevelAsset
+  levelId: dev-rotation
+  schemaVersion: 1
+  contentRevision: 1
+  displayName: "DEV B \u2014 Rotation (tap / spin / constrained)"
+  entities:
+  - id: tap-45
+    assetId: interaction-piece
+    prefab: {fileID: 2128836358656384813, guid: 43fe3bbdf87d74868b24176e4543c249, type: 3}
+    position: {x: -210, y: 0}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 110, y: 70}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initialSnapTargetId: 
+    interactions:
+      tappable: 1
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 1
+        onTap: 1
+        continuous: 0
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 0
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+  - id: spin-30
+    assetId: interaction-piece
+    prefab: {fileID: 2128836358656384813, guid: 43fe3bbdf87d74868b24176e4543c249, type: 3}
+    position: {x: 0, y: 0}
+    initiallyVisible: 1
+    rotation: 0
+    size: {x: 110, y: 70}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 1
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 0
+        minimum: 0
+        maximum: 270
+        snapIncrement: 30
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 0
+      overlapThreshold: 0.25
+      gesturePreference: 0
+  - id: arc-0-180
+    assetId: interaction-piece
+    prefab: {fileID: 2128836358656384813, guid: 43fe3bbdf87d74868b24176e4543c249, type: 3}
+    position: {x: 210, y: 0}
+    initiallyVisible: 1
+    rotation: 90
+    size: {x: 110, y: 70}
+    category: 
+    initialLogicalState: 
+    initiallyLocked: 0
+    initialSnapTargetId: 
+    interactions:
+      tappable: 0
+      tapMovementThreshold: 12
+      tapDurationThreshold: 0.4
+      drag:
+        enabled: 0
+        axis: 0
+        bounded: 0
+        minimum: {x: -280, y: -240}
+        maximum: {x: 280, y: 240}
+        startThreshold: 12
+        returnOnInvalidDrop: 0
+        visualFeedback: 1
+      rotation:
+        enabled: 1
+        onTap: 0
+        continuous: 1
+        increment: 45
+        startThreshold: 12
+        constrained: 1
+        minimum: 0
+        maximum: 180
+        snapIncrement: 15
+      snappable: 0
+      snapTargetIds: []
+      toggleable: 0
+      toggleOnTap: 1
+      states: []
+      detectOverlap: 1
+      overlapThreshold: 0.25
+      gesturePreference: 0
+  symbols:
+  - id: a
+    displayText: A
+  answerSymbolIds:
+  - a
+  hintIds: []
+  ruleIds: []
+  snapTargets: []

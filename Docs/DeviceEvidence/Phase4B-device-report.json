@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-01",
+  "device": "Xiaomi Mi Note 10",
+  "android": "11 / API 30",
+  "resolution": "1080x2340",
+  "installation": "adb install -r succeeded",
+  "launch": "UnityPlayerGameActivity launched successfully",
+  "manuallyTestedApkSha256": "f74cac53dd46b27ff0a5689d527e6864fdba62cfad6a3fb0ce5bd67ef7bcd179",
+  "userReport": "all of them was OK",
+  "manualPassed": [
+    "Phase 4A fixtures 8\u201310",
+    "Phase 4B fixtures 11\u201314",
+    "physical touch and dragging",
+    "field activation",
+    "reset during active physics",
+    "background/resume during physics",
+    "Phase 3 timer pause/reset checks"
+  ],
+  "sustainedFrameRate": "unverified",
+  "note": "Manual checks ran before final polarity-condition enum-spelling normalization; final build will be installed/launched separately. No fixture data, forces, physics, gestures or lifecycle changed in that final correction.",
+  "finalApkSha256": "7c39f183bb35cd23c944e202e3a564f7df247f926561db8284aa0e5ad45ba028",
+  "finalInstall": "adb install -r: Success",
+  "finalLaunch": "UnityPlayerGameActivity started successfully",
+  "finalManualRetest": "Not repeated after enum-spelling condition correction; final Editor/native suites passed."
+}

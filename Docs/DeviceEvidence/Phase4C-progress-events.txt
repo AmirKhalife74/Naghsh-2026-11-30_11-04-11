@@ -1,0 +1,6 @@
+12-01 10:39:02.465 24028 24054 I Unity   : NAGHSH revealed=K level=dev-optics-shadow generation=31
+12-01 10:39:02.466 24028 24054 I Unity   : NAGHSH rule=reveal-K success=True count=1 level=dev-optics-shadow generation=31
+12-01 10:39:40.240 24028 24054 I Unity   : NAGHSH revealed=L level=dev-optics-mirrors generation=33
+12-01 10:39:40.241 24028 24054 I Unity   : NAGHSH rule=reveal-L success=True count=1 level=dev-optics-mirrors generation=33
+12-01 10:40:16.164 24028 24054 I Unity   : NAGHSH revealed=M level=dev-optics-windows generation=35
+12-01 10:40:16.165 24028 24054 I Unity   : NAGHSH rule=reveal-M success=True count=1 level=dev-optics-windows generation=35

@@ -1,0 +1,72 @@
+12-01 11:30:01.686 12010 12039 I Unity   : NAGHSH rule=wind-switch success=True count=1 level=dev-optics-chain generation=39
+12-01 11:30:02.455 12010 12039 I Unity   : NAGHSH revealed=O level=dev-optics-chain generation=39
+12-01 11:30:02.456 12010 12039 I Unity   : NAGHSH rule=reveal-O success=True count=1 level=dev-optics-chain generation=39
+12-01 11:30:07.495 12010 12039 I Unity   : NAGHSH rule=select-B success=True count=1 level=dev-liquids-measuring generation=41
+12-01 11:30:10.199 12010 12039 I Unity   : NAGHSH rule=pour-B-to-A success=True count=1 level=dev-liquids-measuring generation=41
+12-01 11:30:14.645 12010 12039 I Unity   : NAGHSH rule=select-A success=True count=1 level=dev-liquids-measuring generation=41
+12-01 11:30:14.945 12010 12039 I Unity   : NAGHSH rule=pour-A-to-B success=True count=1 level=dev-liquids-measuring generation=41
+12-01 11:30:24.317 12010 12039 I Unity   : NAGHSH rule=select-B success=True count=2 level=dev-liquids-measuring generation=41
+12-01 11:30:24.567 12010 12039 I Unity   : NAGHSH rule=pour-B-to-C success=True count=1 level=dev-liquids-measuring generation=41
+12-01 11:30:32.985 12010 12039 I Unity   : NAGHSH rule=select-C success=True count=1 level=dev-liquids-measuring generation=41
+12-01 11:30:33.415 12010 12039 I Unity   : NAGHSH rule=pour-C-to-A success=True count=1 level=dev-liquids-measuring generation=41
+12-01 11:30:35.891 12010 12039 I Unity   : NAGHSH rule=select-A success=True count=2 level=dev-liquids-measuring generation=41
+12-01 11:30:37.602 12010 12039 I Unity   : NAGHSH rule=pour-A-to-C success=True count=1 level=dev-liquids-measuring generation=41
+12-01 11:30:40.467 12010 12039 I Unity   : NAGHSH rule=select-B success=True count=3 level=dev-liquids-measuring generation=41
+12-01 11:30:40.747 12010 12039 I Unity   : NAGHSH rule=pour-B-to-A success=True count=2 level=dev-liquids-measuring generation=41
+12-01 11:30:43.234 12010 12039 I Unity   : NAGHSH rule=select-C success=True count=2 level=dev-liquids-measuring generation=41
+12-01 11:30:43.598 12010 12039 I Unity   : NAGHSH rule=pour-C-to-B success=True count=1 level=dev-liquids-measuring generation=41
+12-01 11:30:44.998 12010 12039 I Unity   : NAGHSH rule=select-A success=True count=3 level=dev-liquids-measuring generation=41
+12-01 11:30:45.295 12010 12039 I Unity   : NAGHSH rule=pour-A-to-C success=True count=2 level=dev-liquids-measuring generation=41
+12-01 11:30:53.912 12010 12039 I Unity   : NAGHSH rule=select-B success=True count=4 level=dev-liquids-measuring generation=41
+12-01 11:30:54.375 12010 12039 I Unity   : NAGHSH rule=pour-B-to-A success=True count=3 level=dev-liquids-measuring generation=41
+12-01 11:30:54.789 12010 12039 I Unity   : NAGHSH rule=select-C success=True count=3 level=dev-liquids-measuring generation=41
+12-01 11:30:55.050 12010 12039 I Unity   : NAGHSH rule=pour-C-to-B success=True count=2 level=dev-liquids-measuring generation=41
+12-01 11:30:57.689 12010 12039 I Unity   : NAGHSH rule=select-A success=True count=4 level=dev-liquids-measuring generation=41
+12-01 11:30:58.199 12010 12039 I Unity   : NAGHSH rule=pour-A-to-C success=True count=3 level=dev-liquids-measuring generation=41
+12-01 11:31:01.149 12010 12039 I Unity   : NAGHSH rule=select-C success=True count=4 level=dev-liquids-measuring generation=41
+12-01 11:31:01.529 12010 12039 I Unity   : NAGHSH rule=pour-C-to-A success=True count=2 level=dev-liquids-measuring generation=41
+12-01 11:31:01.874 12010 12039 I Unity   : NAGHSH rule=select-B success=True count=5 level=dev-liquids-measuring generation=41
+12-01 11:31:02.154 12010 12039 I Unity   : NAGHSH rule=pour-B-to-C success=True count=2 level=dev-liquids-measuring generation=41
+12-01 11:31:02.979 12010 12039 I Unity   : NAGHSH rule=select-A success=True count=5 level=dev-liquids-measuring generation=41
+12-01 11:31:03.209 12010 12039 I Unity   : NAGHSH rule=pour-A-to-B success=True count=2 level=dev-liquids-measuring generation=41
+12-01 11:31:05.288 12010 12039 I Unity   : NAGHSH rule=select-C success=True count=5 level=dev-liquids-measuring generation=41
+12-01 11:31:05.762 12010 12039 I Unity   : NAGHSH rule=pour-C-to-A success=True count=3 level=dev-liquids-measuring generation=41
+12-01 11:31:07.196 12010 12039 I Unity   : NAGHSH rule=select-B success=True count=6 level=dev-liquids-measuring generation=41
+12-01 11:31:07.443 12010 12039 I Unity   : NAGHSH rule=pour-B-to-C success=True count=3 level=dev-liquids-measuring generation=41
+12-01 11:31:14.582 12010 12039 I Unity   : NAGHSH rule=select-C success=True count=6 level=dev-liquids-measuring generation=41
+12-01 11:31:15.028 12010 12039 I Unity   : NAGHSH rule=pour-C-to-A success=True count=4 level=dev-liquids-measuring generation=41
+12-01 11:31:16.708 12010 12039 I Unity   : NAGHSH rule=select-A success=True count=6 level=dev-liquids-measuring generation=41
+12-01 11:31:19.132 12010 12039 I Unity   : NAGHSH rule=pour-A-to-B success=True count=3 level=dev-liquids-measuring generation=41
+12-01 11:31:19.526 12010 12039 I Unity   : NAGHSH rule=select-C success=True count=7 level=dev-liquids-measuring generation=41
+12-01 11:31:36.243 12010 12039 I Unity   : NAGHSH rule=good-valve-open success=True count=1 level=dev-liquids-valves generation=44
+12-01 11:31:38.235 12010 12039 I Unity   : NAGHSH revealed=Q level=dev-liquids-valves generation=44
+12-01 11:31:38.236 12010 12039 I Unity   : NAGHSH rule=volume-target-check success=True count=1 level=dev-liquids-valves generation=44
+12-01 11:31:41.667 12010 12039 I Unity   : NAGHSH rule=waste-valve-open success=True count=1 level=dev-liquids-valves generation=44
+12-01 11:31:56.437 12010 12039 I Unity   : NAGHSH rule=supply-on success=True count=1 level=dev-liquids-floating generation=46
+12-01 11:31:58.467 12010 12039 I Unity   : NAGHSH revealed=R level=dev-liquids-floating generation=46
+12-01 11:31:58.468 12010 12039 I Unity   : NAGHSH rule=floating-reveal success=True count=1 level=dev-liquids-floating generation=46
+12-01 11:32:24.338 12010 12039 I Unity   : NAGHSH rule=supply-on success=True count=1 level=dev-liquids-overflow generation=48
+12-01 11:32:25.327 12010 12039 I Unity   : NAGHSH revealed=S level=dev-liquids-overflow generation=48
+12-01 11:32:25.328 12010 12039 I Unity   : NAGHSH rule=overflow-reveal success=True count=1 level=dev-liquids-overflow generation=48
+12-01 11:32:38.372 12010 12039 I Unity   : NAGHSH rule=supply-on success=True count=1 level=dev-liquids-overflow generation=49
+12-01 11:32:39.360 12010 12039 I Unity   : NAGHSH revealed=S level=dev-liquids-overflow generation=49
+12-01 11:32:39.361 12010 12039 I Unity   : NAGHSH rule=overflow-reveal success=True count=1 level=dev-liquids-overflow generation=49
+12-01 11:33:02.156 12010 12039 I Unity   : NAGHSH rule=supply-on success=True count=1 level=dev-liquids-overflow generation=50
+12-01 11:33:03.130 12010 12039 I Unity   : NAGHSH revealed=S level=dev-liquids-overflow generation=50
+12-01 11:33:03.131 12010 12039 I Unity   : NAGHSH rule=overflow-reveal success=True count=1 level=dev-liquids-overflow generation=50
+12-01 11:33:13.524 12010 12039 I Unity   : NAGHSH rule=supply-on success=True count=1 level=dev-liquids-chain generation=52
+12-01 11:33:15.570 12010 12039 I Unity   : NAGHSH rule=water-to-light success=True count=1 level=dev-liquids-chain generation=52
+12-01 11:33:15.584 12010 12039 I Unity   : NAGHSH revealed=T level=dev-liquids-chain generation=52
+12-01 11:33:15.586 12010 12039 I Unity   : NAGHSH rule=chain-reveal success=True count=1 level=dev-liquids-chain generation=52
+12-01 11:33:40.893 12010 12039 I Unity   : NAGHSH rule=supply-on success=True count=1 level=dev-liquids-chain generation=53
+12-01 11:33:42.923 12010 12039 I Unity   : NAGHSH rule=water-to-light success=True count=1 level=dev-liquids-chain generation=53
+12-01 11:33:42.939 12010 12039 I Unity   : NAGHSH revealed=T level=dev-liquids-chain generation=53
+12-01 11:33:42.940 12010 12039 I Unity   : NAGHSH rule=chain-reveal success=True count=1 level=dev-liquids-chain generation=53
+12-01 11:34:01.969 12010 12039 I Unity   : NAGHSH rule=select-B success=True count=1 level=dev-liquids-measuring generation=95
+12-01 11:34:15.284 12010 12039 I Unity   : NAGHSH rule=supply-on success=True count=1 level=dev-liquids-floating generation=103
+12-01 11:34:17.921 12010 12039 I Unity   : NAGHSH rule=supply-on success=True count=1 level=dev-liquids-floating generation=104
+12-01 11:34:21.357 12010 12039 I Unity   : NAGHSH rule=supply-on success=True count=1 level=dev-liquids-floating generation=105
+12-01 11:34:23.386 12010 12039 I Unity   : NAGHSH revealed=R level=dev-liquids-floating generation=105
+12-01 11:34:23.387 12010 12039 I Unity   : NAGHSH rule=floating-reveal success=True count=1 level=dev-liquids-floating generation=105
+12-01 11:36:25.681 12010 12039 I Unity   : NAGHSH pause=True level=dev-liquids-overflow
+12-01 11:36:26.127 12010 12039 I Unity   : NAGHSH pause=True level=dev-liquids-overflow

@@ -1,0 +1,30 @@
+{
+  "checked_original_files": 24,
+  "all_unchanged": true,
+  "sha256": {
+    "Assets/Naghsh/Tests/EditMode.meta": "ed518a30473910255b521664748b9be67b5bd635dea9309640bbcac46f097038",
+    "Assets/Naghsh/Tests/PlayMode.meta": "4fab9cbcc2fae521dd396d7ef46e36fa0e2b31cf41562fa020573708f0d8b694",
+    "Assets/Naghsh/Tests/PlayMode/Naghsh.PlayModeTests.asmdef.meta": "b0d0723a76ede9e0b6c744bf370ea5fda7d0a3af159369034b846a895cb30306",
+    "Assets/Naghsh/Tests/PlayMode/GameplayLifecycleTests.cs.meta": "28a957d15a2d34d88a437b0d2671a92a902a6be8549b335a002281128a609969",
+    "Assets/Naghsh/Tests/PlayMode/Naghsh.PlayModeTests.asmdef": "4d12f371e155c4e8f57b87b7822a3614f76cdea79d0e5fe0a68fcdea85b72e64",
+    "Assets/Naghsh/Tests/PlayMode/GameplayLifecycleTests.cs": "007b0497eaae644886129bb58a08fde85b62c7d05697097c742b74439214bd86",
+    "Assets/Naghsh/Tests/PlayMode/PointerInteractionTests.cs.meta": "a43c1b80049764802cf2fc4d25f5257ff29122065977897020a94ab87f30af70",
+    "Assets/Naghsh/Tests/PlayMode/PointerInteractionTests.cs": "225246444f6711d1145694b703b186b065aad3fd44fe4ad8d1db95ffd49f90c4",
+    "Assets/Naghsh/Tests/EditMode/Naghsh.EditModeTests.asmdef": "39c4e4f2dc8b4e80bc2119a68b633f4abd5f572fb0d06ecbaa4ccf81e12cc3fb",
+    "Assets/Naghsh/Tests/EditMode/SessionTests.cs.meta": "e2a0f9659ed3b25babc4c3ed5cc8cf0d378d130fb4153ee164b46839a7b3d683",
+    "Assets/Naghsh/Tests/EditMode/InteractionTests.cs": "1606fde628cd09b30096bad7b9fa3a285b43c9e7ae88ff139293c5f037dfedf2",
+    "Assets/Naghsh/Tests/EditMode/InteractionTests.cs.meta": "626dbb56d16330baefd0e6b3a5f20da056aaea5ccb5c317afa3d21818188c83b",
+    "Assets/Naghsh/Tests/EditMode/Naghsh.EditModeTests.asmdef.meta": "afa4d6cb89b7912219ec1b0e8355b8d470ace8b0f4136af9febfea6db84e2961",
+    "Assets/Naghsh/Tests/EditMode/SessionTests.cs": "c0c1599bb6b6f779f614f283ca3e555dc58fbc08a6bffb646b122ac6a8db97ce",
+    "Assets/Naghsh/Content/Levels/dev-shapes-01.asset": "3a42ebdf09de392d7ce5c8c9df869fbb95d3a55986627ad98b32824c74dfdb69",
+    "Assets/Naghsh/Content/Levels/dev-playground.asset": "49dbde738d9e7598ea116304200bd69fc37dab3319723b26640a2c16a4983dc0",
+    "Assets/Naghsh/Content/Levels/dev-rotation.asset": "641da63fa626ec9044c24a442d5a4aa207c08c88031dd53d1f9263fd144c6730",
+    "Assets/Naghsh/Content/Levels/dev-shapes-02.asset.meta": "f783ef49504d81b2d6047e8770e37e66fa1e2a5f6ae1001dcfc10cf6b3e7b712",
+    "Assets/Naghsh/Content/Levels/dev-shapes-02.asset": "d88e9653053222f09951b077b138eb1327fb8bb4fc432e46c8d3f96a378d8e93",
+    "Assets/Naghsh/Content/Levels/dev-assembly.asset.meta": "f6ff5159e59afc767b984030856436342ccc56cfa10329dca968aaf31e4e981d",
+    "Assets/Naghsh/Content/Levels/dev-assembly.asset": "bc0812e32855b9e70c41ecea4241abafe14a3f62d7a3cef2c396a7fa7dc8251c",
+    "Assets/Naghsh/Content/Levels/dev-shapes-01.asset.meta": "6c5877da7fe29fec597bda12c782926a461a3b91ad62844d0b8e6ba71b190f45",
+    "Assets/Naghsh/Content/Levels/dev-rotation.asset.meta": "a4727f806c26fd8613466fe17fd41a3778a37fdbc45022225379aa86cae2ca9e",
+    "Assets/Naghsh/Content/Levels/dev-playground.asset.meta": "2b03c1d435867ea4de2fd42680d5d049bd036fb421cabff90b950d8428245f79"
+  }
+}

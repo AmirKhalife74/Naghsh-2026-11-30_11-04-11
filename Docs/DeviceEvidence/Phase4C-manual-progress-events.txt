@@ -1,0 +1,30 @@
+12-01 10:39:02.465 24028 24054 I Unity   : NAGHSH revealed=K level=dev-optics-shadow generation=31
+12-01 10:39:02.466 24028 24054 I Unity   : NAGHSH rule=reveal-K success=True count=1 level=dev-optics-shadow generation=31
+12-01 10:39:40.240 24028 24054 I Unity   : NAGHSH revealed=L level=dev-optics-mirrors generation=33
+12-01 10:39:40.241 24028 24054 I Unity   : NAGHSH rule=reveal-L success=True count=1 level=dev-optics-mirrors generation=33
+12-01 10:40:16.164 24028 24054 I Unity   : NAGHSH revealed=M level=dev-optics-windows generation=35
+12-01 10:40:16.165 24028 24054 I Unity   : NAGHSH rule=reveal-M success=True count=1 level=dev-optics-windows generation=35
+12-01 10:40:53.469 24028 24054 I Unity   : NAGHSH rule=lights-switch success=True count=1 level=dev-optics-darkness generation=37
+12-01 10:40:53.753 24028 24054 I Unity   : NAGHSH revealed=N level=dev-optics-darkness generation=37
+12-01 10:40:53.754 24028 24054 I Unity   : NAGHSH rule=reveal-N success=True count=1 level=dev-optics-darkness generation=37
+12-01 10:41:03.186 24028 24054 I Unity   : NAGHSH rule=lights-switch success=True count=1 level=dev-optics-darkness generation=38
+12-01 10:41:03.466 24028 24054 I Unity   : NAGHSH revealed=N level=dev-optics-darkness generation=38
+12-01 10:41:03.467 24028 24054 I Unity   : NAGHSH rule=reveal-N success=True count=1 level=dev-optics-darkness generation=38
+12-01 10:41:13.329 24028 24054 I Unity   : NAGHSH rule=lights-switch success=True count=1 level=dev-optics-darkness generation=39
+12-01 10:41:13.612 24028 24054 I Unity   : NAGHSH revealed=N level=dev-optics-darkness generation=39
+12-01 10:41:13.613 24028 24054 I Unity   : NAGHSH rule=reveal-N success=True count=1 level=dev-optics-darkness generation=39
+12-01 10:41:21.615 24028 24054 I Unity   : NAGHSH rule=wind-switch success=True count=1 level=dev-optics-chain generation=41
+12-01 10:41:22.433 24028 24054 I Unity   : NAGHSH revealed=O level=dev-optics-chain generation=41
+12-01 10:41:22.434 24028 24054 I Unity   : NAGHSH rule=reveal-O success=True count=1 level=dev-optics-chain generation=41
+12-01 10:41:43.170 24028 24054 I Unity   : NAGHSH revealed=K level=dev-optics-shadow generation=73
+12-01 10:41:43.170 24028 24054 I Unity   : NAGHSH rule=reveal-K success=True count=1 level=dev-optics-shadow generation=73
+12-01 10:41:48.764 24028 24054 I Unity   : NAGHSH revealed=L level=dev-optics-mirrors generation=75
+12-01 10:41:48.765 24028 24054 I Unity   : NAGHSH rule=reveal-L success=True count=1 level=dev-optics-mirrors generation=75
+12-01 10:42:15.461 24028 24054 I Unity   : NAGHSH revealed=M level=dev-optics-windows generation=77
+12-01 10:42:15.462 24028 24054 I Unity   : NAGHSH rule=reveal-M success=True count=1 level=dev-optics-windows generation=77
+12-01 10:42:55.052 24028 24054 I Unity   : NAGHSH rule=lights-switch success=True count=1 level=dev-optics-darkness generation=79
+12-01 10:42:55.333 24028 24054 I Unity   : NAGHSH revealed=N level=dev-optics-darkness generation=79
+12-01 10:42:55.334 24028 24054 I Unity   : NAGHSH rule=reveal-N success=True count=1 level=dev-optics-darkness generation=79
+12-01 10:43:00.281 24028 24054 I Unity   : NAGHSH rule=wind-switch success=True count=1 level=dev-optics-chain generation=81
+12-01 10:43:01.106 24028 24054 I Unity   : NAGHSH revealed=O level=dev-optics-chain generation=81
+12-01 10:43:01.106 24028 24054 I Unity   : NAGHSH rule=reveal-O success=True count=1 level=dev-optics-chain generation=81

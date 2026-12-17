@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f0707abec16184a26b844525723fb95f, type: 3}
+  m_Name: chapter01-sockets
+  m_EditorClassIdentifier: Naghsh.Content::Naghsh.Content.SocketLibraryAsset
+  entries:
+  - targetId: tile-0
+    sprite: {fileID: 21300000, guid: a28248fbe8f554e01ac9aec5eee8f6d2, type: 3}
+    size: {x: 150, y: 150}
+  - targetId: tile-1
+    sprite: {fileID: 21300000, guid: a28248fbe8f554e01ac9aec5eee8f6d2, type: 3}
+    size: {x: 150, y: 150}
+  - targetId: tile-2
+    sprite: {fileID: 21300000, guid: a28248fbe8f554e01ac9aec5eee8f6d2, type: 3}
+    size: {x: 150, y: 150}
+  - targetId: tile-3
+    sprite: {fileID: 21300000, guid: a28248fbe8f554e01ac9aec5eee8f6d2, type: 3}
+    size: {x: 150, y: 150}
+  - targetId: glass-sun
+    sprite: {fileID: 21300000, guid: a28248fbe8f554e01ac9aec5eee8f6d2, type: 3}
+    size: {x: 132, y: 150}
+  - targetId: glass-leaf
+    sprite: {fileID: 21300000, guid: a28248fbe8f554e01ac9aec5eee8f6d2, type: 3}
+    size: {x: 132, y: 150}

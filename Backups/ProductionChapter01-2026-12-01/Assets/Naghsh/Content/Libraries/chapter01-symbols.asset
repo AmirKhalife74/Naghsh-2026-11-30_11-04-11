@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b99cb30b92ce24f2f83cf30d322121b0, type: 3}
+  m_Name: chapter01-symbols
+  m_EditorClassIdentifier: Naghsh.Content::Naghsh.Content.SymbolLibraryAsset
+  entries:
+  - symbolId: glyph-seed
+    sprite: {fileID: 21300000, guid: 17a1a7ae46bca415c8b3595e160bc969, type: 3}
+  - symbolId: glyph-wave
+    sprite: {fileID: 21300000, guid: 8f83dca2ee8f74b49b9d94619b702cec, type: 3}
+  - symbolId: glyph-eye
+    sprite: {fileID: 21300000, guid: 8b4fd90eb43ca43a1b29bed89e314ca1, type: 3}
+  - symbolId: glyph-star
+    sprite: {fileID: 21300000, guid: 7da5bacfba2d24f688144ff2c7c59762, type: 3}
+  - symbolId: glyph-gate
+    sprite: {fileID: 21300000, guid: 270206bb00d914568a1e94677beae1ca, type: 3}
+  - symbolId: glyph-knot
+    sprite: {fileID: 21300000, guid: cb94b0f15097443b39652df4f24952c9, type: 3}
