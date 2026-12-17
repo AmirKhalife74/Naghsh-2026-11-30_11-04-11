@@ -29,3 +29,5 @@ The Mi Note 10 had a legacy completion mask of 31 from an earlier five-slot cata
 ## APK
 
 [Android development APK](../../Builds/Android/Naghsh-garden-development.apk) is 67,864,541 bytes (64.72 MiB), package nl.maratus.naghsh 0.1.0 (1), ARM64. Unity reported zero build errors. Archive integrity passed and the installed base APK on the Mi Note 10 matched SHA-256 `9d015be69ed40563c738a8f702f44ee1d646c0a557850e8abf693cd08d1c40e5`. An in-place installation retained the app UID, first install timestamp and legacy save.
+
+[Mi Note 10 main menu](MiNote10-menu.png) was captured on Android 11 after a second cold launch. Both launches logged `NAGHSH catalog=2 completed=1 nextIndex=1`. The selection persisted across process restart. AAudio started successfully. No fatal crash was seen. The existing AssetPackManager class lookup and Swappy library warnings remain. Android refused injected taps with INJECT_EVENTS, so the end-to-end Play gesture was verified in Unity, with the physical menu left ready for manual evaluation.
